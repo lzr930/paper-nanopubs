@@ -1,0 +1,1776 @@
+{
+  "case_id": "demo-01",
+  "created_at": "2021-06-14T00:00:00Z",
+  "skill_version": "1.0.0",
+  "count": 23,
+  "nanopubs": [
+    {
+      "assertion": {
+        "id": "assertion-A001",
+        "paragraph": "P004",
+        "statement": "CEC increased from 11.4 to 16.8 cmol kg-1 at the highest rate in the first season.",
+        "subject": {
+          "label": "CEC",
+          "normalized": "cec",
+          "uri": "https://w3id.org/paper-nanopubs/entity/cec-6f34a195"
+        },
+        "relation": {
+          "id": "increases",
+          "label": "increases",
+          "direction": "increase",
+          "causal": false
+        },
+        "object": {
+          "label": "16.8 cmol kg-1",
+          "normalized": "16 8 cmol kg-1",
+          "uri": "https://w3id.org/paper-nanopubs/entity/16-8-cmol-kg-1-6711c0bf"
+        },
+        "qualifiers": [
+          {
+            "type": "condition",
+            "text": "at the highest rate"
+          },
+          {
+            "type": "timepoint",
+            "text": "first season"
+          }
+        ],
+        "polarity": "positive"
+      },
+      "evidence": {
+        "paragraph": "P004",
+        "quote": "CEC increased from 11.4 to 16.8 cmol kg-1 at the highest rate in the first season, and available Cd fell by 42.6% relative to the control.",
+        "start": 311,
+        "end": 449,
+        "abs_start": 547,
+        "abs_end": 685,
+        "locator": "P004 §S01 @547-685",
+        "role": "direct",
+        "method": "exact_sentence_run",
+        "minimality": "pass",
+        "coverage": 1.0
+      },
+      "provenance": {
+        "agent": "paper-nanopubs",
+        "method": "paragraph-scoped extraction, controlled relation mapping, minimal-evidence slicing, content-addressed serialisation",
+        "skill_version": "1.0.0",
+        "created_at": "2021-06-14T00:00:00Z",
+        "document": {
+          "identifier": "10.1016/j.geoderma.2021.114982",
+          "sha256": "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d",
+          "version": "sha256:800ffe5de9ff58e9"
+        },
+        "sources": [
+          {
+            "identifier": "10.1016/j.geoderma.2021.114982",
+            "version": "sha256:800ffe5de9ff58e9",
+            "sha256": "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d",
+            "uri": "https://w3id.org/paper-nanopubs/entity/document"
+          }
+        ],
+        "hedge": "none",
+        "confidence_basis": "reported_statistic"
+      },
+      "pubinfo": {
+        "created_at": "2021-06-14T00:00:00Z",
+        "creator": "paper-nanopubs",
+        "case_id": "demo-01",
+        "statement": "CEC increased from 11.4 to 16.8 cmol kg-1 at the highest rate in the first season.",
+        "confidence": "0.80",
+        "confidence_basis": "reported_statistic",
+        "skill_version": "1.0.0",
+        "license": null
+      },
+      "uri": "https://w3id.org/paper-nanopubs/np/RApR6JtmWtE7SN0bIBOp13WH1F",
+      "nanopub_id": "RApR6JtmWtE7SN0bIBOp13WH1F"
+    },
+    {
+      "assertion": {
+        "id": "assertion-A002",
+        "paragraph": "P004",
+        "statement": "Available Cd fell by 42.6% relative to the control.",
+        "subject": {
+          "label": "available Cd",
+          "normalized": "available cd",
+          "uri": "https://w3id.org/paper-nanopubs/entity/available-cd-17d22d07"
+        },
+        "relation": {
+          "id": "decreases",
+          "label": "decreases",
+          "direction": "decrease",
+          "causal": false
+        },
+        "object": {
+          "label": "42.6%",
+          "normalized": "42 6%",
+          "uri": "https://w3id.org/paper-nanopubs/entity/42-6-b30ff706"
+        },
+        "qualifiers": [
+          {
+            "type": "comparator",
+            "text": "relative to the control"
+          }
+        ],
+        "polarity": "positive"
+      },
+      "evidence": {
+        "paragraph": "P004",
+        "quote": "CEC increased from 11.4 to 16.8 cmol kg-1 at the highest rate in the first season, and available Cd fell by 42.6% relative to the control.",
+        "start": 311,
+        "end": 449,
+        "abs_start": 547,
+        "abs_end": 685,
+        "locator": "P004 §S01 @547-685",
+        "role": "direct",
+        "method": "exact_sentence_run",
+        "minimality": "pass",
+        "coverage": 1.0
+      },
+      "provenance": {
+        "agent": "paper-nanopubs",
+        "method": "paragraph-scoped extraction, controlled relation mapping, minimal-evidence slicing, content-addressed serialisation",
+        "skill_version": "1.0.0",
+        "created_at": "2021-06-14T00:00:00Z",
+        "document": {
+          "identifier": "10.1016/j.geoderma.2021.114982",
+          "sha256": "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d",
+          "version": "sha256:800ffe5de9ff58e9"
+        },
+        "sources": [
+          {
+            "identifier": "10.1016/j.geoderma.2021.114982",
+            "version": "sha256:800ffe5de9ff58e9",
+            "sha256": "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d",
+            "uri": "https://w3id.org/paper-nanopubs/entity/document"
+          }
+        ],
+        "hedge": "none",
+        "confidence_basis": "reported_statistic"
+      },
+      "pubinfo": {
+        "created_at": "2021-06-14T00:00:00Z",
+        "creator": "paper-nanopubs",
+        "case_id": "demo-01",
+        "statement": "Available Cd fell by 42.6% relative to the control.",
+        "confidence": "0.80",
+        "confidence_basis": "reported_statistic",
+        "skill_version": "1.0.0",
+        "license": null
+      },
+      "uri": "https://w3id.org/paper-nanopubs/np/RAneeLTKTr-bt6J_d_ZcsICDjL",
+      "nanopub_id": "RAneeLTKTr-bt6J_d_ZcsICDjL"
+    },
+    {
+      "assertion": {
+        "id": "assertion-A003",
+        "paragraph": "P004",
+        "statement": "Grain Cd was 0.09 mg kg-1 at 40 t ha-1 against 0.21 mg kg-1 in the control.",
+        "subject": {
+          "label": "grain Cd",
+          "normalized": "grain cd",
+          "uri": "https://w3id.org/paper-nanopubs/entity/grain-cd-415c30e0"
+        },
+        "relation": {
+          "id": "has_value",
+          "label": "has value",
+          "direction": "neutral",
+          "causal": false
+        },
+        "object": {
+          "label": "0.09 mg kg-1",
+          "normalized": "0 09 mg kg-1",
+          "uri": "https://w3id.org/paper-nanopubs/entity/0-09-mg-kg-1-4075b71b"
+        },
+        "qualifiers": [
+          {
+            "type": "dose",
+            "text": "40 t ha-1"
+          },
+          {
+            "type": "comparator",
+            "text": "in the control"
+          }
+        ],
+        "polarity": "positive"
+      },
+      "evidence": {
+        "paragraph": "P004",
+        "quote": "Grain Cd was 0.09 mg kg-1 at 40 t ha-1 against 0.21 mg kg-1 in the control.",
+        "start": 450,
+        "end": 525,
+        "abs_start": 686,
+        "abs_end": 761,
+        "locator": "P004 §S01 @686-761",
+        "role": "direct",
+        "method": "exact_sentence_run",
+        "minimality": "pass",
+        "coverage": 1.0
+      },
+      "provenance": {
+        "agent": "paper-nanopubs",
+        "method": "paragraph-scoped extraction, controlled relation mapping, minimal-evidence slicing, content-addressed serialisation",
+        "skill_version": "1.0.0",
+        "created_at": "2021-06-14T00:00:00Z",
+        "document": {
+          "identifier": "10.1016/j.geoderma.2021.114982",
+          "sha256": "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d",
+          "version": "sha256:800ffe5de9ff58e9"
+        },
+        "sources": [
+          {
+            "identifier": "10.1016/j.geoderma.2021.114982",
+            "version": "sha256:800ffe5de9ff58e9",
+            "sha256": "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d",
+            "uri": "https://w3id.org/paper-nanopubs/entity/document"
+          }
+        ],
+        "hedge": "none",
+        "confidence_basis": "direct_measurement"
+      },
+      "pubinfo": {
+        "created_at": "2021-06-14T00:00:00Z",
+        "creator": "paper-nanopubs",
+        "case_id": "demo-01",
+        "statement": "Grain Cd was 0.09 mg kg-1 at 40 t ha-1 against 0.21 mg kg-1 in the control.",
+        "confidence": "0.90",
+        "confidence_basis": "direct_measurement",
+        "skill_version": "1.0.0",
+        "license": null
+      },
+      "uri": "https://w3id.org/paper-nanopubs/np/RAu2fQlmB6pLgJLJN7lSphD6Rf",
+      "nanopub_id": "RAu2fQlmB6pLgJLJN7lSphD6Rf"
+    },
+    {
+      "assertion": {
+        "id": "assertion-A004",
+        "paragraph": "P004",
+        "statement": "The CEC gain in the third season was only 2.1 cmol kg-1.",
+        "subject": {
+          "label": "CEC gain",
+          "normalized": "cec gain",
+          "uri": "https://w3id.org/paper-nanopubs/entity/cec-gain-da23535b"
+        },
+        "relation": {
+          "id": "has_value",
+          "label": "has value",
+          "direction": "neutral",
+          "causal": false
+        },
+        "object": {
+          "label": "2.1 cmol kg-1",
+          "normalized": "2 1 cmol kg-1",
+          "uri": "https://w3id.org/paper-nanopubs/entity/2-1-cmol-kg-1-af098f78"
+        },
+        "qualifiers": [
+          {
+            "type": "timepoint",
+            "text": "third season"
+          }
+        ],
+        "polarity": "positive"
+      },
+      "evidence": {
+        "paragraph": "P004",
+        "quote": "The effect weakened in the third season, where the CEC gain was only 2.1 cmol kg-1 and available Cd reduction fell to 18.3%.",
+        "start": 526,
+        "end": 650,
+        "abs_start": 762,
+        "abs_end": 886,
+        "locator": "P004 §S01 @762-886",
+        "role": "direct",
+        "method": "exact_sentence_run",
+        "minimality": "pass",
+        "coverage": 1.0
+      },
+      "provenance": {
+        "agent": "paper-nanopubs",
+        "method": "paragraph-scoped extraction, controlled relation mapping, minimal-evidence slicing, content-addressed serialisation",
+        "skill_version": "1.0.0",
+        "created_at": "2021-06-14T00:00:00Z",
+        "document": {
+          "identifier": "10.1016/j.geoderma.2021.114982",
+          "sha256": "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d",
+          "version": "sha256:800ffe5de9ff58e9"
+        },
+        "sources": [
+          {
+            "identifier": "10.1016/j.geoderma.2021.114982",
+            "version": "sha256:800ffe5de9ff58e9",
+            "sha256": "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d",
+            "uri": "https://w3id.org/paper-nanopubs/entity/document"
+          }
+        ],
+        "hedge": "none",
+        "confidence_basis": "reported_statistic"
+      },
+      "pubinfo": {
+        "created_at": "2021-06-14T00:00:00Z",
+        "creator": "paper-nanopubs",
+        "case_id": "demo-01",
+        "statement": "The CEC gain in the third season was only 2.1 cmol kg-1.",
+        "confidence": "0.80",
+        "confidence_basis": "reported_statistic",
+        "skill_version": "1.0.0",
+        "license": null
+      },
+      "uri": "https://w3id.org/paper-nanopubs/np/RAEqF6FzKcZcJ-BOfe2n6mCJsj",
+      "nanopub_id": "RAEqF6FzKcZcJ-BOfe2n6mCJsj"
+    },
+    {
+      "assertion": {
+        "id": "assertion-A005",
+        "paragraph": "P005",
+        "statement": "Cadmium accumulates in rice grain to concentrations above the 0.2 mg kg-1 food standard.",
+        "subject": {
+          "label": "cadmium",
+          "normalized": "cadmium",
+          "uri": "https://w3id.org/paper-nanopubs/entity/cadmium-6ac34aad"
+        },
+        "relation": {
+          "id": "expressed_in",
+          "label": "is expressed in",
+          "direction": "neutral",
+          "causal": false
+        },
+        "object": {
+          "label": "grain",
+          "normalized": "grain",
+          "uri": "https://w3id.org/paper-nanopubs/entity/grain-ee4dddc7"
+        },
+        "qualifiers": [
+          {
+            "type": "condition",
+            "text": "through irrigation water and phosphate fertiliser"
+          }
+        ],
+        "polarity": "positive"
+      },
+      "evidence": {
+        "paragraph": "P005",
+        "quote": "Cadmium enters paddy soils through irrigation water and phosphate fertiliser, and accumulates in grain to concentrations that exceed the 0.2 mg kg-1 food standard in parts of southern China.",
+        "start": 0,
+        "end": 190,
+        "abs_start": 1048,
+        "abs_end": 1238,
+        "locator": "P005 §S02 @1048-1238",
+        "role": "direct",
+        "method": "exact_sentence_run",
+        "minimality": "pass",
+        "coverage": 1.0
+      },
+      "provenance": {
+        "agent": "paper-nanopubs",
+        "method": "paragraph-scoped extraction, controlled relation mapping, minimal-evidence slicing, content-addressed serialisation",
+        "skill_version": "1.0.0",
+        "created_at": "2021-06-14T00:00:00Z",
+        "document": {
+          "identifier": "10.1016/j.geoderma.2021.114982",
+          "sha256": "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d",
+          "version": "sha256:800ffe5de9ff58e9"
+        },
+        "sources": [
+          {
+            "identifier": "10.1016/j.geoderma.2021.114982",
+            "version": "sha256:800ffe5de9ff58e9",
+            "sha256": "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d",
+            "uri": "https://w3id.org/paper-nanopubs/entity/document"
+          }
+        ],
+        "hedge": "none",
+        "confidence_basis": "reported_statistic"
+      },
+      "pubinfo": {
+        "created_at": "2021-06-14T00:00:00Z",
+        "creator": "paper-nanopubs",
+        "case_id": "demo-01",
+        "statement": "Cadmium accumulates in rice grain to concentrations above the 0.2 mg kg-1 food standard.",
+        "confidence": "0.80",
+        "confidence_basis": "reported_statistic",
+        "skill_version": "1.0.0",
+        "license": null
+      },
+      "uri": "https://w3id.org/paper-nanopubs/np/RA4wenxFsg9HKLgBSXFSxBrpnb",
+      "nanopub_id": "RA4wenxFsg9HKLgBSXFSxBrpnb"
+    },
+    {
+      "assertion": {
+        "id": "assertion-A006",
+        "paragraph": "P006",
+        "statement": "The initial pH of the stagnic anthrosol at the site was 5.4.",
+        "subject": {
+          "label": "initial pH",
+          "normalized": "initial ph",
+          "uri": "https://w3id.org/paper-nanopubs/entity/initial-ph-d9761f8d"
+        },
+        "relation": {
+          "id": "has_value",
+          "label": "has value",
+          "direction": "neutral",
+          "causal": false
+        },
+        "object": {
+          "label": "5.4",
+          "normalized": "5 4",
+          "uri": "https://w3id.org/paper-nanopubs/entity/5-4-a81da8c8"
+        },
+        "qualifiers": [
+          {
+            "type": "location",
+            "text": "Ningxiang, Hunan Province"
+          }
+        ],
+        "polarity": "positive"
+      },
+      "evidence": {
+        "paragraph": "P006",
+        "quote": "The trial was established in Ningxiang, Hunan Province, on a stagnic anthrosol with an initial pH of 5.4 and a total Cd concentration of 0.86 mg kg-1.",
+        "start": 0,
+        "end": 150,
+        "abs_start": 1780,
+        "abs_end": 1930,
+        "locator": "P006 §S04 @1780-1930",
+        "role": "direct",
+        "method": "exact_sentence_run",
+        "minimality": "pass",
+        "coverage": 1.0
+      },
+      "provenance": {
+        "agent": "paper-nanopubs",
+        "method": "paragraph-scoped extraction, controlled relation mapping, minimal-evidence slicing, content-addressed serialisation",
+        "skill_version": "1.0.0",
+        "created_at": "2021-06-14T00:00:00Z",
+        "document": {
+          "identifier": "10.1016/j.geoderma.2021.114982",
+          "sha256": "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d",
+          "version": "sha256:800ffe5de9ff58e9"
+        },
+        "sources": [
+          {
+            "identifier": "10.1016/j.geoderma.2021.114982",
+            "version": "sha256:800ffe5de9ff58e9",
+            "sha256": "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d",
+            "uri": "https://w3id.org/paper-nanopubs/entity/document"
+          }
+        ],
+        "hedge": "none",
+        "confidence_basis": "direct_measurement"
+      },
+      "pubinfo": {
+        "created_at": "2021-06-14T00:00:00Z",
+        "creator": "paper-nanopubs",
+        "case_id": "demo-01",
+        "statement": "The initial pH of the stagnic anthrosol at the site was 5.4.",
+        "confidence": "0.90",
+        "confidence_basis": "direct_measurement",
+        "skill_version": "1.0.0",
+        "license": null
+      },
+      "uri": "https://w3id.org/paper-nanopubs/np/RAIiIMYsdzginhuSoc9Z8C2HBf",
+      "nanopub_id": "RAIiIMYsdzginhuSoc9Z8C2HBf"
+    },
+    {
+      "assertion": {
+        "id": "assertion-A007",
+        "paragraph": "P007",
+        "statement": "The biochar BET surface area was 42.6 m2 g-1 after pyrolysis at 500 °C.",
+        "subject": {
+          "label": "BET surface area",
+          "normalized": "bet surface area",
+          "uri": "https://w3id.org/paper-nanopubs/entity/bet-surface-area-089015f9"
+        },
+        "relation": {
+          "id": "has_value",
+          "label": "has value",
+          "direction": "neutral",
+          "causal": false
+        },
+        "object": {
+          "label": "42.6 m2 g-1",
+          "normalized": "42 6 m2 g-1",
+          "uri": "https://w3id.org/paper-nanopubs/entity/42-6-m2-g-1-fda70baa"
+        },
+        "qualifiers": [
+          {
+            "type": "condition",
+            "text": "500 °C"
+          }
+        ],
+        "polarity": "positive"
+      },
+      "evidence": {
+        "paragraph": "P007",
+        "quote": "Rice straw was pyrolysed at 500 °C for 40 min in a continuous kiln. The biochar had a pH of 9.8, a BET surface area of 42.6 m2 g-1 and an ash content of 31.4%.",
+        "start": 0,
+        "end": 159,
+        "abs_start": 2086,
+        "abs_end": 2245,
+        "locator": "P007 §S05 @2086-2245",
+        "role": "direct",
+        "method": "exact_sentence_run",
+        "minimality": "pass",
+        "coverage": 1.0
+      },
+      "provenance": {
+        "agent": "paper-nanopubs",
+        "method": "paragraph-scoped extraction, controlled relation mapping, minimal-evidence slicing, content-addressed serialisation",
+        "skill_version": "1.0.0",
+        "created_at": "2021-06-14T00:00:00Z",
+        "document": {
+          "identifier": "10.1016/j.geoderma.2021.114982",
+          "sha256": "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d",
+          "version": "sha256:800ffe5de9ff58e9"
+        },
+        "sources": [
+          {
+            "identifier": "10.1016/j.geoderma.2021.114982",
+            "version": "sha256:800ffe5de9ff58e9",
+            "sha256": "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d",
+            "uri": "https://w3id.org/paper-nanopubs/entity/document"
+          }
+        ],
+        "hedge": "none",
+        "confidence_basis": "direct_measurement"
+      },
+      "pubinfo": {
+        "created_at": "2021-06-14T00:00:00Z",
+        "creator": "paper-nanopubs",
+        "case_id": "demo-01",
+        "statement": "The biochar BET surface area was 42.6 m2 g-1 after pyrolysis at 500 °C.",
+        "confidence": "0.90",
+        "confidence_basis": "direct_measurement",
+        "skill_version": "1.0.0",
+        "license": null
+      },
+      "uri": "https://w3id.org/paper-nanopubs/np/RAxc-PY7HFzUxtcD1E1tYzTzbD",
+      "nanopub_id": "RAxc-PY7HFzUxtcD1E1tYzTzbD"
+    },
+    {
+      "assertion": {
+        "id": "assertion-A008",
+        "paragraph": "P008",
+        "statement": "CEC was measured by ammonium acetate saturation at pH 7.0.",
+        "subject": {
+          "label": "CEC",
+          "normalized": "cec",
+          "uri": "https://w3id.org/paper-nanopubs/entity/cec-6f34a195"
+        },
+        "relation": {
+          "id": "measured_by",
+          "label": "is measured by",
+          "direction": "neutral",
+          "causal": false
+        },
+        "object": {
+          "label": "ammonium acetate saturation",
+          "normalized": "ammonium acetate saturation",
+          "uri": "https://w3id.org/paper-nanopubs/entity/ammonium-acetate-saturation-73b2ed5e"
+        },
+        "qualifiers": [
+          {
+            "type": "method",
+            "text": "ammonium acetate saturation"
+          }
+        ],
+        "polarity": "positive"
+      },
+      "evidence": {
+        "paragraph": "P008",
+        "quote": "CEC was measured by ammonium acetate saturation at pH 7.0.",
+        "start": 55,
+        "end": 113,
+        "abs_start": 2447,
+        "abs_end": 2505,
+        "locator": "P008 §S06 @2447-2505",
+        "role": "direct",
+        "method": "exact_sentence_run",
+        "minimality": "pass",
+        "coverage": 1.0
+      },
+      "provenance": {
+        "agent": "paper-nanopubs",
+        "method": "paragraph-scoped extraction, controlled relation mapping, minimal-evidence slicing, content-addressed serialisation",
+        "skill_version": "1.0.0",
+        "created_at": "2021-06-14T00:00:00Z",
+        "document": {
+          "identifier": "10.1016/j.geoderma.2021.114982",
+          "sha256": "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d",
+          "version": "sha256:800ffe5de9ff58e9"
+        },
+        "sources": [
+          {
+            "identifier": "10.1016/j.geoderma.2021.114982",
+            "version": "sha256:800ffe5de9ff58e9",
+            "sha256": "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d",
+            "uri": "https://w3id.org/paper-nanopubs/entity/document"
+          }
+        ],
+        "hedge": "none",
+        "confidence_basis": "direct_measurement"
+      },
+      "pubinfo": {
+        "created_at": "2021-06-14T00:00:00Z",
+        "creator": "paper-nanopubs",
+        "case_id": "demo-01",
+        "statement": "CEC was measured by ammonium acetate saturation at pH 7.0.",
+        "confidence": "0.90",
+        "confidence_basis": "direct_measurement",
+        "skill_version": "1.0.0",
+        "license": null
+      },
+      "uri": "https://w3id.org/paper-nanopubs/np/RA5PK9etFHV2Ojs0LmrhxLsvof",
+      "nanopub_id": "RA5PK9etFHV2Ojs0LmrhxLsvof"
+    },
+    {
+      "assertion": {
+        "id": "assertion-A009",
+        "paragraph": "P009",
+        "statement": "At 40 t ha-1 in season 1, CEC was 16.8 cmol kg-1.",
+        "subject": {
+          "label": "40",
+          "normalized": "40",
+          "uri": "https://w3id.org/paper-nanopubs/entity/40-af3e1334"
+        },
+        "relation": {
+          "id": "has_value",
+          "label": "has value",
+          "direction": "neutral",
+          "causal": false
+        },
+        "object": {
+          "label": "16.8",
+          "normalized": "16 8",
+          "uri": "https://w3id.org/paper-nanopubs/entity/16-8-beddb11d"
+        },
+        "qualifiers": [
+          {
+            "type": "dose",
+            "text": "40"
+          },
+          {
+            "type": "timepoint",
+            "text": "1"
+          }
+        ],
+        "polarity": "positive"
+      },
+      "evidence": {
+        "paragraph": "P009",
+        "quote": "| Season | Rate (t ha-1) | CEC (cmol kg-1) | Available Cd (mg kg-1) | Grain Cd (mg kg-1) |\n|-|-|-|-|-|\n| 1 | 0 | 11.4 | 0.047 | 0.21 |\n| 1 | 20 | 14.9 | 0.033 | 0.14 |\n| 1 | 40 | 16.8 | 0.027 | 0.09 |\n| 3 | 0 | 11.6 | 0.049 | 0.22 |\n| 3 | 40 | 13.7 | 0.040 | 0.16 |",
+        "start": 0,
+        "end": 265,
+        "abs_start": 2743,
+        "abs_end": 3008,
+        "locator": "P009 §S06 @2743-3008",
+        "role": "direct",
+        "method": "exact_sentence_run",
+        "minimality": "pass",
+        "coverage": 0.75
+      },
+      "provenance": {
+        "agent": "paper-nanopubs",
+        "method": "paragraph-scoped extraction, controlled relation mapping, minimal-evidence slicing, content-addressed serialisation",
+        "skill_version": "1.0.0",
+        "created_at": "2021-06-14T00:00:00Z",
+        "document": {
+          "identifier": "10.1016/j.geoderma.2021.114982",
+          "sha256": "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d",
+          "version": "sha256:800ffe5de9ff58e9"
+        },
+        "sources": [
+          {
+            "identifier": "10.1016/j.geoderma.2021.114982",
+            "version": "sha256:800ffe5de9ff58e9",
+            "sha256": "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d",
+            "uri": "https://w3id.org/paper-nanopubs/entity/document"
+          }
+        ],
+        "hedge": "none",
+        "confidence_basis": "direct_measurement"
+      },
+      "pubinfo": {
+        "created_at": "2021-06-14T00:00:00Z",
+        "creator": "paper-nanopubs",
+        "case_id": "demo-01",
+        "statement": "At 40 t ha-1 in season 1, CEC was 16.8 cmol kg-1.",
+        "confidence": "0.90",
+        "confidence_basis": "direct_measurement",
+        "skill_version": "1.0.0",
+        "license": null
+      },
+      "uri": "https://w3id.org/paper-nanopubs/np/RALGnkN9BzPSklG8nW9-_JwMDL",
+      "nanopub_id": "RALGnkN9BzPSklG8nW9-_JwMDL"
+    },
+    {
+      "assertion": {
+        "id": "assertion-A010",
+        "paragraph": "P010",
+        "statement": "CEC rose with application rate in every season.",
+        "subject": {
+          "label": "CEC",
+          "normalized": "cec",
+          "uri": "https://w3id.org/paper-nanopubs/entity/cec-6f34a195"
+        },
+        "relation": {
+          "id": "increases",
+          "label": "increases",
+          "direction": "increase",
+          "causal": false
+        },
+        "object": {
+          "label": "application rate",
+          "normalized": "application rate",
+          "uri": "https://w3id.org/paper-nanopubs/entity/application-rate-54f34cba"
+        },
+        "qualifiers": [
+          {
+            "type": "condition",
+            "text": "in every season"
+          }
+        ],
+        "polarity": "positive"
+      },
+      "evidence": {
+        "paragraph": "P010",
+        "quote": "CEC rose with application rate in every season, and the increase was significant at 20 and 40 t ha-1 (p < 0.05).",
+        "start": 0,
+        "end": 112,
+        "abs_start": 3058,
+        "abs_end": 3170,
+        "locator": "P010 §S08 @3058-3170",
+        "role": "direct",
+        "method": "exact_sentence_run",
+        "minimality": "pass",
+        "coverage": 1.0
+      },
+      "provenance": {
+        "agent": "paper-nanopubs",
+        "method": "paragraph-scoped extraction, controlled relation mapping, minimal-evidence slicing, content-addressed serialisation",
+        "skill_version": "1.0.0",
+        "created_at": "2021-06-14T00:00:00Z",
+        "document": {
+          "identifier": "10.1016/j.geoderma.2021.114982",
+          "sha256": "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d",
+          "version": "sha256:800ffe5de9ff58e9"
+        },
+        "sources": [
+          {
+            "identifier": "10.1016/j.geoderma.2021.114982",
+            "version": "sha256:800ffe5de9ff58e9",
+            "sha256": "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d",
+            "uri": "https://w3id.org/paper-nanopubs/entity/document"
+          }
+        ],
+        "hedge": "none",
+        "confidence_basis": "reported_statistic"
+      },
+      "pubinfo": {
+        "created_at": "2021-06-14T00:00:00Z",
+        "creator": "paper-nanopubs",
+        "case_id": "demo-01",
+        "statement": "CEC rose with application rate in every season.",
+        "confidence": "0.80",
+        "confidence_basis": "reported_statistic",
+        "skill_version": "1.0.0",
+        "license": null
+      },
+      "uri": "https://w3id.org/paper-nanopubs/np/RA1nqbRDKMNnpMpvDfz97YPPyr",
+      "nanopub_id": "RA1nqbRDKMNnpMpvDfz97YPPyr"
+    },
+    {
+      "assertion": {
+        "id": "assertion-A011",
+        "paragraph": "P011",
+        "statement": "Available Cd decreased from 0.047 to 0.027 mg kg-1 at 40 t ha-1 in the first season.",
+        "subject": {
+          "label": "available Cd",
+          "normalized": "available cd",
+          "uri": "https://w3id.org/paper-nanopubs/entity/available-cd-17d22d07"
+        },
+        "relation": {
+          "id": "decreases",
+          "label": "decreases",
+          "direction": "decrease",
+          "causal": false
+        },
+        "object": {
+          "label": "0.027 mg kg-1",
+          "normalized": "0 027 mg kg-1",
+          "uri": "https://w3id.org/paper-nanopubs/entity/0-027-mg-kg-1-f37fc35e"
+        },
+        "qualifiers": [
+          {
+            "type": "dose",
+            "text": "40 t ha-1"
+          },
+          {
+            "type": "timepoint",
+            "text": "first season"
+          }
+        ],
+        "polarity": "positive"
+      },
+      "evidence": {
+        "paragraph": "P011",
+        "quote": "Available Cd decreased from 0.047 to 0.027 mg kg-1 at 40 t ha-1 in the first season, a reduction of 42.6%.",
+        "start": 0,
+        "end": 106,
+        "abs_start": 3447,
+        "abs_end": 3553,
+        "locator": "P011 §S09 @3447-3553",
+        "role": "direct",
+        "method": "exact_sentence_run",
+        "minimality": "pass",
+        "coverage": 1.0
+      },
+      "provenance": {
+        "agent": "paper-nanopubs",
+        "method": "paragraph-scoped extraction, controlled relation mapping, minimal-evidence slicing, content-addressed serialisation",
+        "skill_version": "1.0.0",
+        "created_at": "2021-06-14T00:00:00Z",
+        "document": {
+          "identifier": "10.1016/j.geoderma.2021.114982",
+          "sha256": "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d",
+          "version": "sha256:800ffe5de9ff58e9"
+        },
+        "sources": [
+          {
+            "identifier": "10.1016/j.geoderma.2021.114982",
+            "version": "sha256:800ffe5de9ff58e9",
+            "sha256": "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d",
+            "uri": "https://w3id.org/paper-nanopubs/entity/document"
+          }
+        ],
+        "hedge": "none",
+        "confidence_basis": "direct_measurement"
+      },
+      "pubinfo": {
+        "created_at": "2021-06-14T00:00:00Z",
+        "creator": "paper-nanopubs",
+        "case_id": "demo-01",
+        "statement": "Available Cd decreased from 0.047 to 0.027 mg kg-1 at 40 t ha-1 in the first season.",
+        "confidence": "0.90",
+        "confidence_basis": "direct_measurement",
+        "skill_version": "1.0.0",
+        "license": null
+      },
+      "uri": "https://w3id.org/paper-nanopubs/np/RAGwpodhTJNLr9h-8Ns9Z1tRIJ",
+      "nanopub_id": "RAGwpodhTJNLr9h-8Ns9Z1tRIJ"
+    },
+    {
+      "assertion": {
+        "id": "assertion-A012",
+        "paragraph": "P011",
+        "statement": "Available Cd predicted grain Cd with an R2 of 0.87.",
+        "subject": {
+          "label": "available Cd",
+          "normalized": "available cd",
+          "uri": "https://w3id.org/paper-nanopubs/entity/available-cd-17d22d07"
+        },
+        "relation": {
+          "id": "predicts",
+          "label": "predicts",
+          "direction": "neutral",
+          "causal": false
+        },
+        "object": {
+          "label": "grain Cd",
+          "normalized": "grain cd",
+          "uri": "https://w3id.org/paper-nanopubs/entity/grain-cd-415c30e0"
+        },
+        "qualifiers": [
+          {
+            "type": "statistic",
+            "text": "R2 of 0.87"
+          }
+        ],
+        "polarity": "positive"
+      },
+      "evidence": {
+        "paragraph": "P011",
+        "quote": "Grain Cd tracked available Cd across all treatments, and the relationship was linear with an R2 of 0.87.",
+        "start": 201,
+        "end": 305,
+        "abs_start": 3648,
+        "abs_end": 3752,
+        "locator": "P011 §S09 @3648-3752",
+        "role": "direct",
+        "method": "exact_sentence_run",
+        "minimality": "pass",
+        "coverage": 1.0
+      },
+      "provenance": {
+        "agent": "paper-nanopubs",
+        "method": "paragraph-scoped extraction, controlled relation mapping, minimal-evidence slicing, content-addressed serialisation",
+        "skill_version": "1.0.0",
+        "created_at": "2021-06-14T00:00:00Z",
+        "document": {
+          "identifier": "10.1016/j.geoderma.2021.114982",
+          "sha256": "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d",
+          "version": "sha256:800ffe5de9ff58e9"
+        },
+        "sources": [
+          {
+            "identifier": "10.1016/j.geoderma.2021.114982",
+            "version": "sha256:800ffe5de9ff58e9",
+            "sha256": "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d",
+            "uri": "https://w3id.org/paper-nanopubs/entity/document"
+          }
+        ],
+        "hedge": "none",
+        "confidence_basis": "reported_statistic"
+      },
+      "pubinfo": {
+        "created_at": "2021-06-14T00:00:00Z",
+        "creator": "paper-nanopubs",
+        "case_id": "demo-01",
+        "statement": "Available Cd predicted grain Cd with an R2 of 0.87.",
+        "confidence": "0.80",
+        "confidence_basis": "reported_statistic",
+        "skill_version": "1.0.0",
+        "license": null
+      },
+      "uri": "https://w3id.org/paper-nanopubs/np/RAzXeVkx7I02QBkQBCRQWQUxEq",
+      "nanopub_id": "RAzXeVkx7I02QBkQBCRQWQUxEq"
+    },
+    {
+      "assertion": {
+        "id": "assertion-A013",
+        "paragraph": "P012",
+        "statement": "Cation exchange on the biochar surface is the dominant mechanism lowering available Cd.",
+        "subject": {
+          "label": "cation exchange on the biochar surface",
+          "normalized": "cation exchange on the biochar surface",
+          "uri": "https://w3id.org/paper-nanopubs/entity/cation-exchange-on-the-biochar-surface-5989ebe9"
+        },
+        "relation": {
+          "id": "causes",
+          "label": "causes",
+          "direction": "neutral",
+          "causal": true
+        },
+        "object": {
+          "label": "available Cd",
+          "normalized": "available cd",
+          "uri": "https://w3id.org/paper-nanopubs/entity/available-cd-17d22d07"
+        },
+        "qualifiers": [
+          {
+            "type": "comparator",
+            "text": "rather than a pH-driven precipitation"
+          }
+        ],
+        "polarity": "positive"
+      },
+      "evidence": {
+        "paragraph": "P012",
+        "quote": "Because available Cd tracked CEC rather than pH, the dominant mechanism is likely cation exchange on the biochar surface rather than a pH-driven precipitation.",
+        "start": 171,
+        "end": 330,
+        "abs_start": 4033,
+        "abs_end": 4192,
+        "locator": "P012 §S10 @4033-4192",
+        "role": "direct",
+        "method": "exact_sentence_run",
+        "minimality": "pass",
+        "coverage": 1.0
+      },
+      "provenance": {
+        "agent": "paper-nanopubs",
+        "method": "paragraph-scoped extraction, controlled relation mapping, minimal-evidence slicing, content-addressed serialisation",
+        "skill_version": "1.0.0",
+        "created_at": "2021-06-14T00:00:00Z",
+        "document": {
+          "identifier": "10.1016/j.geoderma.2021.114982",
+          "sha256": "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d",
+          "version": "sha256:800ffe5de9ff58e9"
+        },
+        "sources": [
+          {
+            "identifier": "10.1016/j.geoderma.2021.114982",
+            "version": "sha256:800ffe5de9ff58e9",
+            "sha256": "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d",
+            "uri": "https://w3id.org/paper-nanopubs/entity/document"
+          }
+        ],
+        "hedge": "may",
+        "confidence_basis": "inference"
+      },
+      "pubinfo": {
+        "created_at": "2021-06-14T00:00:00Z",
+        "creator": "paper-nanopubs",
+        "case_id": "demo-01",
+        "statement": "Cation exchange on the biochar surface is the dominant mechanism lowering available Cd.",
+        "confidence": "0.50",
+        "confidence_basis": "inference",
+        "skill_version": "1.0.0",
+        "license": null
+      },
+      "uri": "https://w3id.org/paper-nanopubs/np/RAgmWK5ae5PixzoU5O3djM_Wg3",
+      "nanopub_id": "RAgmWK5ae5PixzoU5O3djM_Wg3"
+    },
+    {
+      "assertion": {
+        "id": "assertion-A014",
+        "paragraph": "P014",
+        "statement": "Rice-straw biochar applied once at 40 t ha-1 raised CEC for three seasons.",
+        "subject": {
+          "label": "rice-straw biochar",
+          "normalized": "rice-straw biochar",
+          "uri": "https://w3id.org/paper-nanopubs/entity/rice-straw-biochar-f30d74f4"
+        },
+        "relation": {
+          "id": "increases",
+          "label": "increases",
+          "direction": "increase",
+          "causal": false
+        },
+        "object": {
+          "label": "CEC",
+          "normalized": "cec",
+          "uri": "https://w3id.org/paper-nanopubs/entity/cec-6f34a195"
+        },
+        "qualifiers": [
+          {
+            "type": "dose",
+            "text": "40 t ha-1"
+          },
+          {
+            "type": "timepoint",
+            "text": "three seasons"
+          }
+        ],
+        "polarity": "positive"
+      },
+      "evidence": {
+        "paragraph": "P014",
+        "quote": "Rice-straw biochar applied once at 40 t ha-1 raised CEC and lowered available and grain Cd for three seasons, but the effect decayed substantially by the third season.",
+        "start": 0,
+        "end": 167,
+        "abs_start": 4699,
+        "abs_end": 4866,
+        "locator": "P014 §S12 @4699-4866",
+        "role": "direct",
+        "method": "exact_sentence_run",
+        "minimality": "pass",
+        "coverage": 1.0
+      },
+      "provenance": {
+        "agent": "paper-nanopubs",
+        "method": "paragraph-scoped extraction, controlled relation mapping, minimal-evidence slicing, content-addressed serialisation",
+        "skill_version": "1.0.0",
+        "created_at": "2021-06-14T00:00:00Z",
+        "document": {
+          "identifier": "10.1016/j.geoderma.2021.114982",
+          "sha256": "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d",
+          "version": "sha256:800ffe5de9ff58e9"
+        },
+        "sources": [
+          {
+            "identifier": "10.1016/j.geoderma.2021.114982",
+            "version": "sha256:800ffe5de9ff58e9",
+            "sha256": "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d",
+            "uri": "https://w3id.org/paper-nanopubs/entity/document"
+          }
+        ],
+        "hedge": "none",
+        "confidence_basis": "direct_measurement"
+      },
+      "pubinfo": {
+        "created_at": "2021-06-14T00:00:00Z",
+        "creator": "paper-nanopubs",
+        "case_id": "demo-01",
+        "statement": "Rice-straw biochar applied once at 40 t ha-1 raised CEC for three seasons.",
+        "confidence": "0.90",
+        "confidence_basis": "direct_measurement",
+        "skill_version": "1.0.0",
+        "license": null
+      },
+      "uri": "https://w3id.org/paper-nanopubs/np/RALEClZP1qRsFKYLPMvnYmK_Xx",
+      "nanopub_id": "RALEClZP1qRsFKYLPMvnYmK_Xx"
+    },
+    {
+      "assertion": {
+        "id": "assertion-A015",
+        "paragraph": "P014",
+        "statement": "Rice-straw biochar applied once at 40 t ha-1 lowered available Cd for three seasons.",
+        "subject": {
+          "label": "rice-straw biochar",
+          "normalized": "rice-straw biochar",
+          "uri": "https://w3id.org/paper-nanopubs/entity/rice-straw-biochar-f30d74f4"
+        },
+        "relation": {
+          "id": "decreases",
+          "label": "decreases",
+          "direction": "decrease",
+          "causal": false
+        },
+        "object": {
+          "label": "available Cd",
+          "normalized": "available cd",
+          "uri": "https://w3id.org/paper-nanopubs/entity/available-cd-17d22d07"
+        },
+        "qualifiers": [
+          {
+            "type": "dose",
+            "text": "40 t ha-1"
+          }
+        ],
+        "polarity": "positive"
+      },
+      "evidence": {
+        "paragraph": "P014",
+        "quote": "Rice-straw biochar applied once at 40 t ha-1 raised CEC and lowered available and grain Cd for three seasons, but the effect decayed substantially by the third season.",
+        "start": 0,
+        "end": 167,
+        "abs_start": 4699,
+        "abs_end": 4866,
+        "locator": "P014 §S12 @4699-4866",
+        "role": "direct",
+        "method": "exact_sentence_run",
+        "minimality": "pass",
+        "coverage": 1.0
+      },
+      "provenance": {
+        "agent": "paper-nanopubs",
+        "method": "paragraph-scoped extraction, controlled relation mapping, minimal-evidence slicing, content-addressed serialisation",
+        "skill_version": "1.0.0",
+        "created_at": "2021-06-14T00:00:00Z",
+        "document": {
+          "identifier": "10.1016/j.geoderma.2021.114982",
+          "sha256": "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d",
+          "version": "sha256:800ffe5de9ff58e9"
+        },
+        "sources": [
+          {
+            "identifier": "10.1016/j.geoderma.2021.114982",
+            "version": "sha256:800ffe5de9ff58e9",
+            "sha256": "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d",
+            "uri": "https://w3id.org/paper-nanopubs/entity/document"
+          }
+        ],
+        "hedge": "none",
+        "confidence_basis": "direct_measurement"
+      },
+      "pubinfo": {
+        "created_at": "2021-06-14T00:00:00Z",
+        "creator": "paper-nanopubs",
+        "case_id": "demo-01",
+        "statement": "Rice-straw biochar applied once at 40 t ha-1 lowered available Cd for three seasons.",
+        "confidence": "0.90",
+        "confidence_basis": "direct_measurement",
+        "skill_version": "1.0.0",
+        "license": null
+      },
+      "uri": "https://w3id.org/paper-nanopubs/np/RAhnjAq1xoSHJGaR4m5JosYpeZ",
+      "nanopub_id": "RAhnjAq1xoSHJGaR4m5JosYpeZ"
+    },
+    {
+      "assertion": {
+        "id": "assertion-A016",
+        "paragraph": "P006",
+        "statement": "The soil carried a total Cd concentration of 0.86 mg kg-1 at establishment.",
+        "subject": {
+          "label": "total Cd concentration",
+          "normalized": "total cd concentration",
+          "uri": "https://w3id.org/paper-nanopubs/entity/total-cd-concentration-007560a0"
+        },
+        "relation": {
+          "id": "has_value",
+          "label": "has value",
+          "direction": "neutral",
+          "causal": false
+        },
+        "object": {
+          "label": "0.86 mg kg-1",
+          "normalized": "0 86 mg kg-1",
+          "uri": "https://w3id.org/paper-nanopubs/entity/0-86-mg-kg-1-1fdca6b4"
+        },
+        "qualifiers": [
+          {
+            "type": "location",
+            "text": "Ningxiang, Hunan Province"
+          }
+        ],
+        "polarity": "positive"
+      },
+      "evidence": {
+        "paragraph": "P006",
+        "quote": "The trial was established in Ningxiang, Hunan Province, on a stagnic anthrosol with an initial pH of 5.4 and a total Cd concentration of 0.86 mg kg-1.",
+        "start": 0,
+        "end": 150,
+        "abs_start": 1780,
+        "abs_end": 1930,
+        "locator": "P006 §S04 @1780-1930",
+        "role": "direct",
+        "method": "exact_sentence_run",
+        "minimality": "pass",
+        "coverage": 1.0
+      },
+      "provenance": {
+        "agent": "paper-nanopubs",
+        "method": "paragraph-scoped extraction, controlled relation mapping, minimal-evidence slicing, content-addressed serialisation",
+        "skill_version": "1.0.0",
+        "created_at": "2021-06-14T00:00:00Z",
+        "document": {
+          "identifier": "10.1016/j.geoderma.2021.114982",
+          "sha256": "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d",
+          "version": "sha256:800ffe5de9ff58e9"
+        },
+        "sources": [
+          {
+            "identifier": "10.1016/j.geoderma.2021.114982",
+            "version": "sha256:800ffe5de9ff58e9",
+            "sha256": "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d",
+            "uri": "https://w3id.org/paper-nanopubs/entity/document"
+          }
+        ],
+        "hedge": "none",
+        "confidence_basis": "direct_measurement"
+      },
+      "pubinfo": {
+        "created_at": "2021-06-14T00:00:00Z",
+        "creator": "paper-nanopubs",
+        "case_id": "demo-01",
+        "statement": "The soil carried a total Cd concentration of 0.86 mg kg-1 at establishment.",
+        "confidence": "0.90",
+        "confidence_basis": "direct_measurement",
+        "skill_version": "1.0.0",
+        "license": null
+      },
+      "uri": "https://w3id.org/paper-nanopubs/np/RAHKUpbtIEp_EPq9GCumNm1E6F",
+      "nanopub_id": "RAHKUpbtIEp_EPq9GCumNm1E6F"
+    },
+    {
+      "assertion": {
+        "id": "assertion-A017",
+        "paragraph": "P007",
+        "statement": "The biochar produced from rice straw at 500 °C had a pH of 9.8.",
+        "subject": {
+          "label": "biochar",
+          "normalized": "biochar",
+          "uri": "https://w3id.org/paper-nanopubs/entity/biochar-205fed8a"
+        },
+        "relation": {
+          "id": "has_value",
+          "label": "has value",
+          "direction": "neutral",
+          "causal": false
+        },
+        "object": {
+          "label": "9.8",
+          "normalized": "9 8",
+          "uri": "https://w3id.org/paper-nanopubs/entity/9-8-8851aafe"
+        },
+        "qualifiers": [
+          {
+            "type": "method",
+            "text": "500 °C"
+          }
+        ],
+        "polarity": "positive"
+      },
+      "evidence": {
+        "paragraph": "P007",
+        "quote": "Rice straw was pyrolysed at 500 °C for 40 min in a continuous kiln. The biochar had a pH of 9.8, a BET surface area of 42.6 m2 g-1 and an ash content of 31.4%.",
+        "start": 0,
+        "end": 159,
+        "abs_start": 2086,
+        "abs_end": 2245,
+        "locator": "P007 §S05 @2086-2245",
+        "role": "direct",
+        "method": "exact_sentence_run",
+        "minimality": "pass",
+        "coverage": 1.0
+      },
+      "provenance": {
+        "agent": "paper-nanopubs",
+        "method": "paragraph-scoped extraction, controlled relation mapping, minimal-evidence slicing, content-addressed serialisation",
+        "skill_version": "1.0.0",
+        "created_at": "2021-06-14T00:00:00Z",
+        "document": {
+          "identifier": "10.1016/j.geoderma.2021.114982",
+          "sha256": "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d",
+          "version": "sha256:800ffe5de9ff58e9"
+        },
+        "sources": [
+          {
+            "identifier": "10.1016/j.geoderma.2021.114982",
+            "version": "sha256:800ffe5de9ff58e9",
+            "sha256": "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d",
+            "uri": "https://w3id.org/paper-nanopubs/entity/document"
+          }
+        ],
+        "hedge": "none",
+        "confidence_basis": "direct_measurement"
+      },
+      "pubinfo": {
+        "created_at": "2021-06-14T00:00:00Z",
+        "creator": "paper-nanopubs",
+        "case_id": "demo-01",
+        "statement": "The biochar produced from rice straw at 500 °C had a pH of 9.8.",
+        "confidence": "0.90",
+        "confidence_basis": "direct_measurement",
+        "skill_version": "1.0.0",
+        "license": null
+      },
+      "uri": "https://w3id.org/paper-nanopubs/np/RADrkjVyieeqRocQArqBUZy3Sy",
+      "nanopub_id": "RADrkjVyieeqRocQArqBUZy3Sy"
+    },
+    {
+      "assertion": {
+        "id": "assertion-A018",
+        "paragraph": "P007",
+        "statement": "The biochar ash content was 31.4% by mass.",
+        "subject": {
+          "label": "ash content",
+          "normalized": "ash content",
+          "uri": "https://w3id.org/paper-nanopubs/entity/ash-content-db1f6694"
+        },
+        "relation": {
+          "id": "has_value",
+          "label": "has value",
+          "direction": "neutral",
+          "causal": false
+        },
+        "object": {
+          "label": "31.4%",
+          "normalized": "31 4%",
+          "uri": "https://w3id.org/paper-nanopubs/entity/31-4-9f048e3b"
+        },
+        "qualifiers": [
+          {
+            "type": "method",
+            "text": "500 °C"
+          }
+        ],
+        "polarity": "positive"
+      },
+      "evidence": {
+        "paragraph": "P007",
+        "quote": "Rice straw was pyrolysed at 500 °C for 40 min in a continuous kiln. The biochar had a pH of 9.8, a BET surface area of 42.6 m2 g-1 and an ash content of 31.4%.",
+        "start": 0,
+        "end": 159,
+        "abs_start": 2086,
+        "abs_end": 2245,
+        "locator": "P007 §S05 @2086-2245",
+        "role": "direct",
+        "method": "exact_sentence_run",
+        "minimality": "pass",
+        "coverage": 1.0
+      },
+      "provenance": {
+        "agent": "paper-nanopubs",
+        "method": "paragraph-scoped extraction, controlled relation mapping, minimal-evidence slicing, content-addressed serialisation",
+        "skill_version": "1.0.0",
+        "created_at": "2021-06-14T00:00:00Z",
+        "document": {
+          "identifier": "10.1016/j.geoderma.2021.114982",
+          "sha256": "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d",
+          "version": "sha256:800ffe5de9ff58e9"
+        },
+        "sources": [
+          {
+            "identifier": "10.1016/j.geoderma.2021.114982",
+            "version": "sha256:800ffe5de9ff58e9",
+            "sha256": "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d",
+            "uri": "https://w3id.org/paper-nanopubs/entity/document"
+          }
+        ],
+        "hedge": "none",
+        "confidence_basis": "direct_measurement"
+      },
+      "pubinfo": {
+        "created_at": "2021-06-14T00:00:00Z",
+        "creator": "paper-nanopubs",
+        "case_id": "demo-01",
+        "statement": "The biochar ash content was 31.4% by mass.",
+        "confidence": "0.90",
+        "confidence_basis": "direct_measurement",
+        "skill_version": "1.0.0",
+        "license": null
+      },
+      "uri": "https://w3id.org/paper-nanopubs/np/RAi_x3Dzd2Jg_r7HLnL3bFUyHv",
+      "nanopub_id": "RAi_x3Dzd2Jg_r7HLnL3bFUyHv"
+    },
+    {
+      "assertion": {
+        "id": "assertion-A019",
+        "paragraph": "P008",
+        "statement": "Available Cd was extracted with 0.01 M CaCl2 at a soil-to-solution ratio of 1:10.",
+        "subject": {
+          "label": "available Cd",
+          "normalized": "available cd",
+          "uri": "https://w3id.org/paper-nanopubs/entity/available-cd-17d22d07"
+        },
+        "relation": {
+          "id": "measured_by",
+          "label": "is measured by",
+          "direction": "neutral",
+          "causal": false
+        },
+        "object": {
+          "label": "0.01 M CaCl2",
+          "normalized": "0 01 m cacl2",
+          "uri": "https://w3id.org/paper-nanopubs/entity/0-01-m-cacl2-4cf2a122"
+        },
+        "qualifiers": [
+          {
+            "type": "method",
+            "text": "at a soil-to-solution ratio of 1:10"
+          }
+        ],
+        "polarity": "positive"
+      },
+      "evidence": {
+        "paragraph": "P008",
+        "quote": "Available Cd was extracted with 0.01 M CaCl2 at a soil-to-solution ratio of 1:10.",
+        "start": 114,
+        "end": 195,
+        "abs_start": 2506,
+        "abs_end": 2587,
+        "locator": "P008 §S06 @2506-2587",
+        "role": "direct",
+        "method": "exact_sentence_run",
+        "minimality": "pass",
+        "coverage": 1.0
+      },
+      "provenance": {
+        "agent": "paper-nanopubs",
+        "method": "paragraph-scoped extraction, controlled relation mapping, minimal-evidence slicing, content-addressed serialisation",
+        "skill_version": "1.0.0",
+        "created_at": "2021-06-14T00:00:00Z",
+        "document": {
+          "identifier": "10.1016/j.geoderma.2021.114982",
+          "sha256": "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d",
+          "version": "sha256:800ffe5de9ff58e9"
+        },
+        "sources": [
+          {
+            "identifier": "10.1016/j.geoderma.2021.114982",
+            "version": "sha256:800ffe5de9ff58e9",
+            "sha256": "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d",
+            "uri": "https://w3id.org/paper-nanopubs/entity/document"
+          }
+        ],
+        "hedge": "none",
+        "confidence_basis": "direct_measurement"
+      },
+      "pubinfo": {
+        "created_at": "2021-06-14T00:00:00Z",
+        "creator": "paper-nanopubs",
+        "case_id": "demo-01",
+        "statement": "Available Cd was extracted with 0.01 M CaCl2 at a soil-to-solution ratio of 1:10.",
+        "confidence": "0.90",
+        "confidence_basis": "direct_measurement",
+        "skill_version": "1.0.0",
+        "license": null
+      },
+      "uri": "https://w3id.org/paper-nanopubs/np/RAzHQSs1rs1PCjIxKVOgHJ49gB",
+      "nanopub_id": "RAzHQSs1rs1PCjIxKVOgHJ49gB"
+    },
+    {
+      "assertion": {
+        "id": "assertion-A020",
+        "paragraph": "P008",
+        "statement": "Grain Cd was determined by graphite furnace atomic absorption after microwave digestion.",
+        "subject": {
+          "label": "grain Cd",
+          "normalized": "grain cd",
+          "uri": "https://w3id.org/paper-nanopubs/entity/grain-cd-415c30e0"
+        },
+        "relation": {
+          "id": "measured_by",
+          "label": "is measured by",
+          "direction": "neutral",
+          "causal": false
+        },
+        "object": {
+          "label": "graphite furnace atomic absorption",
+          "normalized": "graphite furnace atomic absorption",
+          "uri": "https://w3id.org/paper-nanopubs/entity/graphite-furnace-atomic-absorption-1b71a973"
+        },
+        "qualifiers": [
+          {
+            "type": "method",
+            "text": "after microwave digestion"
+          }
+        ],
+        "polarity": "positive"
+      },
+      "evidence": {
+        "paragraph": "P008",
+        "quote": "Grain Cd was determined by graphite furnace atomic absorption after microwave digestion.",
+        "start": 196,
+        "end": 284,
+        "abs_start": 2588,
+        "abs_end": 2676,
+        "locator": "P008 §S06 @2588-2676",
+        "role": "direct",
+        "method": "exact_sentence_run",
+        "minimality": "pass",
+        "coverage": 1.0
+      },
+      "provenance": {
+        "agent": "paper-nanopubs",
+        "method": "paragraph-scoped extraction, controlled relation mapping, minimal-evidence slicing, content-addressed serialisation",
+        "skill_version": "1.0.0",
+        "created_at": "2021-06-14T00:00:00Z",
+        "document": {
+          "identifier": "10.1016/j.geoderma.2021.114982",
+          "sha256": "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d",
+          "version": "sha256:800ffe5de9ff58e9"
+        },
+        "sources": [
+          {
+            "identifier": "10.1016/j.geoderma.2021.114982",
+            "version": "sha256:800ffe5de9ff58e9",
+            "sha256": "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d",
+            "uri": "https://w3id.org/paper-nanopubs/entity/document"
+          }
+        ],
+        "hedge": "none",
+        "confidence_basis": "direct_measurement"
+      },
+      "pubinfo": {
+        "created_at": "2021-06-14T00:00:00Z",
+        "creator": "paper-nanopubs",
+        "case_id": "demo-01",
+        "statement": "Grain Cd was determined by graphite furnace atomic absorption after microwave digestion.",
+        "confidence": "0.90",
+        "confidence_basis": "direct_measurement",
+        "skill_version": "1.0.0",
+        "license": null
+      },
+      "uri": "https://w3id.org/paper-nanopubs/np/RAxjMfYx1hPJAHNyG7Zhn7XbAN",
+      "nanopub_id": "RAxjMfYx1hPJAHNyG7Zhn7XbAN"
+    },
+    {
+      "assertion": {
+        "id": "assertion-A021",
+        "paragraph": "P010",
+        "statement": "The largest CEC gain was 5.4 cmol kg-1 at 40 t ha-1 in the first season.",
+        "subject": {
+          "label": "gain",
+          "normalized": "gain",
+          "uri": "https://w3id.org/paper-nanopubs/entity/gain-5fe05a50"
+        },
+        "relation": {
+          "id": "has_value",
+          "label": "has value",
+          "direction": "neutral",
+          "causal": false
+        },
+        "object": {
+          "label": "5.4 cmol kg-1",
+          "normalized": "5 4 cmol kg-1",
+          "uri": "https://w3id.org/paper-nanopubs/entity/5-4-cmol-kg-1-65a5cbc5"
+        },
+        "qualifiers": [
+          {
+            "type": "dose",
+            "text": "40 t ha-1"
+          }
+        ],
+        "polarity": "positive"
+      },
+      "evidence": {
+        "paragraph": "P010",
+        "quote": "The largest gain, 5.4 cmol kg-1, was recorded at 40 t ha-1 in the first season.",
+        "start": 113,
+        "end": 192,
+        "abs_start": 3171,
+        "abs_end": 3250,
+        "locator": "P010 §S08 @3171-3250",
+        "role": "direct",
+        "method": "exact_sentence_run",
+        "minimality": "pass",
+        "coverage": 1.0
+      },
+      "provenance": {
+        "agent": "paper-nanopubs",
+        "method": "paragraph-scoped extraction, controlled relation mapping, minimal-evidence slicing, content-addressed serialisation",
+        "skill_version": "1.0.0",
+        "created_at": "2021-06-14T00:00:00Z",
+        "document": {
+          "identifier": "10.1016/j.geoderma.2021.114982",
+          "sha256": "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d",
+          "version": "sha256:800ffe5de9ff58e9"
+        },
+        "sources": [
+          {
+            "identifier": "10.1016/j.geoderma.2021.114982",
+            "version": "sha256:800ffe5de9ff58e9",
+            "sha256": "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d",
+            "uri": "https://w3id.org/paper-nanopubs/entity/document"
+          }
+        ],
+        "hedge": "none",
+        "confidence_basis": "reported_statistic"
+      },
+      "pubinfo": {
+        "created_at": "2021-06-14T00:00:00Z",
+        "creator": "paper-nanopubs",
+        "case_id": "demo-01",
+        "statement": "The largest CEC gain was 5.4 cmol kg-1 at 40 t ha-1 in the first season.",
+        "confidence": "0.80",
+        "confidence_basis": "reported_statistic",
+        "skill_version": "1.0.0",
+        "license": null
+      },
+      "uri": "https://w3id.org/paper-nanopubs/np/RAv-Jn5NsnNRDLlnWZ3RXseLjy",
+      "nanopub_id": "RAv-Jn5NsnNRDLlnWZ3RXseLjy"
+    },
+    {
+      "assertion": {
+        "id": "assertion-A022",
+        "paragraph": "P011",
+        "statement": "Available Cd fell by 29.8% at 20 t ha-1 in the first season.",
+        "subject": {
+          "label": "available Cd",
+          "normalized": "available cd",
+          "uri": "https://w3id.org/paper-nanopubs/entity/available-cd-17d22d07"
+        },
+        "relation": {
+          "id": "decreases",
+          "label": "decreases",
+          "direction": "decrease",
+          "causal": false
+        },
+        "object": {
+          "label": "29.8%",
+          "normalized": "29 8%",
+          "uri": "https://w3id.org/paper-nanopubs/entity/29-8-02f604e3"
+        },
+        "qualifiers": [
+          {
+            "type": "dose",
+            "text": "20 t ha-1"
+          }
+        ],
+        "polarity": "positive"
+      },
+      "evidence": {
+        "paragraph": "P011",
+        "quote": "The reduction was smaller at 20 t ha-1 (29.8%) and smaller again in the third season (18.3%). Grain Cd tracked available Cd across all treatments, and the relationship was linear with an R2 of 0.87.",
+        "start": 107,
+        "end": 305,
+        "abs_start": 3554,
+        "abs_end": 3752,
+        "locator": "P011 §S09 @3554-3752",
+        "role": "direct",
+        "method": "exact_sentence_run",
+        "minimality": "pass",
+        "coverage": 1.0
+      },
+      "provenance": {
+        "agent": "paper-nanopubs",
+        "method": "paragraph-scoped extraction, controlled relation mapping, minimal-evidence slicing, content-addressed serialisation",
+        "skill_version": "1.0.0",
+        "created_at": "2021-06-14T00:00:00Z",
+        "document": {
+          "identifier": "10.1016/j.geoderma.2021.114982",
+          "sha256": "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d",
+          "version": "sha256:800ffe5de9ff58e9"
+        },
+        "sources": [
+          {
+            "identifier": "10.1016/j.geoderma.2021.114982",
+            "version": "sha256:800ffe5de9ff58e9",
+            "sha256": "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d",
+            "uri": "https://w3id.org/paper-nanopubs/entity/document"
+          }
+        ],
+        "hedge": "none",
+        "confidence_basis": "reported_statistic"
+      },
+      "pubinfo": {
+        "created_at": "2021-06-14T00:00:00Z",
+        "creator": "paper-nanopubs",
+        "case_id": "demo-01",
+        "statement": "Available Cd fell by 29.8% at 20 t ha-1 in the first season.",
+        "confidence": "0.80",
+        "confidence_basis": "reported_statistic",
+        "skill_version": "1.0.0",
+        "license": null
+      },
+      "uri": "https://w3id.org/paper-nanopubs/np/RAIGxIub0SAXhcWaEzdE4FIeT3",
+      "nanopub_id": "RAIGxIub0SAXhcWaEzdE4FIeT3"
+    },
+    {
+      "assertion": {
+        "id": "assertion-A023",
+        "paragraph": "P004",
+        "statement": "Grain Cd in the control was 0.21 mg kg-1.",
+        "subject": {
+          "label": "grain Cd",
+          "normalized": "grain cd",
+          "uri": "https://w3id.org/paper-nanopubs/entity/grain-cd-415c30e0"
+        },
+        "relation": {
+          "id": "has_value",
+          "label": "has value",
+          "direction": "neutral",
+          "causal": false
+        },
+        "object": {
+          "label": "0.21 mg kg-1",
+          "normalized": "0 21 mg kg-1",
+          "uri": "https://w3id.org/paper-nanopubs/entity/0-21-mg-kg-1-dc071fb0"
+        },
+        "qualifiers": [
+          {
+            "type": "comparator",
+            "text": "in the control"
+          }
+        ],
+        "polarity": "positive"
+      },
+      "evidence": {
+        "paragraph": "P004",
+        "quote": "Grain Cd was 0.09 mg kg-1 at 40 t ha-1 against 0.21 mg kg-1 in the control.",
+        "start": 450,
+        "end": 525,
+        "abs_start": 686,
+        "abs_end": 761,
+        "locator": "P004 §S01 @686-761",
+        "role": "direct",
+        "method": "exact_sentence_run",
+        "minimality": "pass",
+        "coverage": 1.0
+      },
+      "provenance": {
+        "agent": "paper-nanopubs",
+        "method": "paragraph-scoped extraction, controlled relation mapping, minimal-evidence slicing, content-addressed serialisation",
+        "skill_version": "1.0.0",
+        "created_at": "2021-06-14T00:00:00Z",
+        "document": {
+          "identifier": "10.1016/j.geoderma.2021.114982",
+          "sha256": "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d",
+          "version": "sha256:800ffe5de9ff58e9"
+        },
+        "sources": [
+          {
+            "identifier": "10.1016/j.geoderma.2021.114982",
+            "version": "sha256:800ffe5de9ff58e9",
+            "sha256": "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d",
+            "uri": "https://w3id.org/paper-nanopubs/entity/document"
+          }
+        ],
+        "hedge": "none",
+        "confidence_basis": "direct_measurement"
+      },
+      "pubinfo": {
+        "created_at": "2021-06-14T00:00:00Z",
+        "creator": "paper-nanopubs",
+        "case_id": "demo-01",
+        "statement": "Grain Cd in the control was 0.21 mg kg-1.",
+        "confidence": "0.90",
+        "confidence_basis": "direct_measurement",
+        "skill_version": "1.0.0",
+        "license": null
+      },
+      "uri": "https://w3id.org/paper-nanopubs/np/RAYbTo4SS9VI3_wx-cxMiUB3CL",
+      "nanopub_id": "RAYbTo4SS9VI3_wx-cxMiUB3CL"
+    }
+  ]
+}

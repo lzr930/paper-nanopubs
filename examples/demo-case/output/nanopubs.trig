@@ -1,0 +1,1601 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix np: <http://www.nanopub.org/nschema#> .
+@prefix npx: <https://w3id.org/paper-nanopubs/ns#> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rel: <https://w3id.org/paper-nanopubs/relation/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/paper-nanopubs/np/RApR6JtmWtE7SN0bIBOp13WH1F> {
+    <https://w3id.org/paper-nanopubs/np/RApR6JtmWtE7SN0bIBOp13WH1F> a np:Nanopublication ;
+        np:hasAssertion <https://w3id.org/paper-nanopubs/np/RApR6JtmWtE7SN0bIBOp13WH1F#assertion> ;
+        np:hasProvenance <https://w3id.org/paper-nanopubs/np/RApR6JtmWtE7SN0bIBOp13WH1F#provenance> ;
+        np:hasPublicationInfo <https://w3id.org/paper-nanopubs/np/RApR6JtmWtE7SN0bIBOp13WH1F#pubinfo> .
+}
+
+<https://w3id.org/paper-nanopubs/np/RApR6JtmWtE7SN0bIBOp13WH1F#assertion> {
+    _:doc dct:identifier "10.1016/j.geoderma.2021.114982" .
+    _:doc npx:sha256 "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d" .
+    _:q1 npx:qualifierText "at the highest rate" .
+    _:q1 npx:qualifierType "condition" .
+    _:q2 npx:qualifierText "first season" .
+    _:q2 npx:qualifierType "timepoint" .
+    npx:P004 a npx:Paragraph .
+    npx:P004 npx:locator "P004 §S01 @547-685" .
+    npx:P004 npx:sourceDocument _:doc .
+    npx:assertion-A001 a npx:Assertion .
+    npx:assertion-A001 npx:object <https://w3id.org/paper-nanopubs/entity/16-8-cmol-kg-1-6711c0bf> .
+    npx:assertion-A001 npx:polarity "positive" .
+    npx:assertion-A001 npx:qualifier _:q1 .
+    npx:assertion-A001 npx:qualifier _:q2 .
+    npx:assertion-A001 npx:relation <https://w3id.org/paper-nanopubs/relation/increases> .
+    npx:assertion-A001 npx:statedIn npx:P004 .
+    npx:assertion-A001 npx:statement "CEC increased from 11.4 to 16.8 cmol kg-1 at the highest rate in the first season." .
+    npx:assertion-A001 npx:subject <https://w3id.org/paper-nanopubs/entity/cec-6f34a195> .
+}
+
+<https://w3id.org/paper-nanopubs/np/RApR6JtmWtE7SN0bIBOp13WH1F#provenance> {
+    <https://w3id.org/paper-nanopubs/np/RApR6JtmWtE7SN0bIBOp13WH1F#provenance> a npx:Provenance .
+    <https://w3id.org/paper-nanopubs/np/RApR6JtmWtE7SN0bIBOp13WH1F#provenance> npx:assertion <https://w3id.org/paper-nanopubs/np/RApR6JtmWtE7SN0bIBOp13WH1F#assertion> .
+    <https://w3id.org/paper-nanopubs/np/RApR6JtmWtE7SN0bIBOp13WH1F#provenance> npx:derivedBy <https://w3id.org/paper-nanopubs/np/agent/paper-nanopubs> .
+    <https://w3id.org/paper-nanopubs/np/RApR6JtmWtE7SN0bIBOp13WH1F#provenance> npx:evidenceNode _:e1 .
+    <https://w3id.org/paper-nanopubs/np/RApR6JtmWtE7SN0bIBOp13WH1F#provenance> npx:method "paragraph-scoped extraction, controlled relation mapping, minimal-evidence slicing, content-addressed serialisation" .
+    <https://w3id.org/paper-nanopubs/np/RApR6JtmWtE7SN0bIBOp13WH1F#provenance> npx:skillVersion "1.0.0" .
+    <https://w3id.org/paper-nanopubs/np/RApR6JtmWtE7SN0bIBOp13WH1F#provenance> npx:source _:s1 .
+    <https://w3id.org/paper-nanopubs/np/RApR6JtmWtE7SN0bIBOp13WH1F#provenance> prov:wasGeneratedBy _:a1 .
+    _:a1 prov:startedAtTime "2021-06-14T00:00:00Z"^^xsd:dateTime .
+    _:e1 npx:documentOffsetEnd "685"^^xsd:integer .
+    _:e1 npx:documentOffsetStart "547"^^xsd:integer .
+    _:e1 npx:evidenceRole "direct" .
+    _:e1 npx:locator "P004 §S01 @547-685" .
+    _:e1 npx:minimality "pass" .
+    _:e1 npx:paragraphOffsetEnd "449"^^xsd:integer .
+    _:e1 npx:paragraphOffsetStart "311"^^xsd:integer .
+    _:e1 npx:quote "CEC increased from 11.4 to 16.8 cmol kg-1 at the highest rate in the first season, and available Cd fell by 42.6% relative to the control." .
+    _:e1 npx:sourceParagraph npx:P004 .
+    _:s1 dct:identifier "10.1016/j.geoderma.2021.114982" .
+    _:s1 npx:sha256 "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d" .
+    _:s1 npx:version "sha256:800ffe5de9ff58e9" .
+}
+
+<https://w3id.org/paper-nanopubs/np/RApR6JtmWtE7SN0bIBOp13WH1F#pubinfo> {
+    <https://w3id.org/paper-nanopubs/np/RApR6JtmWtE7SN0bIBOp13WH1F#pubinfo> a npx:PublicationInfo .
+    <https://w3id.org/paper-nanopubs/np/RApR6JtmWtE7SN0bIBOp13WH1F#pubinfo> npx:assertion <https://w3id.org/paper-nanopubs/np/RApR6JtmWtE7SN0bIBOp13WH1F#assertion> .
+    <https://w3id.org/paper-nanopubs/np/RApR6JtmWtE7SN0bIBOp13WH1F#pubinfo> npx:caseId "demo-01" .
+    <https://w3id.org/paper-nanopubs/np/RApR6JtmWtE7SN0bIBOp13WH1F#pubinfo> npx:confidence "0.80"^^xsd:decimal .
+    <https://w3id.org/paper-nanopubs/np/RApR6JtmWtE7SN0bIBOp13WH1F#pubinfo> npx:confidenceBasis "reported_statistic" .
+    <https://w3id.org/paper-nanopubs/np/RApR6JtmWtE7SN0bIBOp13WH1F#pubinfo> npx:skillVersion "1.0.0" .
+    <https://w3id.org/paper-nanopubs/np/RApR6JtmWtE7SN0bIBOp13WH1F#pubinfo> npx:statement "CEC increased from 11.4 to 16.8 cmol kg-1 at the highest rate in the first season." .
+    <https://w3id.org/paper-nanopubs/np/RApR6JtmWtE7SN0bIBOp13WH1F#pubinfo> pav:createdBy <https://w3id.org/paper-nanopubs/np/agent/paper-nanopubs> .
+    <https://w3id.org/paper-nanopubs/np/RApR6JtmWtE7SN0bIBOp13WH1F#pubinfo> prov:generatedAtTime "2021-06-14T00:00:00Z"^^xsd:dateTime .
+}
+
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix np: <http://www.nanopub.org/nschema#> .
+@prefix npx: <https://w3id.org/paper-nanopubs/ns#> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rel: <https://w3id.org/paper-nanopubs/relation/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/paper-nanopubs/np/RAneeLTKTr-bt6J_d_ZcsICDjL> {
+    <https://w3id.org/paper-nanopubs/np/RAneeLTKTr-bt6J_d_ZcsICDjL> a np:Nanopublication ;
+        np:hasAssertion <https://w3id.org/paper-nanopubs/np/RAneeLTKTr-bt6J_d_ZcsICDjL#assertion> ;
+        np:hasProvenance <https://w3id.org/paper-nanopubs/np/RAneeLTKTr-bt6J_d_ZcsICDjL#provenance> ;
+        np:hasPublicationInfo <https://w3id.org/paper-nanopubs/np/RAneeLTKTr-bt6J_d_ZcsICDjL#pubinfo> .
+}
+
+<https://w3id.org/paper-nanopubs/np/RAneeLTKTr-bt6J_d_ZcsICDjL#assertion> {
+    _:doc dct:identifier "10.1016/j.geoderma.2021.114982" .
+    _:doc npx:sha256 "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d" .
+    _:q1 npx:qualifierText "relative to the control" .
+    _:q1 npx:qualifierType "comparator" .
+    npx:P004 a npx:Paragraph .
+    npx:P004 npx:locator "P004 §S01 @547-685" .
+    npx:P004 npx:sourceDocument _:doc .
+    npx:assertion-A002 a npx:Assertion .
+    npx:assertion-A002 npx:object <https://w3id.org/paper-nanopubs/entity/42-6-b30ff706> .
+    npx:assertion-A002 npx:polarity "positive" .
+    npx:assertion-A002 npx:qualifier _:q1 .
+    npx:assertion-A002 npx:relation <https://w3id.org/paper-nanopubs/relation/decreases> .
+    npx:assertion-A002 npx:statedIn npx:P004 .
+    npx:assertion-A002 npx:statement "Available Cd fell by 42.6% relative to the control." .
+    npx:assertion-A002 npx:subject <https://w3id.org/paper-nanopubs/entity/available-cd-17d22d07> .
+}
+
+<https://w3id.org/paper-nanopubs/np/RAneeLTKTr-bt6J_d_ZcsICDjL#provenance> {
+    <https://w3id.org/paper-nanopubs/np/RAneeLTKTr-bt6J_d_ZcsICDjL#provenance> a npx:Provenance .
+    <https://w3id.org/paper-nanopubs/np/RAneeLTKTr-bt6J_d_ZcsICDjL#provenance> npx:assertion <https://w3id.org/paper-nanopubs/np/RAneeLTKTr-bt6J_d_ZcsICDjL#assertion> .
+    <https://w3id.org/paper-nanopubs/np/RAneeLTKTr-bt6J_d_ZcsICDjL#provenance> npx:derivedBy <https://w3id.org/paper-nanopubs/np/agent/paper-nanopubs> .
+    <https://w3id.org/paper-nanopubs/np/RAneeLTKTr-bt6J_d_ZcsICDjL#provenance> npx:evidenceNode _:e1 .
+    <https://w3id.org/paper-nanopubs/np/RAneeLTKTr-bt6J_d_ZcsICDjL#provenance> npx:method "paragraph-scoped extraction, controlled relation mapping, minimal-evidence slicing, content-addressed serialisation" .
+    <https://w3id.org/paper-nanopubs/np/RAneeLTKTr-bt6J_d_ZcsICDjL#provenance> npx:skillVersion "1.0.0" .
+    <https://w3id.org/paper-nanopubs/np/RAneeLTKTr-bt6J_d_ZcsICDjL#provenance> npx:source _:s1 .
+    <https://w3id.org/paper-nanopubs/np/RAneeLTKTr-bt6J_d_ZcsICDjL#provenance> prov:wasGeneratedBy _:a1 .
+    _:a1 prov:startedAtTime "2021-06-14T00:00:00Z"^^xsd:dateTime .
+    _:e1 npx:documentOffsetEnd "685"^^xsd:integer .
+    _:e1 npx:documentOffsetStart "547"^^xsd:integer .
+    _:e1 npx:evidenceRole "direct" .
+    _:e1 npx:locator "P004 §S01 @547-685" .
+    _:e1 npx:minimality "pass" .
+    _:e1 npx:paragraphOffsetEnd "449"^^xsd:integer .
+    _:e1 npx:paragraphOffsetStart "311"^^xsd:integer .
+    _:e1 npx:quote "CEC increased from 11.4 to 16.8 cmol kg-1 at the highest rate in the first season, and available Cd fell by 42.6% relative to the control." .
+    _:e1 npx:sourceParagraph npx:P004 .
+    _:s1 dct:identifier "10.1016/j.geoderma.2021.114982" .
+    _:s1 npx:sha256 "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d" .
+    _:s1 npx:version "sha256:800ffe5de9ff58e9" .
+}
+
+<https://w3id.org/paper-nanopubs/np/RAneeLTKTr-bt6J_d_ZcsICDjL#pubinfo> {
+    <https://w3id.org/paper-nanopubs/np/RAneeLTKTr-bt6J_d_ZcsICDjL#pubinfo> a npx:PublicationInfo .
+    <https://w3id.org/paper-nanopubs/np/RAneeLTKTr-bt6J_d_ZcsICDjL#pubinfo> npx:assertion <https://w3id.org/paper-nanopubs/np/RAneeLTKTr-bt6J_d_ZcsICDjL#assertion> .
+    <https://w3id.org/paper-nanopubs/np/RAneeLTKTr-bt6J_d_ZcsICDjL#pubinfo> npx:caseId "demo-01" .
+    <https://w3id.org/paper-nanopubs/np/RAneeLTKTr-bt6J_d_ZcsICDjL#pubinfo> npx:confidence "0.80"^^xsd:decimal .
+    <https://w3id.org/paper-nanopubs/np/RAneeLTKTr-bt6J_d_ZcsICDjL#pubinfo> npx:confidenceBasis "reported_statistic" .
+    <https://w3id.org/paper-nanopubs/np/RAneeLTKTr-bt6J_d_ZcsICDjL#pubinfo> npx:skillVersion "1.0.0" .
+    <https://w3id.org/paper-nanopubs/np/RAneeLTKTr-bt6J_d_ZcsICDjL#pubinfo> npx:statement "Available Cd fell by 42.6% relative to the control." .
+    <https://w3id.org/paper-nanopubs/np/RAneeLTKTr-bt6J_d_ZcsICDjL#pubinfo> pav:createdBy <https://w3id.org/paper-nanopubs/np/agent/paper-nanopubs> .
+    <https://w3id.org/paper-nanopubs/np/RAneeLTKTr-bt6J_d_ZcsICDjL#pubinfo> prov:generatedAtTime "2021-06-14T00:00:00Z"^^xsd:dateTime .
+}
+
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix np: <http://www.nanopub.org/nschema#> .
+@prefix npx: <https://w3id.org/paper-nanopubs/ns#> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rel: <https://w3id.org/paper-nanopubs/relation/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/paper-nanopubs/np/RAu2fQlmB6pLgJLJN7lSphD6Rf> {
+    <https://w3id.org/paper-nanopubs/np/RAu2fQlmB6pLgJLJN7lSphD6Rf> a np:Nanopublication ;
+        np:hasAssertion <https://w3id.org/paper-nanopubs/np/RAu2fQlmB6pLgJLJN7lSphD6Rf#assertion> ;
+        np:hasProvenance <https://w3id.org/paper-nanopubs/np/RAu2fQlmB6pLgJLJN7lSphD6Rf#provenance> ;
+        np:hasPublicationInfo <https://w3id.org/paper-nanopubs/np/RAu2fQlmB6pLgJLJN7lSphD6Rf#pubinfo> .
+}
+
+<https://w3id.org/paper-nanopubs/np/RAu2fQlmB6pLgJLJN7lSphD6Rf#assertion> {
+    _:doc dct:identifier "10.1016/j.geoderma.2021.114982" .
+    _:doc npx:sha256 "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d" .
+    _:q1 npx:qualifierText "40 t ha-1" .
+    _:q1 npx:qualifierType "dose" .
+    _:q2 npx:qualifierText "in the control" .
+    _:q2 npx:qualifierType "comparator" .
+    npx:P004 a npx:Paragraph .
+    npx:P004 npx:locator "P004 §S01 @686-761" .
+    npx:P004 npx:sourceDocument _:doc .
+    npx:assertion-A003 a npx:Assertion .
+    npx:assertion-A003 npx:object <https://w3id.org/paper-nanopubs/entity/0-09-mg-kg-1-4075b71b> .
+    npx:assertion-A003 npx:polarity "positive" .
+    npx:assertion-A003 npx:qualifier _:q1 .
+    npx:assertion-A003 npx:qualifier _:q2 .
+    npx:assertion-A003 npx:relation <https://w3id.org/paper-nanopubs/relation/has_value> .
+    npx:assertion-A003 npx:statedIn npx:P004 .
+    npx:assertion-A003 npx:statement "Grain Cd was 0.09 mg kg-1 at 40 t ha-1 against 0.21 mg kg-1 in the control." .
+    npx:assertion-A003 npx:subject <https://w3id.org/paper-nanopubs/entity/grain-cd-415c30e0> .
+}
+
+<https://w3id.org/paper-nanopubs/np/RAu2fQlmB6pLgJLJN7lSphD6Rf#provenance> {
+    <https://w3id.org/paper-nanopubs/np/RAu2fQlmB6pLgJLJN7lSphD6Rf#provenance> a npx:Provenance .
+    <https://w3id.org/paper-nanopubs/np/RAu2fQlmB6pLgJLJN7lSphD6Rf#provenance> npx:assertion <https://w3id.org/paper-nanopubs/np/RAu2fQlmB6pLgJLJN7lSphD6Rf#assertion> .
+    <https://w3id.org/paper-nanopubs/np/RAu2fQlmB6pLgJLJN7lSphD6Rf#provenance> npx:derivedBy <https://w3id.org/paper-nanopubs/np/agent/paper-nanopubs> .
+    <https://w3id.org/paper-nanopubs/np/RAu2fQlmB6pLgJLJN7lSphD6Rf#provenance> npx:evidenceNode _:e1 .
+    <https://w3id.org/paper-nanopubs/np/RAu2fQlmB6pLgJLJN7lSphD6Rf#provenance> npx:method "paragraph-scoped extraction, controlled relation mapping, minimal-evidence slicing, content-addressed serialisation" .
+    <https://w3id.org/paper-nanopubs/np/RAu2fQlmB6pLgJLJN7lSphD6Rf#provenance> npx:skillVersion "1.0.0" .
+    <https://w3id.org/paper-nanopubs/np/RAu2fQlmB6pLgJLJN7lSphD6Rf#provenance> npx:source _:s1 .
+    <https://w3id.org/paper-nanopubs/np/RAu2fQlmB6pLgJLJN7lSphD6Rf#provenance> prov:wasGeneratedBy _:a1 .
+    _:a1 prov:startedAtTime "2021-06-14T00:00:00Z"^^xsd:dateTime .
+    _:e1 npx:documentOffsetEnd "761"^^xsd:integer .
+    _:e1 npx:documentOffsetStart "686"^^xsd:integer .
+    _:e1 npx:evidenceRole "direct" .
+    _:e1 npx:locator "P004 §S01 @686-761" .
+    _:e1 npx:minimality "pass" .
+    _:e1 npx:paragraphOffsetEnd "525"^^xsd:integer .
+    _:e1 npx:paragraphOffsetStart "450"^^xsd:integer .
+    _:e1 npx:quote "Grain Cd was 0.09 mg kg-1 at 40 t ha-1 against 0.21 mg kg-1 in the control." .
+    _:e1 npx:sourceParagraph npx:P004 .
+    _:s1 dct:identifier "10.1016/j.geoderma.2021.114982" .
+    _:s1 npx:sha256 "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d" .
+    _:s1 npx:version "sha256:800ffe5de9ff58e9" .
+}
+
+<https://w3id.org/paper-nanopubs/np/RAu2fQlmB6pLgJLJN7lSphD6Rf#pubinfo> {
+    <https://w3id.org/paper-nanopubs/np/RAu2fQlmB6pLgJLJN7lSphD6Rf#pubinfo> a npx:PublicationInfo .
+    <https://w3id.org/paper-nanopubs/np/RAu2fQlmB6pLgJLJN7lSphD6Rf#pubinfo> npx:assertion <https://w3id.org/paper-nanopubs/np/RAu2fQlmB6pLgJLJN7lSphD6Rf#assertion> .
+    <https://w3id.org/paper-nanopubs/np/RAu2fQlmB6pLgJLJN7lSphD6Rf#pubinfo> npx:caseId "demo-01" .
+    <https://w3id.org/paper-nanopubs/np/RAu2fQlmB6pLgJLJN7lSphD6Rf#pubinfo> npx:confidence "0.90"^^xsd:decimal .
+    <https://w3id.org/paper-nanopubs/np/RAu2fQlmB6pLgJLJN7lSphD6Rf#pubinfo> npx:confidenceBasis "direct_measurement" .
+    <https://w3id.org/paper-nanopubs/np/RAu2fQlmB6pLgJLJN7lSphD6Rf#pubinfo> npx:skillVersion "1.0.0" .
+    <https://w3id.org/paper-nanopubs/np/RAu2fQlmB6pLgJLJN7lSphD6Rf#pubinfo> npx:statement "Grain Cd was 0.09 mg kg-1 at 40 t ha-1 against 0.21 mg kg-1 in the control." .
+    <https://w3id.org/paper-nanopubs/np/RAu2fQlmB6pLgJLJN7lSphD6Rf#pubinfo> pav:createdBy <https://w3id.org/paper-nanopubs/np/agent/paper-nanopubs> .
+    <https://w3id.org/paper-nanopubs/np/RAu2fQlmB6pLgJLJN7lSphD6Rf#pubinfo> prov:generatedAtTime "2021-06-14T00:00:00Z"^^xsd:dateTime .
+}
+
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix np: <http://www.nanopub.org/nschema#> .
+@prefix npx: <https://w3id.org/paper-nanopubs/ns#> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rel: <https://w3id.org/paper-nanopubs/relation/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/paper-nanopubs/np/RAEqF6FzKcZcJ-BOfe2n6mCJsj> {
+    <https://w3id.org/paper-nanopubs/np/RAEqF6FzKcZcJ-BOfe2n6mCJsj> a np:Nanopublication ;
+        np:hasAssertion <https://w3id.org/paper-nanopubs/np/RAEqF6FzKcZcJ-BOfe2n6mCJsj#assertion> ;
+        np:hasProvenance <https://w3id.org/paper-nanopubs/np/RAEqF6FzKcZcJ-BOfe2n6mCJsj#provenance> ;
+        np:hasPublicationInfo <https://w3id.org/paper-nanopubs/np/RAEqF6FzKcZcJ-BOfe2n6mCJsj#pubinfo> .
+}
+
+<https://w3id.org/paper-nanopubs/np/RAEqF6FzKcZcJ-BOfe2n6mCJsj#assertion> {
+    _:doc dct:identifier "10.1016/j.geoderma.2021.114982" .
+    _:doc npx:sha256 "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d" .
+    _:q1 npx:qualifierText "third season" .
+    _:q1 npx:qualifierType "timepoint" .
+    npx:P004 a npx:Paragraph .
+    npx:P004 npx:locator "P004 §S01 @762-886" .
+    npx:P004 npx:sourceDocument _:doc .
+    npx:assertion-A004 a npx:Assertion .
+    npx:assertion-A004 npx:object <https://w3id.org/paper-nanopubs/entity/2-1-cmol-kg-1-af098f78> .
+    npx:assertion-A004 npx:polarity "positive" .
+    npx:assertion-A004 npx:qualifier _:q1 .
+    npx:assertion-A004 npx:relation <https://w3id.org/paper-nanopubs/relation/has_value> .
+    npx:assertion-A004 npx:statedIn npx:P004 .
+    npx:assertion-A004 npx:statement "The CEC gain in the third season was only 2.1 cmol kg-1." .
+    npx:assertion-A004 npx:subject <https://w3id.org/paper-nanopubs/entity/cec-gain-da23535b> .
+}
+
+<https://w3id.org/paper-nanopubs/np/RAEqF6FzKcZcJ-BOfe2n6mCJsj#provenance> {
+    <https://w3id.org/paper-nanopubs/np/RAEqF6FzKcZcJ-BOfe2n6mCJsj#provenance> a npx:Provenance .
+    <https://w3id.org/paper-nanopubs/np/RAEqF6FzKcZcJ-BOfe2n6mCJsj#provenance> npx:assertion <https://w3id.org/paper-nanopubs/np/RAEqF6FzKcZcJ-BOfe2n6mCJsj#assertion> .
+    <https://w3id.org/paper-nanopubs/np/RAEqF6FzKcZcJ-BOfe2n6mCJsj#provenance> npx:derivedBy <https://w3id.org/paper-nanopubs/np/agent/paper-nanopubs> .
+    <https://w3id.org/paper-nanopubs/np/RAEqF6FzKcZcJ-BOfe2n6mCJsj#provenance> npx:evidenceNode _:e1 .
+    <https://w3id.org/paper-nanopubs/np/RAEqF6FzKcZcJ-BOfe2n6mCJsj#provenance> npx:method "paragraph-scoped extraction, controlled relation mapping, minimal-evidence slicing, content-addressed serialisation" .
+    <https://w3id.org/paper-nanopubs/np/RAEqF6FzKcZcJ-BOfe2n6mCJsj#provenance> npx:skillVersion "1.0.0" .
+    <https://w3id.org/paper-nanopubs/np/RAEqF6FzKcZcJ-BOfe2n6mCJsj#provenance> npx:source _:s1 .
+    <https://w3id.org/paper-nanopubs/np/RAEqF6FzKcZcJ-BOfe2n6mCJsj#provenance> prov:wasGeneratedBy _:a1 .
+    _:a1 prov:startedAtTime "2021-06-14T00:00:00Z"^^xsd:dateTime .
+    _:e1 npx:documentOffsetEnd "886"^^xsd:integer .
+    _:e1 npx:documentOffsetStart "762"^^xsd:integer .
+    _:e1 npx:evidenceRole "direct" .
+    _:e1 npx:locator "P004 §S01 @762-886" .
+    _:e1 npx:minimality "pass" .
+    _:e1 npx:paragraphOffsetEnd "650"^^xsd:integer .
+    _:e1 npx:paragraphOffsetStart "526"^^xsd:integer .
+    _:e1 npx:quote "The effect weakened in the third season, where the CEC gain was only 2.1 cmol kg-1 and available Cd reduction fell to 18.3%." .
+    _:e1 npx:sourceParagraph npx:P004 .
+    _:s1 dct:identifier "10.1016/j.geoderma.2021.114982" .
+    _:s1 npx:sha256 "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d" .
+    _:s1 npx:version "sha256:800ffe5de9ff58e9" .
+}
+
+<https://w3id.org/paper-nanopubs/np/RAEqF6FzKcZcJ-BOfe2n6mCJsj#pubinfo> {
+    <https://w3id.org/paper-nanopubs/np/RAEqF6FzKcZcJ-BOfe2n6mCJsj#pubinfo> a npx:PublicationInfo .
+    <https://w3id.org/paper-nanopubs/np/RAEqF6FzKcZcJ-BOfe2n6mCJsj#pubinfo> npx:assertion <https://w3id.org/paper-nanopubs/np/RAEqF6FzKcZcJ-BOfe2n6mCJsj#assertion> .
+    <https://w3id.org/paper-nanopubs/np/RAEqF6FzKcZcJ-BOfe2n6mCJsj#pubinfo> npx:caseId "demo-01" .
+    <https://w3id.org/paper-nanopubs/np/RAEqF6FzKcZcJ-BOfe2n6mCJsj#pubinfo> npx:confidence "0.80"^^xsd:decimal .
+    <https://w3id.org/paper-nanopubs/np/RAEqF6FzKcZcJ-BOfe2n6mCJsj#pubinfo> npx:confidenceBasis "reported_statistic" .
+    <https://w3id.org/paper-nanopubs/np/RAEqF6FzKcZcJ-BOfe2n6mCJsj#pubinfo> npx:skillVersion "1.0.0" .
+    <https://w3id.org/paper-nanopubs/np/RAEqF6FzKcZcJ-BOfe2n6mCJsj#pubinfo> npx:statement "The CEC gain in the third season was only 2.1 cmol kg-1." .
+    <https://w3id.org/paper-nanopubs/np/RAEqF6FzKcZcJ-BOfe2n6mCJsj#pubinfo> pav:createdBy <https://w3id.org/paper-nanopubs/np/agent/paper-nanopubs> .
+    <https://w3id.org/paper-nanopubs/np/RAEqF6FzKcZcJ-BOfe2n6mCJsj#pubinfo> prov:generatedAtTime "2021-06-14T00:00:00Z"^^xsd:dateTime .
+}
+
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix np: <http://www.nanopub.org/nschema#> .
+@prefix npx: <https://w3id.org/paper-nanopubs/ns#> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rel: <https://w3id.org/paper-nanopubs/relation/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/paper-nanopubs/np/RA4wenxFsg9HKLgBSXFSxBrpnb> {
+    <https://w3id.org/paper-nanopubs/np/RA4wenxFsg9HKLgBSXFSxBrpnb> a np:Nanopublication ;
+        np:hasAssertion <https://w3id.org/paper-nanopubs/np/RA4wenxFsg9HKLgBSXFSxBrpnb#assertion> ;
+        np:hasProvenance <https://w3id.org/paper-nanopubs/np/RA4wenxFsg9HKLgBSXFSxBrpnb#provenance> ;
+        np:hasPublicationInfo <https://w3id.org/paper-nanopubs/np/RA4wenxFsg9HKLgBSXFSxBrpnb#pubinfo> .
+}
+
+<https://w3id.org/paper-nanopubs/np/RA4wenxFsg9HKLgBSXFSxBrpnb#assertion> {
+    _:doc dct:identifier "10.1016/j.geoderma.2021.114982" .
+    _:doc npx:sha256 "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d" .
+    _:q1 npx:qualifierText "through irrigation water and phosphate fertiliser" .
+    _:q1 npx:qualifierType "condition" .
+    npx:P005 a npx:Paragraph .
+    npx:P005 npx:locator "P005 §S02 @1048-1238" .
+    npx:P005 npx:sourceDocument _:doc .
+    npx:assertion-A005 a npx:Assertion .
+    npx:assertion-A005 npx:object <https://w3id.org/paper-nanopubs/entity/grain-ee4dddc7> .
+    npx:assertion-A005 npx:polarity "positive" .
+    npx:assertion-A005 npx:qualifier _:q1 .
+    npx:assertion-A005 npx:relation <https://w3id.org/paper-nanopubs/relation/expressed_in> .
+    npx:assertion-A005 npx:statedIn npx:P005 .
+    npx:assertion-A005 npx:statement "Cadmium accumulates in rice grain to concentrations above the 0.2 mg kg-1 food standard." .
+    npx:assertion-A005 npx:subject <https://w3id.org/paper-nanopubs/entity/cadmium-6ac34aad> .
+}
+
+<https://w3id.org/paper-nanopubs/np/RA4wenxFsg9HKLgBSXFSxBrpnb#provenance> {
+    <https://w3id.org/paper-nanopubs/np/RA4wenxFsg9HKLgBSXFSxBrpnb#provenance> a npx:Provenance .
+    <https://w3id.org/paper-nanopubs/np/RA4wenxFsg9HKLgBSXFSxBrpnb#provenance> npx:assertion <https://w3id.org/paper-nanopubs/np/RA4wenxFsg9HKLgBSXFSxBrpnb#assertion> .
+    <https://w3id.org/paper-nanopubs/np/RA4wenxFsg9HKLgBSXFSxBrpnb#provenance> npx:derivedBy <https://w3id.org/paper-nanopubs/np/agent/paper-nanopubs> .
+    <https://w3id.org/paper-nanopubs/np/RA4wenxFsg9HKLgBSXFSxBrpnb#provenance> npx:evidenceNode _:e1 .
+    <https://w3id.org/paper-nanopubs/np/RA4wenxFsg9HKLgBSXFSxBrpnb#provenance> npx:method "paragraph-scoped extraction, controlled relation mapping, minimal-evidence slicing, content-addressed serialisation" .
+    <https://w3id.org/paper-nanopubs/np/RA4wenxFsg9HKLgBSXFSxBrpnb#provenance> npx:skillVersion "1.0.0" .
+    <https://w3id.org/paper-nanopubs/np/RA4wenxFsg9HKLgBSXFSxBrpnb#provenance> npx:source _:s1 .
+    <https://w3id.org/paper-nanopubs/np/RA4wenxFsg9HKLgBSXFSxBrpnb#provenance> prov:wasGeneratedBy _:a1 .
+    _:a1 prov:startedAtTime "2021-06-14T00:00:00Z"^^xsd:dateTime .
+    _:e1 npx:documentOffsetEnd "1238"^^xsd:integer .
+    _:e1 npx:documentOffsetStart "1048"^^xsd:integer .
+    _:e1 npx:evidenceRole "direct" .
+    _:e1 npx:locator "P005 §S02 @1048-1238" .
+    _:e1 npx:minimality "pass" .
+    _:e1 npx:paragraphOffsetEnd "190"^^xsd:integer .
+    _:e1 npx:paragraphOffsetStart "0"^^xsd:integer .
+    _:e1 npx:quote "Cadmium enters paddy soils through irrigation water and phosphate fertiliser, and accumulates in grain to concentrations that exceed the 0.2 mg kg-1 food standard in parts of southern China." .
+    _:e1 npx:sourceParagraph npx:P005 .
+    _:s1 dct:identifier "10.1016/j.geoderma.2021.114982" .
+    _:s1 npx:sha256 "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d" .
+    _:s1 npx:version "sha256:800ffe5de9ff58e9" .
+}
+
+<https://w3id.org/paper-nanopubs/np/RA4wenxFsg9HKLgBSXFSxBrpnb#pubinfo> {
+    <https://w3id.org/paper-nanopubs/np/RA4wenxFsg9HKLgBSXFSxBrpnb#pubinfo> a npx:PublicationInfo .
+    <https://w3id.org/paper-nanopubs/np/RA4wenxFsg9HKLgBSXFSxBrpnb#pubinfo> npx:assertion <https://w3id.org/paper-nanopubs/np/RA4wenxFsg9HKLgBSXFSxBrpnb#assertion> .
+    <https://w3id.org/paper-nanopubs/np/RA4wenxFsg9HKLgBSXFSxBrpnb#pubinfo> npx:caseId "demo-01" .
+    <https://w3id.org/paper-nanopubs/np/RA4wenxFsg9HKLgBSXFSxBrpnb#pubinfo> npx:confidence "0.80"^^xsd:decimal .
+    <https://w3id.org/paper-nanopubs/np/RA4wenxFsg9HKLgBSXFSxBrpnb#pubinfo> npx:confidenceBasis "reported_statistic" .
+    <https://w3id.org/paper-nanopubs/np/RA4wenxFsg9HKLgBSXFSxBrpnb#pubinfo> npx:skillVersion "1.0.0" .
+    <https://w3id.org/paper-nanopubs/np/RA4wenxFsg9HKLgBSXFSxBrpnb#pubinfo> npx:statement "Cadmium accumulates in rice grain to concentrations above the 0.2 mg kg-1 food standard." .
+    <https://w3id.org/paper-nanopubs/np/RA4wenxFsg9HKLgBSXFSxBrpnb#pubinfo> pav:createdBy <https://w3id.org/paper-nanopubs/np/agent/paper-nanopubs> .
+    <https://w3id.org/paper-nanopubs/np/RA4wenxFsg9HKLgBSXFSxBrpnb#pubinfo> prov:generatedAtTime "2021-06-14T00:00:00Z"^^xsd:dateTime .
+}
+
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix np: <http://www.nanopub.org/nschema#> .
+@prefix npx: <https://w3id.org/paper-nanopubs/ns#> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rel: <https://w3id.org/paper-nanopubs/relation/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/paper-nanopubs/np/RAIiIMYsdzginhuSoc9Z8C2HBf> {
+    <https://w3id.org/paper-nanopubs/np/RAIiIMYsdzginhuSoc9Z8C2HBf> a np:Nanopublication ;
+        np:hasAssertion <https://w3id.org/paper-nanopubs/np/RAIiIMYsdzginhuSoc9Z8C2HBf#assertion> ;
+        np:hasProvenance <https://w3id.org/paper-nanopubs/np/RAIiIMYsdzginhuSoc9Z8C2HBf#provenance> ;
+        np:hasPublicationInfo <https://w3id.org/paper-nanopubs/np/RAIiIMYsdzginhuSoc9Z8C2HBf#pubinfo> .
+}
+
+<https://w3id.org/paper-nanopubs/np/RAIiIMYsdzginhuSoc9Z8C2HBf#assertion> {
+    _:doc dct:identifier "10.1016/j.geoderma.2021.114982" .
+    _:doc npx:sha256 "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d" .
+    _:q1 npx:qualifierText "Ningxiang, Hunan Province" .
+    _:q1 npx:qualifierType "location" .
+    npx:P006 a npx:Paragraph .
+    npx:P006 npx:locator "P006 §S04 @1780-1930" .
+    npx:P006 npx:sourceDocument _:doc .
+    npx:assertion-A006 a npx:Assertion .
+    npx:assertion-A006 npx:object <https://w3id.org/paper-nanopubs/entity/5-4-a81da8c8> .
+    npx:assertion-A006 npx:polarity "positive" .
+    npx:assertion-A006 npx:qualifier _:q1 .
+    npx:assertion-A006 npx:relation <https://w3id.org/paper-nanopubs/relation/has_value> .
+    npx:assertion-A006 npx:statedIn npx:P006 .
+    npx:assertion-A006 npx:statement "The initial pH of the stagnic anthrosol at the site was 5.4." .
+    npx:assertion-A006 npx:subject <https://w3id.org/paper-nanopubs/entity/initial-ph-d9761f8d> .
+}
+
+<https://w3id.org/paper-nanopubs/np/RAIiIMYsdzginhuSoc9Z8C2HBf#provenance> {
+    <https://w3id.org/paper-nanopubs/np/RAIiIMYsdzginhuSoc9Z8C2HBf#provenance> a npx:Provenance .
+    <https://w3id.org/paper-nanopubs/np/RAIiIMYsdzginhuSoc9Z8C2HBf#provenance> npx:assertion <https://w3id.org/paper-nanopubs/np/RAIiIMYsdzginhuSoc9Z8C2HBf#assertion> .
+    <https://w3id.org/paper-nanopubs/np/RAIiIMYsdzginhuSoc9Z8C2HBf#provenance> npx:derivedBy <https://w3id.org/paper-nanopubs/np/agent/paper-nanopubs> .
+    <https://w3id.org/paper-nanopubs/np/RAIiIMYsdzginhuSoc9Z8C2HBf#provenance> npx:evidenceNode _:e1 .
+    <https://w3id.org/paper-nanopubs/np/RAIiIMYsdzginhuSoc9Z8C2HBf#provenance> npx:method "paragraph-scoped extraction, controlled relation mapping, minimal-evidence slicing, content-addressed serialisation" .
+    <https://w3id.org/paper-nanopubs/np/RAIiIMYsdzginhuSoc9Z8C2HBf#provenance> npx:skillVersion "1.0.0" .
+    <https://w3id.org/paper-nanopubs/np/RAIiIMYsdzginhuSoc9Z8C2HBf#provenance> npx:source _:s1 .
+    <https://w3id.org/paper-nanopubs/np/RAIiIMYsdzginhuSoc9Z8C2HBf#provenance> prov:wasGeneratedBy _:a1 .
+    _:a1 prov:startedAtTime "2021-06-14T00:00:00Z"^^xsd:dateTime .
+    _:e1 npx:documentOffsetEnd "1930"^^xsd:integer .
+    _:e1 npx:documentOffsetStart "1780"^^xsd:integer .
+    _:e1 npx:evidenceRole "direct" .
+    _:e1 npx:locator "P006 §S04 @1780-1930" .
+    _:e1 npx:minimality "pass" .
+    _:e1 npx:paragraphOffsetEnd "150"^^xsd:integer .
+    _:e1 npx:paragraphOffsetStart "0"^^xsd:integer .
+    _:e1 npx:quote "The trial was established in Ningxiang, Hunan Province, on a stagnic anthrosol with an initial pH of 5.4 and a total Cd concentration of 0.86 mg kg-1." .
+    _:e1 npx:sourceParagraph npx:P006 .
+    _:s1 dct:identifier "10.1016/j.geoderma.2021.114982" .
+    _:s1 npx:sha256 "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d" .
+    _:s1 npx:version "sha256:800ffe5de9ff58e9" .
+}
+
+<https://w3id.org/paper-nanopubs/np/RAIiIMYsdzginhuSoc9Z8C2HBf#pubinfo> {
+    <https://w3id.org/paper-nanopubs/np/RAIiIMYsdzginhuSoc9Z8C2HBf#pubinfo> a npx:PublicationInfo .
+    <https://w3id.org/paper-nanopubs/np/RAIiIMYsdzginhuSoc9Z8C2HBf#pubinfo> npx:assertion <https://w3id.org/paper-nanopubs/np/RAIiIMYsdzginhuSoc9Z8C2HBf#assertion> .
+    <https://w3id.org/paper-nanopubs/np/RAIiIMYsdzginhuSoc9Z8C2HBf#pubinfo> npx:caseId "demo-01" .
+    <https://w3id.org/paper-nanopubs/np/RAIiIMYsdzginhuSoc9Z8C2HBf#pubinfo> npx:confidence "0.90"^^xsd:decimal .
+    <https://w3id.org/paper-nanopubs/np/RAIiIMYsdzginhuSoc9Z8C2HBf#pubinfo> npx:confidenceBasis "direct_measurement" .
+    <https://w3id.org/paper-nanopubs/np/RAIiIMYsdzginhuSoc9Z8C2HBf#pubinfo> npx:skillVersion "1.0.0" .
+    <https://w3id.org/paper-nanopubs/np/RAIiIMYsdzginhuSoc9Z8C2HBf#pubinfo> npx:statement "The initial pH of the stagnic anthrosol at the site was 5.4." .
+    <https://w3id.org/paper-nanopubs/np/RAIiIMYsdzginhuSoc9Z8C2HBf#pubinfo> pav:createdBy <https://w3id.org/paper-nanopubs/np/agent/paper-nanopubs> .
+    <https://w3id.org/paper-nanopubs/np/RAIiIMYsdzginhuSoc9Z8C2HBf#pubinfo> prov:generatedAtTime "2021-06-14T00:00:00Z"^^xsd:dateTime .
+}
+
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix np: <http://www.nanopub.org/nschema#> .
+@prefix npx: <https://w3id.org/paper-nanopubs/ns#> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rel: <https://w3id.org/paper-nanopubs/relation/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/paper-nanopubs/np/RAxc-PY7HFzUxtcD1E1tYzTzbD> {
+    <https://w3id.org/paper-nanopubs/np/RAxc-PY7HFzUxtcD1E1tYzTzbD> a np:Nanopublication ;
+        np:hasAssertion <https://w3id.org/paper-nanopubs/np/RAxc-PY7HFzUxtcD1E1tYzTzbD#assertion> ;
+        np:hasProvenance <https://w3id.org/paper-nanopubs/np/RAxc-PY7HFzUxtcD1E1tYzTzbD#provenance> ;
+        np:hasPublicationInfo <https://w3id.org/paper-nanopubs/np/RAxc-PY7HFzUxtcD1E1tYzTzbD#pubinfo> .
+}
+
+<https://w3id.org/paper-nanopubs/np/RAxc-PY7HFzUxtcD1E1tYzTzbD#assertion> {
+    _:doc dct:identifier "10.1016/j.geoderma.2021.114982" .
+    _:doc npx:sha256 "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d" .
+    _:q1 npx:qualifierText "500 °C" .
+    _:q1 npx:qualifierType "condition" .
+    npx:P007 a npx:Paragraph .
+    npx:P007 npx:locator "P007 §S05 @2086-2245" .
+    npx:P007 npx:sourceDocument _:doc .
+    npx:assertion-A007 a npx:Assertion .
+    npx:assertion-A007 npx:object <https://w3id.org/paper-nanopubs/entity/42-6-m2-g-1-fda70baa> .
+    npx:assertion-A007 npx:polarity "positive" .
+    npx:assertion-A007 npx:qualifier _:q1 .
+    npx:assertion-A007 npx:relation <https://w3id.org/paper-nanopubs/relation/has_value> .
+    npx:assertion-A007 npx:statedIn npx:P007 .
+    npx:assertion-A007 npx:statement "The biochar BET surface area was 42.6 m2 g-1 after pyrolysis at 500 °C." .
+    npx:assertion-A007 npx:subject <https://w3id.org/paper-nanopubs/entity/bet-surface-area-089015f9> .
+}
+
+<https://w3id.org/paper-nanopubs/np/RAxc-PY7HFzUxtcD1E1tYzTzbD#provenance> {
+    <https://w3id.org/paper-nanopubs/np/RAxc-PY7HFzUxtcD1E1tYzTzbD#provenance> a npx:Provenance .
+    <https://w3id.org/paper-nanopubs/np/RAxc-PY7HFzUxtcD1E1tYzTzbD#provenance> npx:assertion <https://w3id.org/paper-nanopubs/np/RAxc-PY7HFzUxtcD1E1tYzTzbD#assertion> .
+    <https://w3id.org/paper-nanopubs/np/RAxc-PY7HFzUxtcD1E1tYzTzbD#provenance> npx:derivedBy <https://w3id.org/paper-nanopubs/np/agent/paper-nanopubs> .
+    <https://w3id.org/paper-nanopubs/np/RAxc-PY7HFzUxtcD1E1tYzTzbD#provenance> npx:evidenceNode _:e1 .
+    <https://w3id.org/paper-nanopubs/np/RAxc-PY7HFzUxtcD1E1tYzTzbD#provenance> npx:method "paragraph-scoped extraction, controlled relation mapping, minimal-evidence slicing, content-addressed serialisation" .
+    <https://w3id.org/paper-nanopubs/np/RAxc-PY7HFzUxtcD1E1tYzTzbD#provenance> npx:skillVersion "1.0.0" .
+    <https://w3id.org/paper-nanopubs/np/RAxc-PY7HFzUxtcD1E1tYzTzbD#provenance> npx:source _:s1 .
+    <https://w3id.org/paper-nanopubs/np/RAxc-PY7HFzUxtcD1E1tYzTzbD#provenance> prov:wasGeneratedBy _:a1 .
+    _:a1 prov:startedAtTime "2021-06-14T00:00:00Z"^^xsd:dateTime .
+    _:e1 npx:documentOffsetEnd "2245"^^xsd:integer .
+    _:e1 npx:documentOffsetStart "2086"^^xsd:integer .
+    _:e1 npx:evidenceRole "direct" .
+    _:e1 npx:locator "P007 §S05 @2086-2245" .
+    _:e1 npx:minimality "pass" .
+    _:e1 npx:paragraphOffsetEnd "159"^^xsd:integer .
+    _:e1 npx:paragraphOffsetStart "0"^^xsd:integer .
+    _:e1 npx:quote "Rice straw was pyrolysed at 500 °C for 40 min in a continuous kiln. The biochar had a pH of 9.8, a BET surface area of 42.6 m2 g-1 and an ash content of 31.4%." .
+    _:e1 npx:sourceParagraph npx:P007 .
+    _:s1 dct:identifier "10.1016/j.geoderma.2021.114982" .
+    _:s1 npx:sha256 "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d" .
+    _:s1 npx:version "sha256:800ffe5de9ff58e9" .
+}
+
+<https://w3id.org/paper-nanopubs/np/RAxc-PY7HFzUxtcD1E1tYzTzbD#pubinfo> {
+    <https://w3id.org/paper-nanopubs/np/RAxc-PY7HFzUxtcD1E1tYzTzbD#pubinfo> a npx:PublicationInfo .
+    <https://w3id.org/paper-nanopubs/np/RAxc-PY7HFzUxtcD1E1tYzTzbD#pubinfo> npx:assertion <https://w3id.org/paper-nanopubs/np/RAxc-PY7HFzUxtcD1E1tYzTzbD#assertion> .
+    <https://w3id.org/paper-nanopubs/np/RAxc-PY7HFzUxtcD1E1tYzTzbD#pubinfo> npx:caseId "demo-01" .
+    <https://w3id.org/paper-nanopubs/np/RAxc-PY7HFzUxtcD1E1tYzTzbD#pubinfo> npx:confidence "0.90"^^xsd:decimal .
+    <https://w3id.org/paper-nanopubs/np/RAxc-PY7HFzUxtcD1E1tYzTzbD#pubinfo> npx:confidenceBasis "direct_measurement" .
+    <https://w3id.org/paper-nanopubs/np/RAxc-PY7HFzUxtcD1E1tYzTzbD#pubinfo> npx:skillVersion "1.0.0" .
+    <https://w3id.org/paper-nanopubs/np/RAxc-PY7HFzUxtcD1E1tYzTzbD#pubinfo> npx:statement "The biochar BET surface area was 42.6 m2 g-1 after pyrolysis at 500 °C." .
+    <https://w3id.org/paper-nanopubs/np/RAxc-PY7HFzUxtcD1E1tYzTzbD#pubinfo> pav:createdBy <https://w3id.org/paper-nanopubs/np/agent/paper-nanopubs> .
+    <https://w3id.org/paper-nanopubs/np/RAxc-PY7HFzUxtcD1E1tYzTzbD#pubinfo> prov:generatedAtTime "2021-06-14T00:00:00Z"^^xsd:dateTime .
+}
+
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix np: <http://www.nanopub.org/nschema#> .
+@prefix npx: <https://w3id.org/paper-nanopubs/ns#> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rel: <https://w3id.org/paper-nanopubs/relation/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/paper-nanopubs/np/RA5PK9etFHV2Ojs0LmrhxLsvof> {
+    <https://w3id.org/paper-nanopubs/np/RA5PK9etFHV2Ojs0LmrhxLsvof> a np:Nanopublication ;
+        np:hasAssertion <https://w3id.org/paper-nanopubs/np/RA5PK9etFHV2Ojs0LmrhxLsvof#assertion> ;
+        np:hasProvenance <https://w3id.org/paper-nanopubs/np/RA5PK9etFHV2Ojs0LmrhxLsvof#provenance> ;
+        np:hasPublicationInfo <https://w3id.org/paper-nanopubs/np/RA5PK9etFHV2Ojs0LmrhxLsvof#pubinfo> .
+}
+
+<https://w3id.org/paper-nanopubs/np/RA5PK9etFHV2Ojs0LmrhxLsvof#assertion> {
+    _:doc dct:identifier "10.1016/j.geoderma.2021.114982" .
+    _:doc npx:sha256 "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d" .
+    _:q1 npx:qualifierText "ammonium acetate saturation" .
+    _:q1 npx:qualifierType "method" .
+    npx:P008 a npx:Paragraph .
+    npx:P008 npx:locator "P008 §S06 @2447-2505" .
+    npx:P008 npx:sourceDocument _:doc .
+    npx:assertion-A008 a npx:Assertion .
+    npx:assertion-A008 npx:object <https://w3id.org/paper-nanopubs/entity/ammonium-acetate-saturation-73b2ed5e> .
+    npx:assertion-A008 npx:polarity "positive" .
+    npx:assertion-A008 npx:qualifier _:q1 .
+    npx:assertion-A008 npx:relation <https://w3id.org/paper-nanopubs/relation/measured_by> .
+    npx:assertion-A008 npx:statedIn npx:P008 .
+    npx:assertion-A008 npx:statement "CEC was measured by ammonium acetate saturation at pH 7.0." .
+    npx:assertion-A008 npx:subject <https://w3id.org/paper-nanopubs/entity/cec-6f34a195> .
+}
+
+<https://w3id.org/paper-nanopubs/np/RA5PK9etFHV2Ojs0LmrhxLsvof#provenance> {
+    <https://w3id.org/paper-nanopubs/np/RA5PK9etFHV2Ojs0LmrhxLsvof#provenance> a npx:Provenance .
+    <https://w3id.org/paper-nanopubs/np/RA5PK9etFHV2Ojs0LmrhxLsvof#provenance> npx:assertion <https://w3id.org/paper-nanopubs/np/RA5PK9etFHV2Ojs0LmrhxLsvof#assertion> .
+    <https://w3id.org/paper-nanopubs/np/RA5PK9etFHV2Ojs0LmrhxLsvof#provenance> npx:derivedBy <https://w3id.org/paper-nanopubs/np/agent/paper-nanopubs> .
+    <https://w3id.org/paper-nanopubs/np/RA5PK9etFHV2Ojs0LmrhxLsvof#provenance> npx:evidenceNode _:e1 .
+    <https://w3id.org/paper-nanopubs/np/RA5PK9etFHV2Ojs0LmrhxLsvof#provenance> npx:method "paragraph-scoped extraction, controlled relation mapping, minimal-evidence slicing, content-addressed serialisation" .
+    <https://w3id.org/paper-nanopubs/np/RA5PK9etFHV2Ojs0LmrhxLsvof#provenance> npx:skillVersion "1.0.0" .
+    <https://w3id.org/paper-nanopubs/np/RA5PK9etFHV2Ojs0LmrhxLsvof#provenance> npx:source _:s1 .
+    <https://w3id.org/paper-nanopubs/np/RA5PK9etFHV2Ojs0LmrhxLsvof#provenance> prov:wasGeneratedBy _:a1 .
+    _:a1 prov:startedAtTime "2021-06-14T00:00:00Z"^^xsd:dateTime .
+    _:e1 npx:documentOffsetEnd "2505"^^xsd:integer .
+    _:e1 npx:documentOffsetStart "2447"^^xsd:integer .
+    _:e1 npx:evidenceRole "direct" .
+    _:e1 npx:locator "P008 §S06 @2447-2505" .
+    _:e1 npx:minimality "pass" .
+    _:e1 npx:paragraphOffsetEnd "113"^^xsd:integer .
+    _:e1 npx:paragraphOffsetStart "55"^^xsd:integer .
+    _:e1 npx:quote "CEC was measured by ammonium acetate saturation at pH 7.0." .
+    _:e1 npx:sourceParagraph npx:P008 .
+    _:s1 dct:identifier "10.1016/j.geoderma.2021.114982" .
+    _:s1 npx:sha256 "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d" .
+    _:s1 npx:version "sha256:800ffe5de9ff58e9" .
+}
+
+<https://w3id.org/paper-nanopubs/np/RA5PK9etFHV2Ojs0LmrhxLsvof#pubinfo> {
+    <https://w3id.org/paper-nanopubs/np/RA5PK9etFHV2Ojs0LmrhxLsvof#pubinfo> a npx:PublicationInfo .
+    <https://w3id.org/paper-nanopubs/np/RA5PK9etFHV2Ojs0LmrhxLsvof#pubinfo> npx:assertion <https://w3id.org/paper-nanopubs/np/RA5PK9etFHV2Ojs0LmrhxLsvof#assertion> .
+    <https://w3id.org/paper-nanopubs/np/RA5PK9etFHV2Ojs0LmrhxLsvof#pubinfo> npx:caseId "demo-01" .
+    <https://w3id.org/paper-nanopubs/np/RA5PK9etFHV2Ojs0LmrhxLsvof#pubinfo> npx:confidence "0.90"^^xsd:decimal .
+    <https://w3id.org/paper-nanopubs/np/RA5PK9etFHV2Ojs0LmrhxLsvof#pubinfo> npx:confidenceBasis "direct_measurement" .
+    <https://w3id.org/paper-nanopubs/np/RA5PK9etFHV2Ojs0LmrhxLsvof#pubinfo> npx:skillVersion "1.0.0" .
+    <https://w3id.org/paper-nanopubs/np/RA5PK9etFHV2Ojs0LmrhxLsvof#pubinfo> npx:statement "CEC was measured by ammonium acetate saturation at pH 7.0." .
+    <https://w3id.org/paper-nanopubs/np/RA5PK9etFHV2Ojs0LmrhxLsvof#pubinfo> pav:createdBy <https://w3id.org/paper-nanopubs/np/agent/paper-nanopubs> .
+    <https://w3id.org/paper-nanopubs/np/RA5PK9etFHV2Ojs0LmrhxLsvof#pubinfo> prov:generatedAtTime "2021-06-14T00:00:00Z"^^xsd:dateTime .
+}
+
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix np: <http://www.nanopub.org/nschema#> .
+@prefix npx: <https://w3id.org/paper-nanopubs/ns#> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rel: <https://w3id.org/paper-nanopubs/relation/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/paper-nanopubs/np/RALGnkN9BzPSklG8nW9-_JwMDL> {
+    <https://w3id.org/paper-nanopubs/np/RALGnkN9BzPSklG8nW9-_JwMDL> a np:Nanopublication ;
+        np:hasAssertion <https://w3id.org/paper-nanopubs/np/RALGnkN9BzPSklG8nW9-_JwMDL#assertion> ;
+        np:hasProvenance <https://w3id.org/paper-nanopubs/np/RALGnkN9BzPSklG8nW9-_JwMDL#provenance> ;
+        np:hasPublicationInfo <https://w3id.org/paper-nanopubs/np/RALGnkN9BzPSklG8nW9-_JwMDL#pubinfo> .
+}
+
+<https://w3id.org/paper-nanopubs/np/RALGnkN9BzPSklG8nW9-_JwMDL#assertion> {
+    _:doc dct:identifier "10.1016/j.geoderma.2021.114982" .
+    _:doc npx:sha256 "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d" .
+    _:q1 npx:qualifierText "40" .
+    _:q1 npx:qualifierType "dose" .
+    _:q2 npx:qualifierText "1" .
+    _:q2 npx:qualifierType "timepoint" .
+    npx:P009 a npx:Paragraph .
+    npx:P009 npx:locator "P009 §S06 @2743-3008" .
+    npx:P009 npx:sourceDocument _:doc .
+    npx:assertion-A009 a npx:Assertion .
+    npx:assertion-A009 npx:object <https://w3id.org/paper-nanopubs/entity/16-8-beddb11d> .
+    npx:assertion-A009 npx:polarity "positive" .
+    npx:assertion-A009 npx:qualifier _:q1 .
+    npx:assertion-A009 npx:qualifier _:q2 .
+    npx:assertion-A009 npx:relation <https://w3id.org/paper-nanopubs/relation/has_value> .
+    npx:assertion-A009 npx:statedIn npx:P009 .
+    npx:assertion-A009 npx:statement "At 40 t ha-1 in season 1, CEC was 16.8 cmol kg-1." .
+    npx:assertion-A009 npx:subject <https://w3id.org/paper-nanopubs/entity/40-af3e1334> .
+}
+
+<https://w3id.org/paper-nanopubs/np/RALGnkN9BzPSklG8nW9-_JwMDL#provenance> {
+    <https://w3id.org/paper-nanopubs/np/RALGnkN9BzPSklG8nW9-_JwMDL#provenance> a npx:Provenance .
+    <https://w3id.org/paper-nanopubs/np/RALGnkN9BzPSklG8nW9-_JwMDL#provenance> npx:assertion <https://w3id.org/paper-nanopubs/np/RALGnkN9BzPSklG8nW9-_JwMDL#assertion> .
+    <https://w3id.org/paper-nanopubs/np/RALGnkN9BzPSklG8nW9-_JwMDL#provenance> npx:derivedBy <https://w3id.org/paper-nanopubs/np/agent/paper-nanopubs> .
+    <https://w3id.org/paper-nanopubs/np/RALGnkN9BzPSklG8nW9-_JwMDL#provenance> npx:evidenceNode _:e1 .
+    <https://w3id.org/paper-nanopubs/np/RALGnkN9BzPSklG8nW9-_JwMDL#provenance> npx:method "paragraph-scoped extraction, controlled relation mapping, minimal-evidence slicing, content-addressed serialisation" .
+    <https://w3id.org/paper-nanopubs/np/RALGnkN9BzPSklG8nW9-_JwMDL#provenance> npx:skillVersion "1.0.0" .
+    <https://w3id.org/paper-nanopubs/np/RALGnkN9BzPSklG8nW9-_JwMDL#provenance> npx:source _:s1 .
+    <https://w3id.org/paper-nanopubs/np/RALGnkN9BzPSklG8nW9-_JwMDL#provenance> prov:wasGeneratedBy _:a1 .
+    _:a1 prov:startedAtTime "2021-06-14T00:00:00Z"^^xsd:dateTime .
+    _:e1 npx:documentOffsetEnd "3008"^^xsd:integer .
+    _:e1 npx:documentOffsetStart "2743"^^xsd:integer .
+    _:e1 npx:evidenceRole "direct" .
+    _:e1 npx:locator "P009 §S06 @2743-3008" .
+    _:e1 npx:minimality "pass" .
+    _:e1 npx:paragraphOffsetEnd "265"^^xsd:integer .
+    _:e1 npx:paragraphOffsetStart "0"^^xsd:integer .
+    _:e1 npx:quote "| Season | Rate (t ha-1) | CEC (cmol kg-1) | Available Cd (mg kg-1) | Grain Cd (mg kg-1) |\n|-|-|-|-|-|\n| 1 | 0 | 11.4 | 0.047 | 0.21 |\n| 1 | 20 | 14.9 | 0.033 | 0.14 |\n| 1 | 40 | 16.8 | 0.027 | 0.09 |\n| 3 | 0 | 11.6 | 0.049 | 0.22 |\n| 3 | 40 | 13.7 | 0.040 | 0.16 |" .
+    _:e1 npx:sourceParagraph npx:P009 .
+    _:s1 dct:identifier "10.1016/j.geoderma.2021.114982" .
+    _:s1 npx:sha256 "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d" .
+    _:s1 npx:version "sha256:800ffe5de9ff58e9" .
+}
+
+<https://w3id.org/paper-nanopubs/np/RALGnkN9BzPSklG8nW9-_JwMDL#pubinfo> {
+    <https://w3id.org/paper-nanopubs/np/RALGnkN9BzPSklG8nW9-_JwMDL#pubinfo> a npx:PublicationInfo .
+    <https://w3id.org/paper-nanopubs/np/RALGnkN9BzPSklG8nW9-_JwMDL#pubinfo> npx:assertion <https://w3id.org/paper-nanopubs/np/RALGnkN9BzPSklG8nW9-_JwMDL#assertion> .
+    <https://w3id.org/paper-nanopubs/np/RALGnkN9BzPSklG8nW9-_JwMDL#pubinfo> npx:caseId "demo-01" .
+    <https://w3id.org/paper-nanopubs/np/RALGnkN9BzPSklG8nW9-_JwMDL#pubinfo> npx:confidence "0.90"^^xsd:decimal .
+    <https://w3id.org/paper-nanopubs/np/RALGnkN9BzPSklG8nW9-_JwMDL#pubinfo> npx:confidenceBasis "direct_measurement" .
+    <https://w3id.org/paper-nanopubs/np/RALGnkN9BzPSklG8nW9-_JwMDL#pubinfo> npx:skillVersion "1.0.0" .
+    <https://w3id.org/paper-nanopubs/np/RALGnkN9BzPSklG8nW9-_JwMDL#pubinfo> npx:statement "At 40 t ha-1 in season 1, CEC was 16.8 cmol kg-1." .
+    <https://w3id.org/paper-nanopubs/np/RALGnkN9BzPSklG8nW9-_JwMDL#pubinfo> pav:createdBy <https://w3id.org/paper-nanopubs/np/agent/paper-nanopubs> .
+    <https://w3id.org/paper-nanopubs/np/RALGnkN9BzPSklG8nW9-_JwMDL#pubinfo> prov:generatedAtTime "2021-06-14T00:00:00Z"^^xsd:dateTime .
+}
+
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix np: <http://www.nanopub.org/nschema#> .
+@prefix npx: <https://w3id.org/paper-nanopubs/ns#> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rel: <https://w3id.org/paper-nanopubs/relation/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/paper-nanopubs/np/RA1nqbRDKMNnpMpvDfz97YPPyr> {
+    <https://w3id.org/paper-nanopubs/np/RA1nqbRDKMNnpMpvDfz97YPPyr> a np:Nanopublication ;
+        np:hasAssertion <https://w3id.org/paper-nanopubs/np/RA1nqbRDKMNnpMpvDfz97YPPyr#assertion> ;
+        np:hasProvenance <https://w3id.org/paper-nanopubs/np/RA1nqbRDKMNnpMpvDfz97YPPyr#provenance> ;
+        np:hasPublicationInfo <https://w3id.org/paper-nanopubs/np/RA1nqbRDKMNnpMpvDfz97YPPyr#pubinfo> .
+}
+
+<https://w3id.org/paper-nanopubs/np/RA1nqbRDKMNnpMpvDfz97YPPyr#assertion> {
+    _:doc dct:identifier "10.1016/j.geoderma.2021.114982" .
+    _:doc npx:sha256 "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d" .
+    _:q1 npx:qualifierText "in every season" .
+    _:q1 npx:qualifierType "condition" .
+    npx:P010 a npx:Paragraph .
+    npx:P010 npx:locator "P010 §S08 @3058-3170" .
+    npx:P010 npx:sourceDocument _:doc .
+    npx:assertion-A010 a npx:Assertion .
+    npx:assertion-A010 npx:object <https://w3id.org/paper-nanopubs/entity/application-rate-54f34cba> .
+    npx:assertion-A010 npx:polarity "positive" .
+    npx:assertion-A010 npx:qualifier _:q1 .
+    npx:assertion-A010 npx:relation <https://w3id.org/paper-nanopubs/relation/increases> .
+    npx:assertion-A010 npx:statedIn npx:P010 .
+    npx:assertion-A010 npx:statement "CEC rose with application rate in every season." .
+    npx:assertion-A010 npx:subject <https://w3id.org/paper-nanopubs/entity/cec-6f34a195> .
+}
+
+<https://w3id.org/paper-nanopubs/np/RA1nqbRDKMNnpMpvDfz97YPPyr#provenance> {
+    <https://w3id.org/paper-nanopubs/np/RA1nqbRDKMNnpMpvDfz97YPPyr#provenance> a npx:Provenance .
+    <https://w3id.org/paper-nanopubs/np/RA1nqbRDKMNnpMpvDfz97YPPyr#provenance> npx:assertion <https://w3id.org/paper-nanopubs/np/RA1nqbRDKMNnpMpvDfz97YPPyr#assertion> .
+    <https://w3id.org/paper-nanopubs/np/RA1nqbRDKMNnpMpvDfz97YPPyr#provenance> npx:derivedBy <https://w3id.org/paper-nanopubs/np/agent/paper-nanopubs> .
+    <https://w3id.org/paper-nanopubs/np/RA1nqbRDKMNnpMpvDfz97YPPyr#provenance> npx:evidenceNode _:e1 .
+    <https://w3id.org/paper-nanopubs/np/RA1nqbRDKMNnpMpvDfz97YPPyr#provenance> npx:method "paragraph-scoped extraction, controlled relation mapping, minimal-evidence slicing, content-addressed serialisation" .
+    <https://w3id.org/paper-nanopubs/np/RA1nqbRDKMNnpMpvDfz97YPPyr#provenance> npx:skillVersion "1.0.0" .
+    <https://w3id.org/paper-nanopubs/np/RA1nqbRDKMNnpMpvDfz97YPPyr#provenance> npx:source _:s1 .
+    <https://w3id.org/paper-nanopubs/np/RA1nqbRDKMNnpMpvDfz97YPPyr#provenance> prov:wasGeneratedBy _:a1 .
+    _:a1 prov:startedAtTime "2021-06-14T00:00:00Z"^^xsd:dateTime .
+    _:e1 npx:documentOffsetEnd "3170"^^xsd:integer .
+    _:e1 npx:documentOffsetStart "3058"^^xsd:integer .
+    _:e1 npx:evidenceRole "direct" .
+    _:e1 npx:locator "P010 §S08 @3058-3170" .
+    _:e1 npx:minimality "pass" .
+    _:e1 npx:paragraphOffsetEnd "112"^^xsd:integer .
+    _:e1 npx:paragraphOffsetStart "0"^^xsd:integer .
+    _:e1 npx:quote "CEC rose with application rate in every season, and the increase was significant at 20 and 40 t ha-1 (p < 0.05)." .
+    _:e1 npx:sourceParagraph npx:P010 .
+    _:s1 dct:identifier "10.1016/j.geoderma.2021.114982" .
+    _:s1 npx:sha256 "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d" .
+    _:s1 npx:version "sha256:800ffe5de9ff58e9" .
+}
+
+<https://w3id.org/paper-nanopubs/np/RA1nqbRDKMNnpMpvDfz97YPPyr#pubinfo> {
+    <https://w3id.org/paper-nanopubs/np/RA1nqbRDKMNnpMpvDfz97YPPyr#pubinfo> a npx:PublicationInfo .
+    <https://w3id.org/paper-nanopubs/np/RA1nqbRDKMNnpMpvDfz97YPPyr#pubinfo> npx:assertion <https://w3id.org/paper-nanopubs/np/RA1nqbRDKMNnpMpvDfz97YPPyr#assertion> .
+    <https://w3id.org/paper-nanopubs/np/RA1nqbRDKMNnpMpvDfz97YPPyr#pubinfo> npx:caseId "demo-01" .
+    <https://w3id.org/paper-nanopubs/np/RA1nqbRDKMNnpMpvDfz97YPPyr#pubinfo> npx:confidence "0.80"^^xsd:decimal .
+    <https://w3id.org/paper-nanopubs/np/RA1nqbRDKMNnpMpvDfz97YPPyr#pubinfo> npx:confidenceBasis "reported_statistic" .
+    <https://w3id.org/paper-nanopubs/np/RA1nqbRDKMNnpMpvDfz97YPPyr#pubinfo> npx:skillVersion "1.0.0" .
+    <https://w3id.org/paper-nanopubs/np/RA1nqbRDKMNnpMpvDfz97YPPyr#pubinfo> npx:statement "CEC rose with application rate in every season." .
+    <https://w3id.org/paper-nanopubs/np/RA1nqbRDKMNnpMpvDfz97YPPyr#pubinfo> pav:createdBy <https://w3id.org/paper-nanopubs/np/agent/paper-nanopubs> .
+    <https://w3id.org/paper-nanopubs/np/RA1nqbRDKMNnpMpvDfz97YPPyr#pubinfo> prov:generatedAtTime "2021-06-14T00:00:00Z"^^xsd:dateTime .
+}
+
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix np: <http://www.nanopub.org/nschema#> .
+@prefix npx: <https://w3id.org/paper-nanopubs/ns#> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rel: <https://w3id.org/paper-nanopubs/relation/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/paper-nanopubs/np/RAGwpodhTJNLr9h-8Ns9Z1tRIJ> {
+    <https://w3id.org/paper-nanopubs/np/RAGwpodhTJNLr9h-8Ns9Z1tRIJ> a np:Nanopublication ;
+        np:hasAssertion <https://w3id.org/paper-nanopubs/np/RAGwpodhTJNLr9h-8Ns9Z1tRIJ#assertion> ;
+        np:hasProvenance <https://w3id.org/paper-nanopubs/np/RAGwpodhTJNLr9h-8Ns9Z1tRIJ#provenance> ;
+        np:hasPublicationInfo <https://w3id.org/paper-nanopubs/np/RAGwpodhTJNLr9h-8Ns9Z1tRIJ#pubinfo> .
+}
+
+<https://w3id.org/paper-nanopubs/np/RAGwpodhTJNLr9h-8Ns9Z1tRIJ#assertion> {
+    _:doc dct:identifier "10.1016/j.geoderma.2021.114982" .
+    _:doc npx:sha256 "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d" .
+    _:q1 npx:qualifierText "40 t ha-1" .
+    _:q1 npx:qualifierType "dose" .
+    _:q2 npx:qualifierText "first season" .
+    _:q2 npx:qualifierType "timepoint" .
+    npx:P011 a npx:Paragraph .
+    npx:P011 npx:locator "P011 §S09 @3447-3553" .
+    npx:P011 npx:sourceDocument _:doc .
+    npx:assertion-A011 a npx:Assertion .
+    npx:assertion-A011 npx:object <https://w3id.org/paper-nanopubs/entity/0-027-mg-kg-1-f37fc35e> .
+    npx:assertion-A011 npx:polarity "positive" .
+    npx:assertion-A011 npx:qualifier _:q1 .
+    npx:assertion-A011 npx:qualifier _:q2 .
+    npx:assertion-A011 npx:relation <https://w3id.org/paper-nanopubs/relation/decreases> .
+    npx:assertion-A011 npx:statedIn npx:P011 .
+    npx:assertion-A011 npx:statement "Available Cd decreased from 0.047 to 0.027 mg kg-1 at 40 t ha-1 in the first season." .
+    npx:assertion-A011 npx:subject <https://w3id.org/paper-nanopubs/entity/available-cd-17d22d07> .
+}
+
+<https://w3id.org/paper-nanopubs/np/RAGwpodhTJNLr9h-8Ns9Z1tRIJ#provenance> {
+    <https://w3id.org/paper-nanopubs/np/RAGwpodhTJNLr9h-8Ns9Z1tRIJ#provenance> a npx:Provenance .
+    <https://w3id.org/paper-nanopubs/np/RAGwpodhTJNLr9h-8Ns9Z1tRIJ#provenance> npx:assertion <https://w3id.org/paper-nanopubs/np/RAGwpodhTJNLr9h-8Ns9Z1tRIJ#assertion> .
+    <https://w3id.org/paper-nanopubs/np/RAGwpodhTJNLr9h-8Ns9Z1tRIJ#provenance> npx:derivedBy <https://w3id.org/paper-nanopubs/np/agent/paper-nanopubs> .
+    <https://w3id.org/paper-nanopubs/np/RAGwpodhTJNLr9h-8Ns9Z1tRIJ#provenance> npx:evidenceNode _:e1 .
+    <https://w3id.org/paper-nanopubs/np/RAGwpodhTJNLr9h-8Ns9Z1tRIJ#provenance> npx:method "paragraph-scoped extraction, controlled relation mapping, minimal-evidence slicing, content-addressed serialisation" .
+    <https://w3id.org/paper-nanopubs/np/RAGwpodhTJNLr9h-8Ns9Z1tRIJ#provenance> npx:skillVersion "1.0.0" .
+    <https://w3id.org/paper-nanopubs/np/RAGwpodhTJNLr9h-8Ns9Z1tRIJ#provenance> npx:source _:s1 .
+    <https://w3id.org/paper-nanopubs/np/RAGwpodhTJNLr9h-8Ns9Z1tRIJ#provenance> prov:wasGeneratedBy _:a1 .
+    _:a1 prov:startedAtTime "2021-06-14T00:00:00Z"^^xsd:dateTime .
+    _:e1 npx:documentOffsetEnd "3553"^^xsd:integer .
+    _:e1 npx:documentOffsetStart "3447"^^xsd:integer .
+    _:e1 npx:evidenceRole "direct" .
+    _:e1 npx:locator "P011 §S09 @3447-3553" .
+    _:e1 npx:minimality "pass" .
+    _:e1 npx:paragraphOffsetEnd "106"^^xsd:integer .
+    _:e1 npx:paragraphOffsetStart "0"^^xsd:integer .
+    _:e1 npx:quote "Available Cd decreased from 0.047 to 0.027 mg kg-1 at 40 t ha-1 in the first season, a reduction of 42.6%." .
+    _:e1 npx:sourceParagraph npx:P011 .
+    _:s1 dct:identifier "10.1016/j.geoderma.2021.114982" .
+    _:s1 npx:sha256 "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d" .
+    _:s1 npx:version "sha256:800ffe5de9ff58e9" .
+}
+
+<https://w3id.org/paper-nanopubs/np/RAGwpodhTJNLr9h-8Ns9Z1tRIJ#pubinfo> {
+    <https://w3id.org/paper-nanopubs/np/RAGwpodhTJNLr9h-8Ns9Z1tRIJ#pubinfo> a npx:PublicationInfo .
+    <https://w3id.org/paper-nanopubs/np/RAGwpodhTJNLr9h-8Ns9Z1tRIJ#pubinfo> npx:assertion <https://w3id.org/paper-nanopubs/np/RAGwpodhTJNLr9h-8Ns9Z1tRIJ#assertion> .
+    <https://w3id.org/paper-nanopubs/np/RAGwpodhTJNLr9h-8Ns9Z1tRIJ#pubinfo> npx:caseId "demo-01" .
+    <https://w3id.org/paper-nanopubs/np/RAGwpodhTJNLr9h-8Ns9Z1tRIJ#pubinfo> npx:confidence "0.90"^^xsd:decimal .
+    <https://w3id.org/paper-nanopubs/np/RAGwpodhTJNLr9h-8Ns9Z1tRIJ#pubinfo> npx:confidenceBasis "direct_measurement" .
+    <https://w3id.org/paper-nanopubs/np/RAGwpodhTJNLr9h-8Ns9Z1tRIJ#pubinfo> npx:skillVersion "1.0.0" .
+    <https://w3id.org/paper-nanopubs/np/RAGwpodhTJNLr9h-8Ns9Z1tRIJ#pubinfo> npx:statement "Available Cd decreased from 0.047 to 0.027 mg kg-1 at 40 t ha-1 in the first season." .
+    <https://w3id.org/paper-nanopubs/np/RAGwpodhTJNLr9h-8Ns9Z1tRIJ#pubinfo> pav:createdBy <https://w3id.org/paper-nanopubs/np/agent/paper-nanopubs> .
+    <https://w3id.org/paper-nanopubs/np/RAGwpodhTJNLr9h-8Ns9Z1tRIJ#pubinfo> prov:generatedAtTime "2021-06-14T00:00:00Z"^^xsd:dateTime .
+}
+
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix np: <http://www.nanopub.org/nschema#> .
+@prefix npx: <https://w3id.org/paper-nanopubs/ns#> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rel: <https://w3id.org/paper-nanopubs/relation/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/paper-nanopubs/np/RAzXeVkx7I02QBkQBCRQWQUxEq> {
+    <https://w3id.org/paper-nanopubs/np/RAzXeVkx7I02QBkQBCRQWQUxEq> a np:Nanopublication ;
+        np:hasAssertion <https://w3id.org/paper-nanopubs/np/RAzXeVkx7I02QBkQBCRQWQUxEq#assertion> ;
+        np:hasProvenance <https://w3id.org/paper-nanopubs/np/RAzXeVkx7I02QBkQBCRQWQUxEq#provenance> ;
+        np:hasPublicationInfo <https://w3id.org/paper-nanopubs/np/RAzXeVkx7I02QBkQBCRQWQUxEq#pubinfo> .
+}
+
+<https://w3id.org/paper-nanopubs/np/RAzXeVkx7I02QBkQBCRQWQUxEq#assertion> {
+    _:doc dct:identifier "10.1016/j.geoderma.2021.114982" .
+    _:doc npx:sha256 "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d" .
+    _:q1 npx:qualifierText "R2 of 0.87" .
+    _:q1 npx:qualifierType "statistic" .
+    npx:P011 a npx:Paragraph .
+    npx:P011 npx:locator "P011 §S09 @3648-3752" .
+    npx:P011 npx:sourceDocument _:doc .
+    npx:assertion-A012 a npx:Assertion .
+    npx:assertion-A012 npx:object <https://w3id.org/paper-nanopubs/entity/grain-cd-415c30e0> .
+    npx:assertion-A012 npx:polarity "positive" .
+    npx:assertion-A012 npx:qualifier _:q1 .
+    npx:assertion-A012 npx:relation <https://w3id.org/paper-nanopubs/relation/predicts> .
+    npx:assertion-A012 npx:statedIn npx:P011 .
+    npx:assertion-A012 npx:statement "Available Cd predicted grain Cd with an R2 of 0.87." .
+    npx:assertion-A012 npx:subject <https://w3id.org/paper-nanopubs/entity/available-cd-17d22d07> .
+}
+
+<https://w3id.org/paper-nanopubs/np/RAzXeVkx7I02QBkQBCRQWQUxEq#provenance> {
+    <https://w3id.org/paper-nanopubs/np/RAzXeVkx7I02QBkQBCRQWQUxEq#provenance> a npx:Provenance .
+    <https://w3id.org/paper-nanopubs/np/RAzXeVkx7I02QBkQBCRQWQUxEq#provenance> npx:assertion <https://w3id.org/paper-nanopubs/np/RAzXeVkx7I02QBkQBCRQWQUxEq#assertion> .
+    <https://w3id.org/paper-nanopubs/np/RAzXeVkx7I02QBkQBCRQWQUxEq#provenance> npx:derivedBy <https://w3id.org/paper-nanopubs/np/agent/paper-nanopubs> .
+    <https://w3id.org/paper-nanopubs/np/RAzXeVkx7I02QBkQBCRQWQUxEq#provenance> npx:evidenceNode _:e1 .
+    <https://w3id.org/paper-nanopubs/np/RAzXeVkx7I02QBkQBCRQWQUxEq#provenance> npx:method "paragraph-scoped extraction, controlled relation mapping, minimal-evidence slicing, content-addressed serialisation" .
+    <https://w3id.org/paper-nanopubs/np/RAzXeVkx7I02QBkQBCRQWQUxEq#provenance> npx:skillVersion "1.0.0" .
+    <https://w3id.org/paper-nanopubs/np/RAzXeVkx7I02QBkQBCRQWQUxEq#provenance> npx:source _:s1 .
+    <https://w3id.org/paper-nanopubs/np/RAzXeVkx7I02QBkQBCRQWQUxEq#provenance> prov:wasGeneratedBy _:a1 .
+    _:a1 prov:startedAtTime "2021-06-14T00:00:00Z"^^xsd:dateTime .
+    _:e1 npx:documentOffsetEnd "3752"^^xsd:integer .
+    _:e1 npx:documentOffsetStart "3648"^^xsd:integer .
+    _:e1 npx:evidenceRole "direct" .
+    _:e1 npx:locator "P011 §S09 @3648-3752" .
+    _:e1 npx:minimality "pass" .
+    _:e1 npx:paragraphOffsetEnd "305"^^xsd:integer .
+    _:e1 npx:paragraphOffsetStart "201"^^xsd:integer .
+    _:e1 npx:quote "Grain Cd tracked available Cd across all treatments, and the relationship was linear with an R2 of 0.87." .
+    _:e1 npx:sourceParagraph npx:P011 .
+    _:s1 dct:identifier "10.1016/j.geoderma.2021.114982" .
+    _:s1 npx:sha256 "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d" .
+    _:s1 npx:version "sha256:800ffe5de9ff58e9" .
+}
+
+<https://w3id.org/paper-nanopubs/np/RAzXeVkx7I02QBkQBCRQWQUxEq#pubinfo> {
+    <https://w3id.org/paper-nanopubs/np/RAzXeVkx7I02QBkQBCRQWQUxEq#pubinfo> a npx:PublicationInfo .
+    <https://w3id.org/paper-nanopubs/np/RAzXeVkx7I02QBkQBCRQWQUxEq#pubinfo> npx:assertion <https://w3id.org/paper-nanopubs/np/RAzXeVkx7I02QBkQBCRQWQUxEq#assertion> .
+    <https://w3id.org/paper-nanopubs/np/RAzXeVkx7I02QBkQBCRQWQUxEq#pubinfo> npx:caseId "demo-01" .
+    <https://w3id.org/paper-nanopubs/np/RAzXeVkx7I02QBkQBCRQWQUxEq#pubinfo> npx:confidence "0.80"^^xsd:decimal .
+    <https://w3id.org/paper-nanopubs/np/RAzXeVkx7I02QBkQBCRQWQUxEq#pubinfo> npx:confidenceBasis "reported_statistic" .
+    <https://w3id.org/paper-nanopubs/np/RAzXeVkx7I02QBkQBCRQWQUxEq#pubinfo> npx:skillVersion "1.0.0" .
+    <https://w3id.org/paper-nanopubs/np/RAzXeVkx7I02QBkQBCRQWQUxEq#pubinfo> npx:statement "Available Cd predicted grain Cd with an R2 of 0.87." .
+    <https://w3id.org/paper-nanopubs/np/RAzXeVkx7I02QBkQBCRQWQUxEq#pubinfo> pav:createdBy <https://w3id.org/paper-nanopubs/np/agent/paper-nanopubs> .
+    <https://w3id.org/paper-nanopubs/np/RAzXeVkx7I02QBkQBCRQWQUxEq#pubinfo> prov:generatedAtTime "2021-06-14T00:00:00Z"^^xsd:dateTime .
+}
+
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix np: <http://www.nanopub.org/nschema#> .
+@prefix npx: <https://w3id.org/paper-nanopubs/ns#> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rel: <https://w3id.org/paper-nanopubs/relation/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/paper-nanopubs/np/RAgmWK5ae5PixzoU5O3djM_Wg3> {
+    <https://w3id.org/paper-nanopubs/np/RAgmWK5ae5PixzoU5O3djM_Wg3> a np:Nanopublication ;
+        np:hasAssertion <https://w3id.org/paper-nanopubs/np/RAgmWK5ae5PixzoU5O3djM_Wg3#assertion> ;
+        np:hasProvenance <https://w3id.org/paper-nanopubs/np/RAgmWK5ae5PixzoU5O3djM_Wg3#provenance> ;
+        np:hasPublicationInfo <https://w3id.org/paper-nanopubs/np/RAgmWK5ae5PixzoU5O3djM_Wg3#pubinfo> .
+}
+
+<https://w3id.org/paper-nanopubs/np/RAgmWK5ae5PixzoU5O3djM_Wg3#assertion> {
+    _:doc dct:identifier "10.1016/j.geoderma.2021.114982" .
+    _:doc npx:sha256 "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d" .
+    _:q1 npx:qualifierText "rather than a pH-driven precipitation" .
+    _:q1 npx:qualifierType "comparator" .
+    npx:P012 a npx:Paragraph .
+    npx:P012 npx:locator "P012 §S10 @4033-4192" .
+    npx:P012 npx:sourceDocument _:doc .
+    npx:assertion-A013 a npx:Assertion .
+    npx:assertion-A013 npx:object <https://w3id.org/paper-nanopubs/entity/available-cd-17d22d07> .
+    npx:assertion-A013 npx:polarity "positive" .
+    npx:assertion-A013 npx:qualifier _:q1 .
+    npx:assertion-A013 npx:relation <https://w3id.org/paper-nanopubs/relation/causes> .
+    npx:assertion-A013 npx:statedIn npx:P012 .
+    npx:assertion-A013 npx:statement "Cation exchange on the biochar surface is the dominant mechanism lowering available Cd." .
+    npx:assertion-A013 npx:subject <https://w3id.org/paper-nanopubs/entity/cation-exchange-on-the-biochar-surface-5989ebe9> .
+}
+
+<https://w3id.org/paper-nanopubs/np/RAgmWK5ae5PixzoU5O3djM_Wg3#provenance> {
+    <https://w3id.org/paper-nanopubs/np/RAgmWK5ae5PixzoU5O3djM_Wg3#provenance> a npx:Provenance .
+    <https://w3id.org/paper-nanopubs/np/RAgmWK5ae5PixzoU5O3djM_Wg3#provenance> npx:assertion <https://w3id.org/paper-nanopubs/np/RAgmWK5ae5PixzoU5O3djM_Wg3#assertion> .
+    <https://w3id.org/paper-nanopubs/np/RAgmWK5ae5PixzoU5O3djM_Wg3#provenance> npx:derivedBy <https://w3id.org/paper-nanopubs/np/agent/paper-nanopubs> .
+    <https://w3id.org/paper-nanopubs/np/RAgmWK5ae5PixzoU5O3djM_Wg3#provenance> npx:evidenceNode _:e1 .
+    <https://w3id.org/paper-nanopubs/np/RAgmWK5ae5PixzoU5O3djM_Wg3#provenance> npx:method "paragraph-scoped extraction, controlled relation mapping, minimal-evidence slicing, content-addressed serialisation" .
+    <https://w3id.org/paper-nanopubs/np/RAgmWK5ae5PixzoU5O3djM_Wg3#provenance> npx:skillVersion "1.0.0" .
+    <https://w3id.org/paper-nanopubs/np/RAgmWK5ae5PixzoU5O3djM_Wg3#provenance> npx:source _:s1 .
+    <https://w3id.org/paper-nanopubs/np/RAgmWK5ae5PixzoU5O3djM_Wg3#provenance> prov:wasGeneratedBy _:a1 .
+    _:a1 prov:startedAtTime "2021-06-14T00:00:00Z"^^xsd:dateTime .
+    _:e1 npx:documentOffsetEnd "4192"^^xsd:integer .
+    _:e1 npx:documentOffsetStart "4033"^^xsd:integer .
+    _:e1 npx:evidenceRole "direct" .
+    _:e1 npx:locator "P012 §S10 @4033-4192" .
+    _:e1 npx:minimality "pass" .
+    _:e1 npx:paragraphOffsetEnd "330"^^xsd:integer .
+    _:e1 npx:paragraphOffsetStart "171"^^xsd:integer .
+    _:e1 npx:quote "Because available Cd tracked CEC rather than pH, the dominant mechanism is likely cation exchange on the biochar surface rather than a pH-driven precipitation." .
+    _:e1 npx:sourceParagraph npx:P012 .
+    _:s1 dct:identifier "10.1016/j.geoderma.2021.114982" .
+    _:s1 npx:sha256 "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d" .
+    _:s1 npx:version "sha256:800ffe5de9ff58e9" .
+}
+
+<https://w3id.org/paper-nanopubs/np/RAgmWK5ae5PixzoU5O3djM_Wg3#pubinfo> {
+    <https://w3id.org/paper-nanopubs/np/RAgmWK5ae5PixzoU5O3djM_Wg3#pubinfo> a npx:PublicationInfo .
+    <https://w3id.org/paper-nanopubs/np/RAgmWK5ae5PixzoU5O3djM_Wg3#pubinfo> npx:assertion <https://w3id.org/paper-nanopubs/np/RAgmWK5ae5PixzoU5O3djM_Wg3#assertion> .
+    <https://w3id.org/paper-nanopubs/np/RAgmWK5ae5PixzoU5O3djM_Wg3#pubinfo> npx:caseId "demo-01" .
+    <https://w3id.org/paper-nanopubs/np/RAgmWK5ae5PixzoU5O3djM_Wg3#pubinfo> npx:confidence "0.50"^^xsd:decimal .
+    <https://w3id.org/paper-nanopubs/np/RAgmWK5ae5PixzoU5O3djM_Wg3#pubinfo> npx:confidenceBasis "inference" .
+    <https://w3id.org/paper-nanopubs/np/RAgmWK5ae5PixzoU5O3djM_Wg3#pubinfo> npx:skillVersion "1.0.0" .
+    <https://w3id.org/paper-nanopubs/np/RAgmWK5ae5PixzoU5O3djM_Wg3#pubinfo> npx:statement "Cation exchange on the biochar surface is the dominant mechanism lowering available Cd." .
+    <https://w3id.org/paper-nanopubs/np/RAgmWK5ae5PixzoU5O3djM_Wg3#pubinfo> pav:createdBy <https://w3id.org/paper-nanopubs/np/agent/paper-nanopubs> .
+    <https://w3id.org/paper-nanopubs/np/RAgmWK5ae5PixzoU5O3djM_Wg3#pubinfo> prov:generatedAtTime "2021-06-14T00:00:00Z"^^xsd:dateTime .
+}
+
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix np: <http://www.nanopub.org/nschema#> .
+@prefix npx: <https://w3id.org/paper-nanopubs/ns#> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rel: <https://w3id.org/paper-nanopubs/relation/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/paper-nanopubs/np/RALEClZP1qRsFKYLPMvnYmK_Xx> {
+    <https://w3id.org/paper-nanopubs/np/RALEClZP1qRsFKYLPMvnYmK_Xx> a np:Nanopublication ;
+        np:hasAssertion <https://w3id.org/paper-nanopubs/np/RALEClZP1qRsFKYLPMvnYmK_Xx#assertion> ;
+        np:hasProvenance <https://w3id.org/paper-nanopubs/np/RALEClZP1qRsFKYLPMvnYmK_Xx#provenance> ;
+        np:hasPublicationInfo <https://w3id.org/paper-nanopubs/np/RALEClZP1qRsFKYLPMvnYmK_Xx#pubinfo> .
+}
+
+<https://w3id.org/paper-nanopubs/np/RALEClZP1qRsFKYLPMvnYmK_Xx#assertion> {
+    _:doc dct:identifier "10.1016/j.geoderma.2021.114982" .
+    _:doc npx:sha256 "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d" .
+    _:q1 npx:qualifierText "40 t ha-1" .
+    _:q1 npx:qualifierType "dose" .
+    _:q2 npx:qualifierText "three seasons" .
+    _:q2 npx:qualifierType "timepoint" .
+    npx:P014 a npx:Paragraph .
+    npx:P014 npx:locator "P014 §S12 @4699-4866" .
+    npx:P014 npx:sourceDocument _:doc .
+    npx:assertion-A014 a npx:Assertion .
+    npx:assertion-A014 npx:object <https://w3id.org/paper-nanopubs/entity/cec-6f34a195> .
+    npx:assertion-A014 npx:polarity "positive" .
+    npx:assertion-A014 npx:qualifier _:q1 .
+    npx:assertion-A014 npx:qualifier _:q2 .
+    npx:assertion-A014 npx:relation <https://w3id.org/paper-nanopubs/relation/increases> .
+    npx:assertion-A014 npx:statedIn npx:P014 .
+    npx:assertion-A014 npx:statement "Rice-straw biochar applied once at 40 t ha-1 raised CEC for three seasons." .
+    npx:assertion-A014 npx:subject <https://w3id.org/paper-nanopubs/entity/rice-straw-biochar-f30d74f4> .
+}
+
+<https://w3id.org/paper-nanopubs/np/RALEClZP1qRsFKYLPMvnYmK_Xx#provenance> {
+    <https://w3id.org/paper-nanopubs/np/RALEClZP1qRsFKYLPMvnYmK_Xx#provenance> a npx:Provenance .
+    <https://w3id.org/paper-nanopubs/np/RALEClZP1qRsFKYLPMvnYmK_Xx#provenance> npx:assertion <https://w3id.org/paper-nanopubs/np/RALEClZP1qRsFKYLPMvnYmK_Xx#assertion> .
+    <https://w3id.org/paper-nanopubs/np/RALEClZP1qRsFKYLPMvnYmK_Xx#provenance> npx:derivedBy <https://w3id.org/paper-nanopubs/np/agent/paper-nanopubs> .
+    <https://w3id.org/paper-nanopubs/np/RALEClZP1qRsFKYLPMvnYmK_Xx#provenance> npx:evidenceNode _:e1 .
+    <https://w3id.org/paper-nanopubs/np/RALEClZP1qRsFKYLPMvnYmK_Xx#provenance> npx:method "paragraph-scoped extraction, controlled relation mapping, minimal-evidence slicing, content-addressed serialisation" .
+    <https://w3id.org/paper-nanopubs/np/RALEClZP1qRsFKYLPMvnYmK_Xx#provenance> npx:skillVersion "1.0.0" .
+    <https://w3id.org/paper-nanopubs/np/RALEClZP1qRsFKYLPMvnYmK_Xx#provenance> npx:source _:s1 .
+    <https://w3id.org/paper-nanopubs/np/RALEClZP1qRsFKYLPMvnYmK_Xx#provenance> prov:wasGeneratedBy _:a1 .
+    _:a1 prov:startedAtTime "2021-06-14T00:00:00Z"^^xsd:dateTime .
+    _:e1 npx:documentOffsetEnd "4866"^^xsd:integer .
+    _:e1 npx:documentOffsetStart "4699"^^xsd:integer .
+    _:e1 npx:evidenceRole "direct" .
+    _:e1 npx:locator "P014 §S12 @4699-4866" .
+    _:e1 npx:minimality "pass" .
+    _:e1 npx:paragraphOffsetEnd "167"^^xsd:integer .
+    _:e1 npx:paragraphOffsetStart "0"^^xsd:integer .
+    _:e1 npx:quote "Rice-straw biochar applied once at 40 t ha-1 raised CEC and lowered available and grain Cd for three seasons, but the effect decayed substantially by the third season." .
+    _:e1 npx:sourceParagraph npx:P014 .
+    _:s1 dct:identifier "10.1016/j.geoderma.2021.114982" .
+    _:s1 npx:sha256 "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d" .
+    _:s1 npx:version "sha256:800ffe5de9ff58e9" .
+}
+
+<https://w3id.org/paper-nanopubs/np/RALEClZP1qRsFKYLPMvnYmK_Xx#pubinfo> {
+    <https://w3id.org/paper-nanopubs/np/RALEClZP1qRsFKYLPMvnYmK_Xx#pubinfo> a npx:PublicationInfo .
+    <https://w3id.org/paper-nanopubs/np/RALEClZP1qRsFKYLPMvnYmK_Xx#pubinfo> npx:assertion <https://w3id.org/paper-nanopubs/np/RALEClZP1qRsFKYLPMvnYmK_Xx#assertion> .
+    <https://w3id.org/paper-nanopubs/np/RALEClZP1qRsFKYLPMvnYmK_Xx#pubinfo> npx:caseId "demo-01" .
+    <https://w3id.org/paper-nanopubs/np/RALEClZP1qRsFKYLPMvnYmK_Xx#pubinfo> npx:confidence "0.90"^^xsd:decimal .
+    <https://w3id.org/paper-nanopubs/np/RALEClZP1qRsFKYLPMvnYmK_Xx#pubinfo> npx:confidenceBasis "direct_measurement" .
+    <https://w3id.org/paper-nanopubs/np/RALEClZP1qRsFKYLPMvnYmK_Xx#pubinfo> npx:skillVersion "1.0.0" .
+    <https://w3id.org/paper-nanopubs/np/RALEClZP1qRsFKYLPMvnYmK_Xx#pubinfo> npx:statement "Rice-straw biochar applied once at 40 t ha-1 raised CEC for three seasons." .
+    <https://w3id.org/paper-nanopubs/np/RALEClZP1qRsFKYLPMvnYmK_Xx#pubinfo> pav:createdBy <https://w3id.org/paper-nanopubs/np/agent/paper-nanopubs> .
+    <https://w3id.org/paper-nanopubs/np/RALEClZP1qRsFKYLPMvnYmK_Xx#pubinfo> prov:generatedAtTime "2021-06-14T00:00:00Z"^^xsd:dateTime .
+}
+
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix np: <http://www.nanopub.org/nschema#> .
+@prefix npx: <https://w3id.org/paper-nanopubs/ns#> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rel: <https://w3id.org/paper-nanopubs/relation/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/paper-nanopubs/np/RAhnjAq1xoSHJGaR4m5JosYpeZ> {
+    <https://w3id.org/paper-nanopubs/np/RAhnjAq1xoSHJGaR4m5JosYpeZ> a np:Nanopublication ;
+        np:hasAssertion <https://w3id.org/paper-nanopubs/np/RAhnjAq1xoSHJGaR4m5JosYpeZ#assertion> ;
+        np:hasProvenance <https://w3id.org/paper-nanopubs/np/RAhnjAq1xoSHJGaR4m5JosYpeZ#provenance> ;
+        np:hasPublicationInfo <https://w3id.org/paper-nanopubs/np/RAhnjAq1xoSHJGaR4m5JosYpeZ#pubinfo> .
+}
+
+<https://w3id.org/paper-nanopubs/np/RAhnjAq1xoSHJGaR4m5JosYpeZ#assertion> {
+    _:doc dct:identifier "10.1016/j.geoderma.2021.114982" .
+    _:doc npx:sha256 "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d" .
+    _:q1 npx:qualifierText "40 t ha-1" .
+    _:q1 npx:qualifierType "dose" .
+    npx:P014 a npx:Paragraph .
+    npx:P014 npx:locator "P014 §S12 @4699-4866" .
+    npx:P014 npx:sourceDocument _:doc .
+    npx:assertion-A015 a npx:Assertion .
+    npx:assertion-A015 npx:object <https://w3id.org/paper-nanopubs/entity/available-cd-17d22d07> .
+    npx:assertion-A015 npx:polarity "positive" .
+    npx:assertion-A015 npx:qualifier _:q1 .
+    npx:assertion-A015 npx:relation <https://w3id.org/paper-nanopubs/relation/decreases> .
+    npx:assertion-A015 npx:statedIn npx:P014 .
+    npx:assertion-A015 npx:statement "Rice-straw biochar applied once at 40 t ha-1 lowered available Cd for three seasons." .
+    npx:assertion-A015 npx:subject <https://w3id.org/paper-nanopubs/entity/rice-straw-biochar-f30d74f4> .
+}
+
+<https://w3id.org/paper-nanopubs/np/RAhnjAq1xoSHJGaR4m5JosYpeZ#provenance> {
+    <https://w3id.org/paper-nanopubs/np/RAhnjAq1xoSHJGaR4m5JosYpeZ#provenance> a npx:Provenance .
+    <https://w3id.org/paper-nanopubs/np/RAhnjAq1xoSHJGaR4m5JosYpeZ#provenance> npx:assertion <https://w3id.org/paper-nanopubs/np/RAhnjAq1xoSHJGaR4m5JosYpeZ#assertion> .
+    <https://w3id.org/paper-nanopubs/np/RAhnjAq1xoSHJGaR4m5JosYpeZ#provenance> npx:derivedBy <https://w3id.org/paper-nanopubs/np/agent/paper-nanopubs> .
+    <https://w3id.org/paper-nanopubs/np/RAhnjAq1xoSHJGaR4m5JosYpeZ#provenance> npx:evidenceNode _:e1 .
+    <https://w3id.org/paper-nanopubs/np/RAhnjAq1xoSHJGaR4m5JosYpeZ#provenance> npx:method "paragraph-scoped extraction, controlled relation mapping, minimal-evidence slicing, content-addressed serialisation" .
+    <https://w3id.org/paper-nanopubs/np/RAhnjAq1xoSHJGaR4m5JosYpeZ#provenance> npx:skillVersion "1.0.0" .
+    <https://w3id.org/paper-nanopubs/np/RAhnjAq1xoSHJGaR4m5JosYpeZ#provenance> npx:source _:s1 .
+    <https://w3id.org/paper-nanopubs/np/RAhnjAq1xoSHJGaR4m5JosYpeZ#provenance> prov:wasGeneratedBy _:a1 .
+    _:a1 prov:startedAtTime "2021-06-14T00:00:00Z"^^xsd:dateTime .
+    _:e1 npx:documentOffsetEnd "4866"^^xsd:integer .
+    _:e1 npx:documentOffsetStart "4699"^^xsd:integer .
+    _:e1 npx:evidenceRole "direct" .
+    _:e1 npx:locator "P014 §S12 @4699-4866" .
+    _:e1 npx:minimality "pass" .
+    _:e1 npx:paragraphOffsetEnd "167"^^xsd:integer .
+    _:e1 npx:paragraphOffsetStart "0"^^xsd:integer .
+    _:e1 npx:quote "Rice-straw biochar applied once at 40 t ha-1 raised CEC and lowered available and grain Cd for three seasons, but the effect decayed substantially by the third season." .
+    _:e1 npx:sourceParagraph npx:P014 .
+    _:s1 dct:identifier "10.1016/j.geoderma.2021.114982" .
+    _:s1 npx:sha256 "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d" .
+    _:s1 npx:version "sha256:800ffe5de9ff58e9" .
+}
+
+<https://w3id.org/paper-nanopubs/np/RAhnjAq1xoSHJGaR4m5JosYpeZ#pubinfo> {
+    <https://w3id.org/paper-nanopubs/np/RAhnjAq1xoSHJGaR4m5JosYpeZ#pubinfo> a npx:PublicationInfo .
+    <https://w3id.org/paper-nanopubs/np/RAhnjAq1xoSHJGaR4m5JosYpeZ#pubinfo> npx:assertion <https://w3id.org/paper-nanopubs/np/RAhnjAq1xoSHJGaR4m5JosYpeZ#assertion> .
+    <https://w3id.org/paper-nanopubs/np/RAhnjAq1xoSHJGaR4m5JosYpeZ#pubinfo> npx:caseId "demo-01" .
+    <https://w3id.org/paper-nanopubs/np/RAhnjAq1xoSHJGaR4m5JosYpeZ#pubinfo> npx:confidence "0.90"^^xsd:decimal .
+    <https://w3id.org/paper-nanopubs/np/RAhnjAq1xoSHJGaR4m5JosYpeZ#pubinfo> npx:confidenceBasis "direct_measurement" .
+    <https://w3id.org/paper-nanopubs/np/RAhnjAq1xoSHJGaR4m5JosYpeZ#pubinfo> npx:skillVersion "1.0.0" .
+    <https://w3id.org/paper-nanopubs/np/RAhnjAq1xoSHJGaR4m5JosYpeZ#pubinfo> npx:statement "Rice-straw biochar applied once at 40 t ha-1 lowered available Cd for three seasons." .
+    <https://w3id.org/paper-nanopubs/np/RAhnjAq1xoSHJGaR4m5JosYpeZ#pubinfo> pav:createdBy <https://w3id.org/paper-nanopubs/np/agent/paper-nanopubs> .
+    <https://w3id.org/paper-nanopubs/np/RAhnjAq1xoSHJGaR4m5JosYpeZ#pubinfo> prov:generatedAtTime "2021-06-14T00:00:00Z"^^xsd:dateTime .
+}
+
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix np: <http://www.nanopub.org/nschema#> .
+@prefix npx: <https://w3id.org/paper-nanopubs/ns#> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rel: <https://w3id.org/paper-nanopubs/relation/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/paper-nanopubs/np/RAHKUpbtIEp_EPq9GCumNm1E6F> {
+    <https://w3id.org/paper-nanopubs/np/RAHKUpbtIEp_EPq9GCumNm1E6F> a np:Nanopublication ;
+        np:hasAssertion <https://w3id.org/paper-nanopubs/np/RAHKUpbtIEp_EPq9GCumNm1E6F#assertion> ;
+        np:hasProvenance <https://w3id.org/paper-nanopubs/np/RAHKUpbtIEp_EPq9GCumNm1E6F#provenance> ;
+        np:hasPublicationInfo <https://w3id.org/paper-nanopubs/np/RAHKUpbtIEp_EPq9GCumNm1E6F#pubinfo> .
+}
+
+<https://w3id.org/paper-nanopubs/np/RAHKUpbtIEp_EPq9GCumNm1E6F#assertion> {
+    _:doc dct:identifier "10.1016/j.geoderma.2021.114982" .
+    _:doc npx:sha256 "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d" .
+    _:q1 npx:qualifierText "Ningxiang, Hunan Province" .
+    _:q1 npx:qualifierType "location" .
+    npx:P006 a npx:Paragraph .
+    npx:P006 npx:locator "P006 §S04 @1780-1930" .
+    npx:P006 npx:sourceDocument _:doc .
+    npx:assertion-A016 a npx:Assertion .
+    npx:assertion-A016 npx:object <https://w3id.org/paper-nanopubs/entity/0-86-mg-kg-1-1fdca6b4> .
+    npx:assertion-A016 npx:polarity "positive" .
+    npx:assertion-A016 npx:qualifier _:q1 .
+    npx:assertion-A016 npx:relation <https://w3id.org/paper-nanopubs/relation/has_value> .
+    npx:assertion-A016 npx:statedIn npx:P006 .
+    npx:assertion-A016 npx:statement "The soil carried a total Cd concentration of 0.86 mg kg-1 at establishment." .
+    npx:assertion-A016 npx:subject <https://w3id.org/paper-nanopubs/entity/total-cd-concentration-007560a0> .
+}
+
+<https://w3id.org/paper-nanopubs/np/RAHKUpbtIEp_EPq9GCumNm1E6F#provenance> {
+    <https://w3id.org/paper-nanopubs/np/RAHKUpbtIEp_EPq9GCumNm1E6F#provenance> a npx:Provenance .
+    <https://w3id.org/paper-nanopubs/np/RAHKUpbtIEp_EPq9GCumNm1E6F#provenance> npx:assertion <https://w3id.org/paper-nanopubs/np/RAHKUpbtIEp_EPq9GCumNm1E6F#assertion> .
+    <https://w3id.org/paper-nanopubs/np/RAHKUpbtIEp_EPq9GCumNm1E6F#provenance> npx:derivedBy <https://w3id.org/paper-nanopubs/np/agent/paper-nanopubs> .
+    <https://w3id.org/paper-nanopubs/np/RAHKUpbtIEp_EPq9GCumNm1E6F#provenance> npx:evidenceNode _:e1 .
+    <https://w3id.org/paper-nanopubs/np/RAHKUpbtIEp_EPq9GCumNm1E6F#provenance> npx:method "paragraph-scoped extraction, controlled relation mapping, minimal-evidence slicing, content-addressed serialisation" .
+    <https://w3id.org/paper-nanopubs/np/RAHKUpbtIEp_EPq9GCumNm1E6F#provenance> npx:skillVersion "1.0.0" .
+    <https://w3id.org/paper-nanopubs/np/RAHKUpbtIEp_EPq9GCumNm1E6F#provenance> npx:source _:s1 .
+    <https://w3id.org/paper-nanopubs/np/RAHKUpbtIEp_EPq9GCumNm1E6F#provenance> prov:wasGeneratedBy _:a1 .
+    _:a1 prov:startedAtTime "2021-06-14T00:00:00Z"^^xsd:dateTime .
+    _:e1 npx:documentOffsetEnd "1930"^^xsd:integer .
+    _:e1 npx:documentOffsetStart "1780"^^xsd:integer .
+    _:e1 npx:evidenceRole "direct" .
+    _:e1 npx:locator "P006 §S04 @1780-1930" .
+    _:e1 npx:minimality "pass" .
+    _:e1 npx:paragraphOffsetEnd "150"^^xsd:integer .
+    _:e1 npx:paragraphOffsetStart "0"^^xsd:integer .
+    _:e1 npx:quote "The trial was established in Ningxiang, Hunan Province, on a stagnic anthrosol with an initial pH of 5.4 and a total Cd concentration of 0.86 mg kg-1." .
+    _:e1 npx:sourceParagraph npx:P006 .
+    _:s1 dct:identifier "10.1016/j.geoderma.2021.114982" .
+    _:s1 npx:sha256 "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d" .
+    _:s1 npx:version "sha256:800ffe5de9ff58e9" .
+}
+
+<https://w3id.org/paper-nanopubs/np/RAHKUpbtIEp_EPq9GCumNm1E6F#pubinfo> {
+    <https://w3id.org/paper-nanopubs/np/RAHKUpbtIEp_EPq9GCumNm1E6F#pubinfo> a npx:PublicationInfo .
+    <https://w3id.org/paper-nanopubs/np/RAHKUpbtIEp_EPq9GCumNm1E6F#pubinfo> npx:assertion <https://w3id.org/paper-nanopubs/np/RAHKUpbtIEp_EPq9GCumNm1E6F#assertion> .
+    <https://w3id.org/paper-nanopubs/np/RAHKUpbtIEp_EPq9GCumNm1E6F#pubinfo> npx:caseId "demo-01" .
+    <https://w3id.org/paper-nanopubs/np/RAHKUpbtIEp_EPq9GCumNm1E6F#pubinfo> npx:confidence "0.90"^^xsd:decimal .
+    <https://w3id.org/paper-nanopubs/np/RAHKUpbtIEp_EPq9GCumNm1E6F#pubinfo> npx:confidenceBasis "direct_measurement" .
+    <https://w3id.org/paper-nanopubs/np/RAHKUpbtIEp_EPq9GCumNm1E6F#pubinfo> npx:skillVersion "1.0.0" .
+    <https://w3id.org/paper-nanopubs/np/RAHKUpbtIEp_EPq9GCumNm1E6F#pubinfo> npx:statement "The soil carried a total Cd concentration of 0.86 mg kg-1 at establishment." .
+    <https://w3id.org/paper-nanopubs/np/RAHKUpbtIEp_EPq9GCumNm1E6F#pubinfo> pav:createdBy <https://w3id.org/paper-nanopubs/np/agent/paper-nanopubs> .
+    <https://w3id.org/paper-nanopubs/np/RAHKUpbtIEp_EPq9GCumNm1E6F#pubinfo> prov:generatedAtTime "2021-06-14T00:00:00Z"^^xsd:dateTime .
+}
+
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix np: <http://www.nanopub.org/nschema#> .
+@prefix npx: <https://w3id.org/paper-nanopubs/ns#> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rel: <https://w3id.org/paper-nanopubs/relation/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/paper-nanopubs/np/RADrkjVyieeqRocQArqBUZy3Sy> {
+    <https://w3id.org/paper-nanopubs/np/RADrkjVyieeqRocQArqBUZy3Sy> a np:Nanopublication ;
+        np:hasAssertion <https://w3id.org/paper-nanopubs/np/RADrkjVyieeqRocQArqBUZy3Sy#assertion> ;
+        np:hasProvenance <https://w3id.org/paper-nanopubs/np/RADrkjVyieeqRocQArqBUZy3Sy#provenance> ;
+        np:hasPublicationInfo <https://w3id.org/paper-nanopubs/np/RADrkjVyieeqRocQArqBUZy3Sy#pubinfo> .
+}
+
+<https://w3id.org/paper-nanopubs/np/RADrkjVyieeqRocQArqBUZy3Sy#assertion> {
+    _:doc dct:identifier "10.1016/j.geoderma.2021.114982" .
+    _:doc npx:sha256 "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d" .
+    _:q1 npx:qualifierText "500 °C" .
+    _:q1 npx:qualifierType "method" .
+    npx:P007 a npx:Paragraph .
+    npx:P007 npx:locator "P007 §S05 @2086-2245" .
+    npx:P007 npx:sourceDocument _:doc .
+    npx:assertion-A017 a npx:Assertion .
+    npx:assertion-A017 npx:object <https://w3id.org/paper-nanopubs/entity/9-8-8851aafe> .
+    npx:assertion-A017 npx:polarity "positive" .
+    npx:assertion-A017 npx:qualifier _:q1 .
+    npx:assertion-A017 npx:relation <https://w3id.org/paper-nanopubs/relation/has_value> .
+    npx:assertion-A017 npx:statedIn npx:P007 .
+    npx:assertion-A017 npx:statement "The biochar produced from rice straw at 500 °C had a pH of 9.8." .
+    npx:assertion-A017 npx:subject <https://w3id.org/paper-nanopubs/entity/biochar-205fed8a> .
+}
+
+<https://w3id.org/paper-nanopubs/np/RADrkjVyieeqRocQArqBUZy3Sy#provenance> {
+    <https://w3id.org/paper-nanopubs/np/RADrkjVyieeqRocQArqBUZy3Sy#provenance> a npx:Provenance .
+    <https://w3id.org/paper-nanopubs/np/RADrkjVyieeqRocQArqBUZy3Sy#provenance> npx:assertion <https://w3id.org/paper-nanopubs/np/RADrkjVyieeqRocQArqBUZy3Sy#assertion> .
+    <https://w3id.org/paper-nanopubs/np/RADrkjVyieeqRocQArqBUZy3Sy#provenance> npx:derivedBy <https://w3id.org/paper-nanopubs/np/agent/paper-nanopubs> .
+    <https://w3id.org/paper-nanopubs/np/RADrkjVyieeqRocQArqBUZy3Sy#provenance> npx:evidenceNode _:e1 .
+    <https://w3id.org/paper-nanopubs/np/RADrkjVyieeqRocQArqBUZy3Sy#provenance> npx:method "paragraph-scoped extraction, controlled relation mapping, minimal-evidence slicing, content-addressed serialisation" .
+    <https://w3id.org/paper-nanopubs/np/RADrkjVyieeqRocQArqBUZy3Sy#provenance> npx:skillVersion "1.0.0" .
+    <https://w3id.org/paper-nanopubs/np/RADrkjVyieeqRocQArqBUZy3Sy#provenance> npx:source _:s1 .
+    <https://w3id.org/paper-nanopubs/np/RADrkjVyieeqRocQArqBUZy3Sy#provenance> prov:wasGeneratedBy _:a1 .
+    _:a1 prov:startedAtTime "2021-06-14T00:00:00Z"^^xsd:dateTime .
+    _:e1 npx:documentOffsetEnd "2245"^^xsd:integer .
+    _:e1 npx:documentOffsetStart "2086"^^xsd:integer .
+    _:e1 npx:evidenceRole "direct" .
+    _:e1 npx:locator "P007 §S05 @2086-2245" .
+    _:e1 npx:minimality "pass" .
+    _:e1 npx:paragraphOffsetEnd "159"^^xsd:integer .
+    _:e1 npx:paragraphOffsetStart "0"^^xsd:integer .
+    _:e1 npx:quote "Rice straw was pyrolysed at 500 °C for 40 min in a continuous kiln. The biochar had a pH of 9.8, a BET surface area of 42.6 m2 g-1 and an ash content of 31.4%." .
+    _:e1 npx:sourceParagraph npx:P007 .
+    _:s1 dct:identifier "10.1016/j.geoderma.2021.114982" .
+    _:s1 npx:sha256 "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d" .
+    _:s1 npx:version "sha256:800ffe5de9ff58e9" .
+}
+
+<https://w3id.org/paper-nanopubs/np/RADrkjVyieeqRocQArqBUZy3Sy#pubinfo> {
+    <https://w3id.org/paper-nanopubs/np/RADrkjVyieeqRocQArqBUZy3Sy#pubinfo> a npx:PublicationInfo .
+    <https://w3id.org/paper-nanopubs/np/RADrkjVyieeqRocQArqBUZy3Sy#pubinfo> npx:assertion <https://w3id.org/paper-nanopubs/np/RADrkjVyieeqRocQArqBUZy3Sy#assertion> .
+    <https://w3id.org/paper-nanopubs/np/RADrkjVyieeqRocQArqBUZy3Sy#pubinfo> npx:caseId "demo-01" .
+    <https://w3id.org/paper-nanopubs/np/RADrkjVyieeqRocQArqBUZy3Sy#pubinfo> npx:confidence "0.90"^^xsd:decimal .
+    <https://w3id.org/paper-nanopubs/np/RADrkjVyieeqRocQArqBUZy3Sy#pubinfo> npx:confidenceBasis "direct_measurement" .
+    <https://w3id.org/paper-nanopubs/np/RADrkjVyieeqRocQArqBUZy3Sy#pubinfo> npx:skillVersion "1.0.0" .
+    <https://w3id.org/paper-nanopubs/np/RADrkjVyieeqRocQArqBUZy3Sy#pubinfo> npx:statement "The biochar produced from rice straw at 500 °C had a pH of 9.8." .
+    <https://w3id.org/paper-nanopubs/np/RADrkjVyieeqRocQArqBUZy3Sy#pubinfo> pav:createdBy <https://w3id.org/paper-nanopubs/np/agent/paper-nanopubs> .
+    <https://w3id.org/paper-nanopubs/np/RADrkjVyieeqRocQArqBUZy3Sy#pubinfo> prov:generatedAtTime "2021-06-14T00:00:00Z"^^xsd:dateTime .
+}
+
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix np: <http://www.nanopub.org/nschema#> .
+@prefix npx: <https://w3id.org/paper-nanopubs/ns#> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rel: <https://w3id.org/paper-nanopubs/relation/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/paper-nanopubs/np/RAi_x3Dzd2Jg_r7HLnL3bFUyHv> {
+    <https://w3id.org/paper-nanopubs/np/RAi_x3Dzd2Jg_r7HLnL3bFUyHv> a np:Nanopublication ;
+        np:hasAssertion <https://w3id.org/paper-nanopubs/np/RAi_x3Dzd2Jg_r7HLnL3bFUyHv#assertion> ;
+        np:hasProvenance <https://w3id.org/paper-nanopubs/np/RAi_x3Dzd2Jg_r7HLnL3bFUyHv#provenance> ;
+        np:hasPublicationInfo <https://w3id.org/paper-nanopubs/np/RAi_x3Dzd2Jg_r7HLnL3bFUyHv#pubinfo> .
+}
+
+<https://w3id.org/paper-nanopubs/np/RAi_x3Dzd2Jg_r7HLnL3bFUyHv#assertion> {
+    _:doc dct:identifier "10.1016/j.geoderma.2021.114982" .
+    _:doc npx:sha256 "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d" .
+    _:q1 npx:qualifierText "500 °C" .
+    _:q1 npx:qualifierType "method" .
+    npx:P007 a npx:Paragraph .
+    npx:P007 npx:locator "P007 §S05 @2086-2245" .
+    npx:P007 npx:sourceDocument _:doc .
+    npx:assertion-A018 a npx:Assertion .
+    npx:assertion-A018 npx:object <https://w3id.org/paper-nanopubs/entity/31-4-9f048e3b> .
+    npx:assertion-A018 npx:polarity "positive" .
+    npx:assertion-A018 npx:qualifier _:q1 .
+    npx:assertion-A018 npx:relation <https://w3id.org/paper-nanopubs/relation/has_value> .
+    npx:assertion-A018 npx:statedIn npx:P007 .
+    npx:assertion-A018 npx:statement "The biochar ash content was 31.4% by mass." .
+    npx:assertion-A018 npx:subject <https://w3id.org/paper-nanopubs/entity/ash-content-db1f6694> .
+}
+
+<https://w3id.org/paper-nanopubs/np/RAi_x3Dzd2Jg_r7HLnL3bFUyHv#provenance> {
+    <https://w3id.org/paper-nanopubs/np/RAi_x3Dzd2Jg_r7HLnL3bFUyHv#provenance> a npx:Provenance .
+    <https://w3id.org/paper-nanopubs/np/RAi_x3Dzd2Jg_r7HLnL3bFUyHv#provenance> npx:assertion <https://w3id.org/paper-nanopubs/np/RAi_x3Dzd2Jg_r7HLnL3bFUyHv#assertion> .
+    <https://w3id.org/paper-nanopubs/np/RAi_x3Dzd2Jg_r7HLnL3bFUyHv#provenance> npx:derivedBy <https://w3id.org/paper-nanopubs/np/agent/paper-nanopubs> .
+    <https://w3id.org/paper-nanopubs/np/RAi_x3Dzd2Jg_r7HLnL3bFUyHv#provenance> npx:evidenceNode _:e1 .
+    <https://w3id.org/paper-nanopubs/np/RAi_x3Dzd2Jg_r7HLnL3bFUyHv#provenance> npx:method "paragraph-scoped extraction, controlled relation mapping, minimal-evidence slicing, content-addressed serialisation" .
+    <https://w3id.org/paper-nanopubs/np/RAi_x3Dzd2Jg_r7HLnL3bFUyHv#provenance> npx:skillVersion "1.0.0" .
+    <https://w3id.org/paper-nanopubs/np/RAi_x3Dzd2Jg_r7HLnL3bFUyHv#provenance> npx:source _:s1 .
+    <https://w3id.org/paper-nanopubs/np/RAi_x3Dzd2Jg_r7HLnL3bFUyHv#provenance> prov:wasGeneratedBy _:a1 .
+    _:a1 prov:startedAtTime "2021-06-14T00:00:00Z"^^xsd:dateTime .
+    _:e1 npx:documentOffsetEnd "2245"^^xsd:integer .
+    _:e1 npx:documentOffsetStart "2086"^^xsd:integer .
+    _:e1 npx:evidenceRole "direct" .
+    _:e1 npx:locator "P007 §S05 @2086-2245" .
+    _:e1 npx:minimality "pass" .
+    _:e1 npx:paragraphOffsetEnd "159"^^xsd:integer .
+    _:e1 npx:paragraphOffsetStart "0"^^xsd:integer .
+    _:e1 npx:quote "Rice straw was pyrolysed at 500 °C for 40 min in a continuous kiln. The biochar had a pH of 9.8, a BET surface area of 42.6 m2 g-1 and an ash content of 31.4%." .
+    _:e1 npx:sourceParagraph npx:P007 .
+    _:s1 dct:identifier "10.1016/j.geoderma.2021.114982" .
+    _:s1 npx:sha256 "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d" .
+    _:s1 npx:version "sha256:800ffe5de9ff58e9" .
+}
+
+<https://w3id.org/paper-nanopubs/np/RAi_x3Dzd2Jg_r7HLnL3bFUyHv#pubinfo> {
+    <https://w3id.org/paper-nanopubs/np/RAi_x3Dzd2Jg_r7HLnL3bFUyHv#pubinfo> a npx:PublicationInfo .
+    <https://w3id.org/paper-nanopubs/np/RAi_x3Dzd2Jg_r7HLnL3bFUyHv#pubinfo> npx:assertion <https://w3id.org/paper-nanopubs/np/RAi_x3Dzd2Jg_r7HLnL3bFUyHv#assertion> .
+    <https://w3id.org/paper-nanopubs/np/RAi_x3Dzd2Jg_r7HLnL3bFUyHv#pubinfo> npx:caseId "demo-01" .
+    <https://w3id.org/paper-nanopubs/np/RAi_x3Dzd2Jg_r7HLnL3bFUyHv#pubinfo> npx:confidence "0.90"^^xsd:decimal .
+    <https://w3id.org/paper-nanopubs/np/RAi_x3Dzd2Jg_r7HLnL3bFUyHv#pubinfo> npx:confidenceBasis "direct_measurement" .
+    <https://w3id.org/paper-nanopubs/np/RAi_x3Dzd2Jg_r7HLnL3bFUyHv#pubinfo> npx:skillVersion "1.0.0" .
+    <https://w3id.org/paper-nanopubs/np/RAi_x3Dzd2Jg_r7HLnL3bFUyHv#pubinfo> npx:statement "The biochar ash content was 31.4% by mass." .
+    <https://w3id.org/paper-nanopubs/np/RAi_x3Dzd2Jg_r7HLnL3bFUyHv#pubinfo> pav:createdBy <https://w3id.org/paper-nanopubs/np/agent/paper-nanopubs> .
+    <https://w3id.org/paper-nanopubs/np/RAi_x3Dzd2Jg_r7HLnL3bFUyHv#pubinfo> prov:generatedAtTime "2021-06-14T00:00:00Z"^^xsd:dateTime .
+}
+
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix np: <http://www.nanopub.org/nschema#> .
+@prefix npx: <https://w3id.org/paper-nanopubs/ns#> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rel: <https://w3id.org/paper-nanopubs/relation/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/paper-nanopubs/np/RAzHQSs1rs1PCjIxKVOgHJ49gB> {
+    <https://w3id.org/paper-nanopubs/np/RAzHQSs1rs1PCjIxKVOgHJ49gB> a np:Nanopublication ;
+        np:hasAssertion <https://w3id.org/paper-nanopubs/np/RAzHQSs1rs1PCjIxKVOgHJ49gB#assertion> ;
+        np:hasProvenance <https://w3id.org/paper-nanopubs/np/RAzHQSs1rs1PCjIxKVOgHJ49gB#provenance> ;
+        np:hasPublicationInfo <https://w3id.org/paper-nanopubs/np/RAzHQSs1rs1PCjIxKVOgHJ49gB#pubinfo> .
+}
+
+<https://w3id.org/paper-nanopubs/np/RAzHQSs1rs1PCjIxKVOgHJ49gB#assertion> {
+    _:doc dct:identifier "10.1016/j.geoderma.2021.114982" .
+    _:doc npx:sha256 "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d" .
+    _:q1 npx:qualifierText "at a soil-to-solution ratio of 1:10" .
+    _:q1 npx:qualifierType "method" .
+    npx:P008 a npx:Paragraph .
+    npx:P008 npx:locator "P008 §S06 @2506-2587" .
+    npx:P008 npx:sourceDocument _:doc .
+    npx:assertion-A019 a npx:Assertion .
+    npx:assertion-A019 npx:object <https://w3id.org/paper-nanopubs/entity/0-01-m-cacl2-4cf2a122> .
+    npx:assertion-A019 npx:polarity "positive" .
+    npx:assertion-A019 npx:qualifier _:q1 .
+    npx:assertion-A019 npx:relation <https://w3id.org/paper-nanopubs/relation/measured_by> .
+    npx:assertion-A019 npx:statedIn npx:P008 .
+    npx:assertion-A019 npx:statement "Available Cd was extracted with 0.01 M CaCl2 at a soil-to-solution ratio of 1:10." .
+    npx:assertion-A019 npx:subject <https://w3id.org/paper-nanopubs/entity/available-cd-17d22d07> .
+}
+
+<https://w3id.org/paper-nanopubs/np/RAzHQSs1rs1PCjIxKVOgHJ49gB#provenance> {
+    <https://w3id.org/paper-nanopubs/np/RAzHQSs1rs1PCjIxKVOgHJ49gB#provenance> a npx:Provenance .
+    <https://w3id.org/paper-nanopubs/np/RAzHQSs1rs1PCjIxKVOgHJ49gB#provenance> npx:assertion <https://w3id.org/paper-nanopubs/np/RAzHQSs1rs1PCjIxKVOgHJ49gB#assertion> .
+    <https://w3id.org/paper-nanopubs/np/RAzHQSs1rs1PCjIxKVOgHJ49gB#provenance> npx:derivedBy <https://w3id.org/paper-nanopubs/np/agent/paper-nanopubs> .
+    <https://w3id.org/paper-nanopubs/np/RAzHQSs1rs1PCjIxKVOgHJ49gB#provenance> npx:evidenceNode _:e1 .
+    <https://w3id.org/paper-nanopubs/np/RAzHQSs1rs1PCjIxKVOgHJ49gB#provenance> npx:method "paragraph-scoped extraction, controlled relation mapping, minimal-evidence slicing, content-addressed serialisation" .
+    <https://w3id.org/paper-nanopubs/np/RAzHQSs1rs1PCjIxKVOgHJ49gB#provenance> npx:skillVersion "1.0.0" .
+    <https://w3id.org/paper-nanopubs/np/RAzHQSs1rs1PCjIxKVOgHJ49gB#provenance> npx:source _:s1 .
+    <https://w3id.org/paper-nanopubs/np/RAzHQSs1rs1PCjIxKVOgHJ49gB#provenance> prov:wasGeneratedBy _:a1 .
+    _:a1 prov:startedAtTime "2021-06-14T00:00:00Z"^^xsd:dateTime .
+    _:e1 npx:documentOffsetEnd "2587"^^xsd:integer .
+    _:e1 npx:documentOffsetStart "2506"^^xsd:integer .
+    _:e1 npx:evidenceRole "direct" .
+    _:e1 npx:locator "P008 §S06 @2506-2587" .
+    _:e1 npx:minimality "pass" .
+    _:e1 npx:paragraphOffsetEnd "195"^^xsd:integer .
+    _:e1 npx:paragraphOffsetStart "114"^^xsd:integer .
+    _:e1 npx:quote "Available Cd was extracted with 0.01 M CaCl2 at a soil-to-solution ratio of 1:10." .
+    _:e1 npx:sourceParagraph npx:P008 .
+    _:s1 dct:identifier "10.1016/j.geoderma.2021.114982" .
+    _:s1 npx:sha256 "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d" .
+    _:s1 npx:version "sha256:800ffe5de9ff58e9" .
+}
+
+<https://w3id.org/paper-nanopubs/np/RAzHQSs1rs1PCjIxKVOgHJ49gB#pubinfo> {
+    <https://w3id.org/paper-nanopubs/np/RAzHQSs1rs1PCjIxKVOgHJ49gB#pubinfo> a npx:PublicationInfo .
+    <https://w3id.org/paper-nanopubs/np/RAzHQSs1rs1PCjIxKVOgHJ49gB#pubinfo> npx:assertion <https://w3id.org/paper-nanopubs/np/RAzHQSs1rs1PCjIxKVOgHJ49gB#assertion> .
+    <https://w3id.org/paper-nanopubs/np/RAzHQSs1rs1PCjIxKVOgHJ49gB#pubinfo> npx:caseId "demo-01" .
+    <https://w3id.org/paper-nanopubs/np/RAzHQSs1rs1PCjIxKVOgHJ49gB#pubinfo> npx:confidence "0.90"^^xsd:decimal .
+    <https://w3id.org/paper-nanopubs/np/RAzHQSs1rs1PCjIxKVOgHJ49gB#pubinfo> npx:confidenceBasis "direct_measurement" .
+    <https://w3id.org/paper-nanopubs/np/RAzHQSs1rs1PCjIxKVOgHJ49gB#pubinfo> npx:skillVersion "1.0.0" .
+    <https://w3id.org/paper-nanopubs/np/RAzHQSs1rs1PCjIxKVOgHJ49gB#pubinfo> npx:statement "Available Cd was extracted with 0.01 M CaCl2 at a soil-to-solution ratio of 1:10." .
+    <https://w3id.org/paper-nanopubs/np/RAzHQSs1rs1PCjIxKVOgHJ49gB#pubinfo> pav:createdBy <https://w3id.org/paper-nanopubs/np/agent/paper-nanopubs> .
+    <https://w3id.org/paper-nanopubs/np/RAzHQSs1rs1PCjIxKVOgHJ49gB#pubinfo> prov:generatedAtTime "2021-06-14T00:00:00Z"^^xsd:dateTime .
+}
+
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix np: <http://www.nanopub.org/nschema#> .
+@prefix npx: <https://w3id.org/paper-nanopubs/ns#> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rel: <https://w3id.org/paper-nanopubs/relation/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/paper-nanopubs/np/RAxjMfYx1hPJAHNyG7Zhn7XbAN> {
+    <https://w3id.org/paper-nanopubs/np/RAxjMfYx1hPJAHNyG7Zhn7XbAN> a np:Nanopublication ;
+        np:hasAssertion <https://w3id.org/paper-nanopubs/np/RAxjMfYx1hPJAHNyG7Zhn7XbAN#assertion> ;
+        np:hasProvenance <https://w3id.org/paper-nanopubs/np/RAxjMfYx1hPJAHNyG7Zhn7XbAN#provenance> ;
+        np:hasPublicationInfo <https://w3id.org/paper-nanopubs/np/RAxjMfYx1hPJAHNyG7Zhn7XbAN#pubinfo> .
+}
+
+<https://w3id.org/paper-nanopubs/np/RAxjMfYx1hPJAHNyG7Zhn7XbAN#assertion> {
+    _:doc dct:identifier "10.1016/j.geoderma.2021.114982" .
+    _:doc npx:sha256 "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d" .
+    _:q1 npx:qualifierText "after microwave digestion" .
+    _:q1 npx:qualifierType "method" .
+    npx:P008 a npx:Paragraph .
+    npx:P008 npx:locator "P008 §S06 @2588-2676" .
+    npx:P008 npx:sourceDocument _:doc .
+    npx:assertion-A020 a npx:Assertion .
+    npx:assertion-A020 npx:object <https://w3id.org/paper-nanopubs/entity/graphite-furnace-atomic-absorption-1b71a973> .
+    npx:assertion-A020 npx:polarity "positive" .
+    npx:assertion-A020 npx:qualifier _:q1 .
+    npx:assertion-A020 npx:relation <https://w3id.org/paper-nanopubs/relation/measured_by> .
+    npx:assertion-A020 npx:statedIn npx:P008 .
+    npx:assertion-A020 npx:statement "Grain Cd was determined by graphite furnace atomic absorption after microwave digestion." .
+    npx:assertion-A020 npx:subject <https://w3id.org/paper-nanopubs/entity/grain-cd-415c30e0> .
+}
+
+<https://w3id.org/paper-nanopubs/np/RAxjMfYx1hPJAHNyG7Zhn7XbAN#provenance> {
+    <https://w3id.org/paper-nanopubs/np/RAxjMfYx1hPJAHNyG7Zhn7XbAN#provenance> a npx:Provenance .
+    <https://w3id.org/paper-nanopubs/np/RAxjMfYx1hPJAHNyG7Zhn7XbAN#provenance> npx:assertion <https://w3id.org/paper-nanopubs/np/RAxjMfYx1hPJAHNyG7Zhn7XbAN#assertion> .
+    <https://w3id.org/paper-nanopubs/np/RAxjMfYx1hPJAHNyG7Zhn7XbAN#provenance> npx:derivedBy <https://w3id.org/paper-nanopubs/np/agent/paper-nanopubs> .
+    <https://w3id.org/paper-nanopubs/np/RAxjMfYx1hPJAHNyG7Zhn7XbAN#provenance> npx:evidenceNode _:e1 .
+    <https://w3id.org/paper-nanopubs/np/RAxjMfYx1hPJAHNyG7Zhn7XbAN#provenance> npx:method "paragraph-scoped extraction, controlled relation mapping, minimal-evidence slicing, content-addressed serialisation" .
+    <https://w3id.org/paper-nanopubs/np/RAxjMfYx1hPJAHNyG7Zhn7XbAN#provenance> npx:skillVersion "1.0.0" .
+    <https://w3id.org/paper-nanopubs/np/RAxjMfYx1hPJAHNyG7Zhn7XbAN#provenance> npx:source _:s1 .
+    <https://w3id.org/paper-nanopubs/np/RAxjMfYx1hPJAHNyG7Zhn7XbAN#provenance> prov:wasGeneratedBy _:a1 .
+    _:a1 prov:startedAtTime "2021-06-14T00:00:00Z"^^xsd:dateTime .
+    _:e1 npx:documentOffsetEnd "2676"^^xsd:integer .
+    _:e1 npx:documentOffsetStart "2588"^^xsd:integer .
+    _:e1 npx:evidenceRole "direct" .
+    _:e1 npx:locator "P008 §S06 @2588-2676" .
+    _:e1 npx:minimality "pass" .
+    _:e1 npx:paragraphOffsetEnd "284"^^xsd:integer .
+    _:e1 npx:paragraphOffsetStart "196"^^xsd:integer .
+    _:e1 npx:quote "Grain Cd was determined by graphite furnace atomic absorption after microwave digestion." .
+    _:e1 npx:sourceParagraph npx:P008 .
+    _:s1 dct:identifier "10.1016/j.geoderma.2021.114982" .
+    _:s1 npx:sha256 "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d" .
+    _:s1 npx:version "sha256:800ffe5de9ff58e9" .
+}
+
+<https://w3id.org/paper-nanopubs/np/RAxjMfYx1hPJAHNyG7Zhn7XbAN#pubinfo> {
+    <https://w3id.org/paper-nanopubs/np/RAxjMfYx1hPJAHNyG7Zhn7XbAN#pubinfo> a npx:PublicationInfo .
+    <https://w3id.org/paper-nanopubs/np/RAxjMfYx1hPJAHNyG7Zhn7XbAN#pubinfo> npx:assertion <https://w3id.org/paper-nanopubs/np/RAxjMfYx1hPJAHNyG7Zhn7XbAN#assertion> .
+    <https://w3id.org/paper-nanopubs/np/RAxjMfYx1hPJAHNyG7Zhn7XbAN#pubinfo> npx:caseId "demo-01" .
+    <https://w3id.org/paper-nanopubs/np/RAxjMfYx1hPJAHNyG7Zhn7XbAN#pubinfo> npx:confidence "0.90"^^xsd:decimal .
+    <https://w3id.org/paper-nanopubs/np/RAxjMfYx1hPJAHNyG7Zhn7XbAN#pubinfo> npx:confidenceBasis "direct_measurement" .
+    <https://w3id.org/paper-nanopubs/np/RAxjMfYx1hPJAHNyG7Zhn7XbAN#pubinfo> npx:skillVersion "1.0.0" .
+    <https://w3id.org/paper-nanopubs/np/RAxjMfYx1hPJAHNyG7Zhn7XbAN#pubinfo> npx:statement "Grain Cd was determined by graphite furnace atomic absorption after microwave digestion." .
+    <https://w3id.org/paper-nanopubs/np/RAxjMfYx1hPJAHNyG7Zhn7XbAN#pubinfo> pav:createdBy <https://w3id.org/paper-nanopubs/np/agent/paper-nanopubs> .
+    <https://w3id.org/paper-nanopubs/np/RAxjMfYx1hPJAHNyG7Zhn7XbAN#pubinfo> prov:generatedAtTime "2021-06-14T00:00:00Z"^^xsd:dateTime .
+}
+
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix np: <http://www.nanopub.org/nschema#> .
+@prefix npx: <https://w3id.org/paper-nanopubs/ns#> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rel: <https://w3id.org/paper-nanopubs/relation/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/paper-nanopubs/np/RAv-Jn5NsnNRDLlnWZ3RXseLjy> {
+    <https://w3id.org/paper-nanopubs/np/RAv-Jn5NsnNRDLlnWZ3RXseLjy> a np:Nanopublication ;
+        np:hasAssertion <https://w3id.org/paper-nanopubs/np/RAv-Jn5NsnNRDLlnWZ3RXseLjy#assertion> ;
+        np:hasProvenance <https://w3id.org/paper-nanopubs/np/RAv-Jn5NsnNRDLlnWZ3RXseLjy#provenance> ;
+        np:hasPublicationInfo <https://w3id.org/paper-nanopubs/np/RAv-Jn5NsnNRDLlnWZ3RXseLjy#pubinfo> .
+}
+
+<https://w3id.org/paper-nanopubs/np/RAv-Jn5NsnNRDLlnWZ3RXseLjy#assertion> {
+    _:doc dct:identifier "10.1016/j.geoderma.2021.114982" .
+    _:doc npx:sha256 "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d" .
+    _:q1 npx:qualifierText "40 t ha-1" .
+    _:q1 npx:qualifierType "dose" .
+    npx:P010 a npx:Paragraph .
+    npx:P010 npx:locator "P010 §S08 @3171-3250" .
+    npx:P010 npx:sourceDocument _:doc .
+    npx:assertion-A021 a npx:Assertion .
+    npx:assertion-A021 npx:object <https://w3id.org/paper-nanopubs/entity/5-4-cmol-kg-1-65a5cbc5> .
+    npx:assertion-A021 npx:polarity "positive" .
+    npx:assertion-A021 npx:qualifier _:q1 .
+    npx:assertion-A021 npx:relation <https://w3id.org/paper-nanopubs/relation/has_value> .
+    npx:assertion-A021 npx:statedIn npx:P010 .
+    npx:assertion-A021 npx:statement "The largest CEC gain was 5.4 cmol kg-1 at 40 t ha-1 in the first season." .
+    npx:assertion-A021 npx:subject <https://w3id.org/paper-nanopubs/entity/gain-5fe05a50> .
+}
+
+<https://w3id.org/paper-nanopubs/np/RAv-Jn5NsnNRDLlnWZ3RXseLjy#provenance> {
+    <https://w3id.org/paper-nanopubs/np/RAv-Jn5NsnNRDLlnWZ3RXseLjy#provenance> a npx:Provenance .
+    <https://w3id.org/paper-nanopubs/np/RAv-Jn5NsnNRDLlnWZ3RXseLjy#provenance> npx:assertion <https://w3id.org/paper-nanopubs/np/RAv-Jn5NsnNRDLlnWZ3RXseLjy#assertion> .
+    <https://w3id.org/paper-nanopubs/np/RAv-Jn5NsnNRDLlnWZ3RXseLjy#provenance> npx:derivedBy <https://w3id.org/paper-nanopubs/np/agent/paper-nanopubs> .
+    <https://w3id.org/paper-nanopubs/np/RAv-Jn5NsnNRDLlnWZ3RXseLjy#provenance> npx:evidenceNode _:e1 .
+    <https://w3id.org/paper-nanopubs/np/RAv-Jn5NsnNRDLlnWZ3RXseLjy#provenance> npx:method "paragraph-scoped extraction, controlled relation mapping, minimal-evidence slicing, content-addressed serialisation" .
+    <https://w3id.org/paper-nanopubs/np/RAv-Jn5NsnNRDLlnWZ3RXseLjy#provenance> npx:skillVersion "1.0.0" .
+    <https://w3id.org/paper-nanopubs/np/RAv-Jn5NsnNRDLlnWZ3RXseLjy#provenance> npx:source _:s1 .
+    <https://w3id.org/paper-nanopubs/np/RAv-Jn5NsnNRDLlnWZ3RXseLjy#provenance> prov:wasGeneratedBy _:a1 .
+    _:a1 prov:startedAtTime "2021-06-14T00:00:00Z"^^xsd:dateTime .
+    _:e1 npx:documentOffsetEnd "3250"^^xsd:integer .
+    _:e1 npx:documentOffsetStart "3171"^^xsd:integer .
+    _:e1 npx:evidenceRole "direct" .
+    _:e1 npx:locator "P010 §S08 @3171-3250" .
+    _:e1 npx:minimality "pass" .
+    _:e1 npx:paragraphOffsetEnd "192"^^xsd:integer .
+    _:e1 npx:paragraphOffsetStart "113"^^xsd:integer .
+    _:e1 npx:quote "The largest gain, 5.4 cmol kg-1, was recorded at 40 t ha-1 in the first season." .
+    _:e1 npx:sourceParagraph npx:P010 .
+    _:s1 dct:identifier "10.1016/j.geoderma.2021.114982" .
+    _:s1 npx:sha256 "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d" .
+    _:s1 npx:version "sha256:800ffe5de9ff58e9" .
+}
+
+<https://w3id.org/paper-nanopubs/np/RAv-Jn5NsnNRDLlnWZ3RXseLjy#pubinfo> {
+    <https://w3id.org/paper-nanopubs/np/RAv-Jn5NsnNRDLlnWZ3RXseLjy#pubinfo> a npx:PublicationInfo .
+    <https://w3id.org/paper-nanopubs/np/RAv-Jn5NsnNRDLlnWZ3RXseLjy#pubinfo> npx:assertion <https://w3id.org/paper-nanopubs/np/RAv-Jn5NsnNRDLlnWZ3RXseLjy#assertion> .
+    <https://w3id.org/paper-nanopubs/np/RAv-Jn5NsnNRDLlnWZ3RXseLjy#pubinfo> npx:caseId "demo-01" .
+    <https://w3id.org/paper-nanopubs/np/RAv-Jn5NsnNRDLlnWZ3RXseLjy#pubinfo> npx:confidence "0.80"^^xsd:decimal .
+    <https://w3id.org/paper-nanopubs/np/RAv-Jn5NsnNRDLlnWZ3RXseLjy#pubinfo> npx:confidenceBasis "reported_statistic" .
+    <https://w3id.org/paper-nanopubs/np/RAv-Jn5NsnNRDLlnWZ3RXseLjy#pubinfo> npx:skillVersion "1.0.0" .
+    <https://w3id.org/paper-nanopubs/np/RAv-Jn5NsnNRDLlnWZ3RXseLjy#pubinfo> npx:statement "The largest CEC gain was 5.4 cmol kg-1 at 40 t ha-1 in the first season." .
+    <https://w3id.org/paper-nanopubs/np/RAv-Jn5NsnNRDLlnWZ3RXseLjy#pubinfo> pav:createdBy <https://w3id.org/paper-nanopubs/np/agent/paper-nanopubs> .
+    <https://w3id.org/paper-nanopubs/np/RAv-Jn5NsnNRDLlnWZ3RXseLjy#pubinfo> prov:generatedAtTime "2021-06-14T00:00:00Z"^^xsd:dateTime .
+}
+
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix np: <http://www.nanopub.org/nschema#> .
+@prefix npx: <https://w3id.org/paper-nanopubs/ns#> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rel: <https://w3id.org/paper-nanopubs/relation/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/paper-nanopubs/np/RAIGxIub0SAXhcWaEzdE4FIeT3> {
+    <https://w3id.org/paper-nanopubs/np/RAIGxIub0SAXhcWaEzdE4FIeT3> a np:Nanopublication ;
+        np:hasAssertion <https://w3id.org/paper-nanopubs/np/RAIGxIub0SAXhcWaEzdE4FIeT3#assertion> ;
+        np:hasProvenance <https://w3id.org/paper-nanopubs/np/RAIGxIub0SAXhcWaEzdE4FIeT3#provenance> ;
+        np:hasPublicationInfo <https://w3id.org/paper-nanopubs/np/RAIGxIub0SAXhcWaEzdE4FIeT3#pubinfo> .
+}
+
+<https://w3id.org/paper-nanopubs/np/RAIGxIub0SAXhcWaEzdE4FIeT3#assertion> {
+    _:doc dct:identifier "10.1016/j.geoderma.2021.114982" .
+    _:doc npx:sha256 "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d" .
+    _:q1 npx:qualifierText "20 t ha-1" .
+    _:q1 npx:qualifierType "dose" .
+    npx:P011 a npx:Paragraph .
+    npx:P011 npx:locator "P011 §S09 @3554-3752" .
+    npx:P011 npx:sourceDocument _:doc .
+    npx:assertion-A022 a npx:Assertion .
+    npx:assertion-A022 npx:object <https://w3id.org/paper-nanopubs/entity/29-8-02f604e3> .
+    npx:assertion-A022 npx:polarity "positive" .
+    npx:assertion-A022 npx:qualifier _:q1 .
+    npx:assertion-A022 npx:relation <https://w3id.org/paper-nanopubs/relation/decreases> .
+    npx:assertion-A022 npx:statedIn npx:P011 .
+    npx:assertion-A022 npx:statement "Available Cd fell by 29.8% at 20 t ha-1 in the first season." .
+    npx:assertion-A022 npx:subject <https://w3id.org/paper-nanopubs/entity/available-cd-17d22d07> .
+}
+
+<https://w3id.org/paper-nanopubs/np/RAIGxIub0SAXhcWaEzdE4FIeT3#provenance> {
+    <https://w3id.org/paper-nanopubs/np/RAIGxIub0SAXhcWaEzdE4FIeT3#provenance> a npx:Provenance .
+    <https://w3id.org/paper-nanopubs/np/RAIGxIub0SAXhcWaEzdE4FIeT3#provenance> npx:assertion <https://w3id.org/paper-nanopubs/np/RAIGxIub0SAXhcWaEzdE4FIeT3#assertion> .
+    <https://w3id.org/paper-nanopubs/np/RAIGxIub0SAXhcWaEzdE4FIeT3#provenance> npx:derivedBy <https://w3id.org/paper-nanopubs/np/agent/paper-nanopubs> .
+    <https://w3id.org/paper-nanopubs/np/RAIGxIub0SAXhcWaEzdE4FIeT3#provenance> npx:evidenceNode _:e1 .
+    <https://w3id.org/paper-nanopubs/np/RAIGxIub0SAXhcWaEzdE4FIeT3#provenance> npx:method "paragraph-scoped extraction, controlled relation mapping, minimal-evidence slicing, content-addressed serialisation" .
+    <https://w3id.org/paper-nanopubs/np/RAIGxIub0SAXhcWaEzdE4FIeT3#provenance> npx:skillVersion "1.0.0" .
+    <https://w3id.org/paper-nanopubs/np/RAIGxIub0SAXhcWaEzdE4FIeT3#provenance> npx:source _:s1 .
+    <https://w3id.org/paper-nanopubs/np/RAIGxIub0SAXhcWaEzdE4FIeT3#provenance> prov:wasGeneratedBy _:a1 .
+    _:a1 prov:startedAtTime "2021-06-14T00:00:00Z"^^xsd:dateTime .
+    _:e1 npx:documentOffsetEnd "3752"^^xsd:integer .
+    _:e1 npx:documentOffsetStart "3554"^^xsd:integer .
+    _:e1 npx:evidenceRole "direct" .
+    _:e1 npx:locator "P011 §S09 @3554-3752" .
+    _:e1 npx:minimality "pass" .
+    _:e1 npx:paragraphOffsetEnd "305"^^xsd:integer .
+    _:e1 npx:paragraphOffsetStart "107"^^xsd:integer .
+    _:e1 npx:quote "The reduction was smaller at 20 t ha-1 (29.8%) and smaller again in the third season (18.3%). Grain Cd tracked available Cd across all treatments, and the relationship was linear with an R2 of 0.87." .
+    _:e1 npx:sourceParagraph npx:P011 .
+    _:s1 dct:identifier "10.1016/j.geoderma.2021.114982" .
+    _:s1 npx:sha256 "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d" .
+    _:s1 npx:version "sha256:800ffe5de9ff58e9" .
+}
+
+<https://w3id.org/paper-nanopubs/np/RAIGxIub0SAXhcWaEzdE4FIeT3#pubinfo> {
+    <https://w3id.org/paper-nanopubs/np/RAIGxIub0SAXhcWaEzdE4FIeT3#pubinfo> a npx:PublicationInfo .
+    <https://w3id.org/paper-nanopubs/np/RAIGxIub0SAXhcWaEzdE4FIeT3#pubinfo> npx:assertion <https://w3id.org/paper-nanopubs/np/RAIGxIub0SAXhcWaEzdE4FIeT3#assertion> .
+    <https://w3id.org/paper-nanopubs/np/RAIGxIub0SAXhcWaEzdE4FIeT3#pubinfo> npx:caseId "demo-01" .
+    <https://w3id.org/paper-nanopubs/np/RAIGxIub0SAXhcWaEzdE4FIeT3#pubinfo> npx:confidence "0.80"^^xsd:decimal .
+    <https://w3id.org/paper-nanopubs/np/RAIGxIub0SAXhcWaEzdE4FIeT3#pubinfo> npx:confidenceBasis "reported_statistic" .
+    <https://w3id.org/paper-nanopubs/np/RAIGxIub0SAXhcWaEzdE4FIeT3#pubinfo> npx:skillVersion "1.0.0" .
+    <https://w3id.org/paper-nanopubs/np/RAIGxIub0SAXhcWaEzdE4FIeT3#pubinfo> npx:statement "Available Cd fell by 29.8% at 20 t ha-1 in the first season." .
+    <https://w3id.org/paper-nanopubs/np/RAIGxIub0SAXhcWaEzdE4FIeT3#pubinfo> pav:createdBy <https://w3id.org/paper-nanopubs/np/agent/paper-nanopubs> .
+    <https://w3id.org/paper-nanopubs/np/RAIGxIub0SAXhcWaEzdE4FIeT3#pubinfo> prov:generatedAtTime "2021-06-14T00:00:00Z"^^xsd:dateTime .
+}
+
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix np: <http://www.nanopub.org/nschema#> .
+@prefix npx: <https://w3id.org/paper-nanopubs/ns#> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rel: <https://w3id.org/paper-nanopubs/relation/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/paper-nanopubs/np/RAYbTo4SS9VI3_wx-cxMiUB3CL> {
+    <https://w3id.org/paper-nanopubs/np/RAYbTo4SS9VI3_wx-cxMiUB3CL> a np:Nanopublication ;
+        np:hasAssertion <https://w3id.org/paper-nanopubs/np/RAYbTo4SS9VI3_wx-cxMiUB3CL#assertion> ;
+        np:hasProvenance <https://w3id.org/paper-nanopubs/np/RAYbTo4SS9VI3_wx-cxMiUB3CL#provenance> ;
+        np:hasPublicationInfo <https://w3id.org/paper-nanopubs/np/RAYbTo4SS9VI3_wx-cxMiUB3CL#pubinfo> .
+}
+
+<https://w3id.org/paper-nanopubs/np/RAYbTo4SS9VI3_wx-cxMiUB3CL#assertion> {
+    _:doc dct:identifier "10.1016/j.geoderma.2021.114982" .
+    _:doc npx:sha256 "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d" .
+    _:q1 npx:qualifierText "in the control" .
+    _:q1 npx:qualifierType "comparator" .
+    npx:P004 a npx:Paragraph .
+    npx:P004 npx:locator "P004 §S01 @686-761" .
+    npx:P004 npx:sourceDocument _:doc .
+    npx:assertion-A023 a npx:Assertion .
+    npx:assertion-A023 npx:object <https://w3id.org/paper-nanopubs/entity/0-21-mg-kg-1-dc071fb0> .
+    npx:assertion-A023 npx:polarity "positive" .
+    npx:assertion-A023 npx:qualifier _:q1 .
+    npx:assertion-A023 npx:relation <https://w3id.org/paper-nanopubs/relation/has_value> .
+    npx:assertion-A023 npx:statedIn npx:P004 .
+    npx:assertion-A023 npx:statement "Grain Cd in the control was 0.21 mg kg-1." .
+    npx:assertion-A023 npx:subject <https://w3id.org/paper-nanopubs/entity/grain-cd-415c30e0> .
+}
+
+<https://w3id.org/paper-nanopubs/np/RAYbTo4SS9VI3_wx-cxMiUB3CL#provenance> {
+    <https://w3id.org/paper-nanopubs/np/RAYbTo4SS9VI3_wx-cxMiUB3CL#provenance> a npx:Provenance .
+    <https://w3id.org/paper-nanopubs/np/RAYbTo4SS9VI3_wx-cxMiUB3CL#provenance> npx:assertion <https://w3id.org/paper-nanopubs/np/RAYbTo4SS9VI3_wx-cxMiUB3CL#assertion> .
+    <https://w3id.org/paper-nanopubs/np/RAYbTo4SS9VI3_wx-cxMiUB3CL#provenance> npx:derivedBy <https://w3id.org/paper-nanopubs/np/agent/paper-nanopubs> .
+    <https://w3id.org/paper-nanopubs/np/RAYbTo4SS9VI3_wx-cxMiUB3CL#provenance> npx:evidenceNode _:e1 .
+    <https://w3id.org/paper-nanopubs/np/RAYbTo4SS9VI3_wx-cxMiUB3CL#provenance> npx:method "paragraph-scoped extraction, controlled relation mapping, minimal-evidence slicing, content-addressed serialisation" .
+    <https://w3id.org/paper-nanopubs/np/RAYbTo4SS9VI3_wx-cxMiUB3CL#provenance> npx:skillVersion "1.0.0" .
+    <https://w3id.org/paper-nanopubs/np/RAYbTo4SS9VI3_wx-cxMiUB3CL#provenance> npx:source _:s1 .
+    <https://w3id.org/paper-nanopubs/np/RAYbTo4SS9VI3_wx-cxMiUB3CL#provenance> prov:wasGeneratedBy _:a1 .
+    _:a1 prov:startedAtTime "2021-06-14T00:00:00Z"^^xsd:dateTime .
+    _:e1 npx:documentOffsetEnd "761"^^xsd:integer .
+    _:e1 npx:documentOffsetStart "686"^^xsd:integer .
+    _:e1 npx:evidenceRole "direct" .
+    _:e1 npx:locator "P004 §S01 @686-761" .
+    _:e1 npx:minimality "pass" .
+    _:e1 npx:paragraphOffsetEnd "525"^^xsd:integer .
+    _:e1 npx:paragraphOffsetStart "450"^^xsd:integer .
+    _:e1 npx:quote "Grain Cd was 0.09 mg kg-1 at 40 t ha-1 against 0.21 mg kg-1 in the control." .
+    _:e1 npx:sourceParagraph npx:P004 .
+    _:s1 dct:identifier "10.1016/j.geoderma.2021.114982" .
+    _:s1 npx:sha256 "800ffe5de9ff58e9481babc89efb45893e39454c0a5b2dbabdce9cbf23faf98d" .
+    _:s1 npx:version "sha256:800ffe5de9ff58e9" .
+}
+
+<https://w3id.org/paper-nanopubs/np/RAYbTo4SS9VI3_wx-cxMiUB3CL#pubinfo> {
+    <https://w3id.org/paper-nanopubs/np/RAYbTo4SS9VI3_wx-cxMiUB3CL#pubinfo> a npx:PublicationInfo .
+    <https://w3id.org/paper-nanopubs/np/RAYbTo4SS9VI3_wx-cxMiUB3CL#pubinfo> npx:assertion <https://w3id.org/paper-nanopubs/np/RAYbTo4SS9VI3_wx-cxMiUB3CL#assertion> .
+    <https://w3id.org/paper-nanopubs/np/RAYbTo4SS9VI3_wx-cxMiUB3CL#pubinfo> npx:caseId "demo-01" .
+    <https://w3id.org/paper-nanopubs/np/RAYbTo4SS9VI3_wx-cxMiUB3CL#pubinfo> npx:confidence "0.90"^^xsd:decimal .
+    <https://w3id.org/paper-nanopubs/np/RAYbTo4SS9VI3_wx-cxMiUB3CL#pubinfo> npx:confidenceBasis "direct_measurement" .
+    <https://w3id.org/paper-nanopubs/np/RAYbTo4SS9VI3_wx-cxMiUB3CL#pubinfo> npx:skillVersion "1.0.0" .
+    <https://w3id.org/paper-nanopubs/np/RAYbTo4SS9VI3_wx-cxMiUB3CL#pubinfo> npx:statement "Grain Cd in the control was 0.21 mg kg-1." .
+    <https://w3id.org/paper-nanopubs/np/RAYbTo4SS9VI3_wx-cxMiUB3CL#pubinfo> pav:createdBy <https://w3id.org/paper-nanopubs/np/agent/paper-nanopubs> .
+    <https://w3id.org/paper-nanopubs/np/RAYbTo4SS9VI3_wx-cxMiUB3CL#pubinfo> prov:generatedAtTime "2021-06-14T00:00:00Z"^^xsd:dateTime .
+}

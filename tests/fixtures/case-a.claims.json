@@ -1,0 +1,262 @@
+[
+  {
+    "paragraph": "P004",
+    "subject": "CEC",
+    "relation": "increases",
+    "object": "16.8 cmol kg-1",
+    "statement": "CEC increased from 11.4 to 16.8 cmol kg-1 at the highest rate in the first season.",
+    "qualifiers": [
+      {
+        "type": "condition",
+        "text": "at the highest rate"
+      },
+      {
+        "type": "timepoint",
+        "text": "first season"
+      }
+    ],
+    "polarity": "positive",
+    "hedge": "none",
+    "confidence_basis": "reported_statistic"
+  },
+  {
+    "paragraph": "P004",
+    "subject": "available Cd",
+    "relation": "decreases",
+    "object": "42.6%",
+    "statement": "Available Cd fell by 42.6% relative to the control.",
+    "qualifiers": [
+      {
+        "type": "comparator",
+        "text": "relative to the control"
+      }
+    ],
+    "polarity": "positive",
+    "hedge": "none",
+    "confidence_basis": "reported_statistic"
+  },
+  {
+    "paragraph": "P004",
+    "subject": "grain Cd",
+    "relation": "has_value",
+    "object": "0.09 mg kg-1",
+    "statement": "Grain Cd was 0.09 mg kg-1 at 40 t ha-1 against 0.21 mg kg-1 in the control.",
+    "qualifiers": [
+      {
+        "type": "dose",
+        "text": "40 t ha-1"
+      },
+      {
+        "type": "comparator",
+        "text": "in the control"
+      }
+    ],
+    "polarity": "positive",
+    "hedge": "none",
+    "confidence_basis": "direct_measurement"
+  },
+  {
+    "paragraph": "P004",
+    "subject": "CEC gain",
+    "relation": "has_value",
+    "object": "2.1 cmol kg-1",
+    "statement": "The CEC gain in the third season was only 2.1 cmol kg-1.",
+    "qualifiers": [
+      {
+        "type": "timepoint",
+        "text": "third season"
+      }
+    ],
+    "polarity": "positive",
+    "hedge": "none",
+    "confidence_basis": "reported_statistic"
+  },
+  {
+    "paragraph": "P005",
+    "subject": "cadmium",
+    "relation": "expressed_in",
+    "object": "grain",
+    "statement": "Cadmium accumulates in rice grain to concentrations above the 0.2 mg kg-1 food standard.",
+    "qualifiers": [
+      {
+        "type": "condition",
+        "text": "through irrigation water and phosphate fertiliser"
+      }
+    ],
+    "polarity": "positive",
+    "hedge": "none",
+    "confidence_basis": "reported_statistic"
+  },
+  {
+    "paragraph": "P006",
+    "subject": "initial pH",
+    "relation": "has_value",
+    "object": "5.4",
+    "statement": "The initial pH of the stagnic anthrosol at the site was 5.4.",
+    "qualifiers": [
+      {
+        "type": "location",
+        "text": "Ningxiang, Hunan Province"
+      }
+    ],
+    "polarity": "positive",
+    "hedge": "none",
+    "confidence_basis": "direct_measurement"
+  },
+  {
+    "paragraph": "P007",
+    "subject": "BET surface area",
+    "relation": "has_value",
+    "object": "42.6 m2 g-1",
+    "statement": "The biochar BET surface area was 42.6 m2 g-1 after pyrolysis at 500 °C.",
+    "qualifiers": [
+      {
+        "type": "condition",
+        "text": "500 °C"
+      }
+    ],
+    "polarity": "positive",
+    "hedge": "none",
+    "confidence_basis": "direct_measurement"
+  },
+  {
+    "paragraph": "P008",
+    "subject": "CEC",
+    "relation": "measured_by",
+    "object": "ammonium acetate saturation",
+    "statement": "CEC was measured by ammonium acetate saturation at pH 7.0.",
+    "qualifiers": [
+      {
+        "type": "method",
+        "text": "ammonium acetate saturation"
+      }
+    ],
+    "polarity": "positive",
+    "hedge": "none",
+    "confidence_basis": "direct_measurement"
+  },
+  {
+    "paragraph": "P009",
+    "subject": "40",
+    "relation": "has_value",
+    "object": "16.8",
+    "statement": "At 40 t ha-1 in season 1, CEC was 16.8 cmol kg-1.",
+    "qualifiers": [
+      {
+        "type": "dose",
+        "text": "40"
+      },
+      {
+        "type": "timepoint",
+        "text": "1"
+      }
+    ],
+    "polarity": "positive",
+    "hedge": "none",
+    "confidence_basis": "direct_measurement"
+  },
+  {
+    "paragraph": "P010",
+    "subject": "CEC",
+    "relation": "increases",
+    "object": "application rate",
+    "statement": "CEC rose with application rate in every season.",
+    "qualifiers": [
+      {
+        "type": "condition",
+        "text": "in every season"
+      }
+    ],
+    "polarity": "positive",
+    "hedge": "none",
+    "confidence_basis": "reported_statistic"
+  },
+  {
+    "paragraph": "P011",
+    "subject": "available Cd",
+    "relation": "decreases",
+    "object": "0.027 mg kg-1",
+    "statement": "Available Cd decreased from 0.047 to 0.027 mg kg-1 at 40 t ha-1 in the first season.",
+    "qualifiers": [
+      {
+        "type": "dose",
+        "text": "40 t ha-1"
+      },
+      {
+        "type": "timepoint",
+        "text": "first season"
+      }
+    ],
+    "polarity": "positive",
+    "hedge": "none",
+    "confidence_basis": "direct_measurement"
+  },
+  {
+    "paragraph": "P011",
+    "subject": "available Cd",
+    "relation": "predicts",
+    "object": "grain Cd",
+    "statement": "Available Cd predicted grain Cd with an R2 of 0.87.",
+    "qualifiers": [
+      {
+        "type": "statistic",
+        "text": "R2 of 0.87"
+      }
+    ],
+    "polarity": "positive",
+    "hedge": "none",
+    "confidence_basis": "reported_statistic"
+  },
+  {
+    "paragraph": "P012",
+    "subject": "cation exchange on the biochar surface",
+    "relation": "causes",
+    "object": "available Cd",
+    "statement": "Cation exchange on the biochar surface is the dominant mechanism lowering available Cd.",
+    "qualifiers": [
+      {
+        "type": "comparator",
+        "text": "rather than a pH-driven precipitation"
+      }
+    ],
+    "polarity": "positive",
+    "hedge": "may",
+    "confidence_basis": "inference"
+  },
+  {
+    "paragraph": "P014",
+    "subject": "rice-straw biochar",
+    "relation": "increases",
+    "object": "CEC",
+    "statement": "Rice-straw biochar applied once at 40 t ha-1 raised CEC for three seasons.",
+    "qualifiers": [
+      {
+        "type": "dose",
+        "text": "40 t ha-1"
+      },
+      {
+        "type": "timepoint",
+        "text": "three seasons"
+      }
+    ],
+    "polarity": "positive",
+    "hedge": "none",
+    "confidence_basis": "direct_measurement"
+  },
+  {
+    "paragraph": "P014",
+    "subject": "rice-straw biochar",
+    "relation": "decreases",
+    "object": "available Cd",
+    "statement": "Rice-straw biochar applied once at 40 t ha-1 lowered available Cd for three seasons.",
+    "qualifiers": [
+      {
+        "type": "dose",
+        "text": "40 t ha-1"
+      }
+    ],
+    "polarity": "positive",
+    "hedge": "none",
+    "confidence_basis": "direct_measurement"
+  }
+]

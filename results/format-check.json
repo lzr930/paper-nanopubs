@@ -1,0 +1,79 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "check": "json-parse",
+      "files": 23,
+      "ok": true,
+      "problems": []
+    },
+    {
+      "check": "yaml-shape",
+      "ok": true,
+      "problems": []
+    },
+    {
+      "check": "skill-frontmatter",
+      "ok": true,
+      "problems": []
+    },
+    {
+      "check": "readme-shape",
+      "sections": 8,
+      "ok": true,
+      "problems": []
+    },
+    {
+      "check": "markdown-links",
+      "files": 33,
+      "ok": true,
+      "problems": []
+    },
+    {
+      "check": "install-package-size",
+      "files": 36,
+      "bytes": 342099,
+      "ok": true,
+      "problems": []
+    },
+    {
+      "check": "resource-types",
+      "ok": true,
+      "problems": []
+    },
+    {
+      "check": "relation-vocabulary",
+      "relations": 16,
+      "ok": true,
+      "problems": []
+    },
+    {
+      "check": "arm-manifest-paths",
+      "ok": true,
+      "problems": []
+    },
+    {
+      "check": "trace-format",
+      "rows": 32,
+      "ok": true,
+      "problems": []
+    },
+    {
+      "check": "text-hygiene",
+      "ok": true,
+      "problems": []
+    },
+    {
+      "check": "demo-case",
+      "assertions": 23,
+      "ok": true,
+      "problems": []
+    },
+    {
+      "check": "trig-shape",
+      "nanopublications": 23,
+      "ok": true,
+      "problems": []
+    }
+  ]
+}

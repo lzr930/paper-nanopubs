@@ -1,0 +1,206 @@
+{
+  "case_id": "demo-01",
+  "passed": true,
+  "counts": {
+    "claims": 23,
+    "errors": 0,
+    "warnings": 0,
+    "checks": 23,
+    "nanopublications": 23
+  },
+  "checks": [
+    {
+      "id": "EVIDENCE_PRESENT",
+      "severity": "error",
+      "status": "pass",
+      "checked": 23,
+      "failures": [],
+      "note": "every assertion has a quote"
+    },
+    {
+      "id": "EVIDENCE_VERBATIM",
+      "severity": "error",
+      "status": "pass",
+      "checked": 23,
+      "failures": [],
+      "note": "quote == source text slice"
+    },
+    {
+      "id": "EVIDENCE_LOCATOR",
+      "severity": "error",
+      "status": "pass",
+      "checked": 23,
+      "failures": [],
+      "note": "locator opens the same span"
+    },
+    {
+      "id": "SUBJECT_IN_EVIDENCE",
+      "severity": "error",
+      "status": "pass",
+      "checked": 23,
+      "failures": [],
+      "note": ""
+    },
+    {
+      "id": "OBJECT_IN_EVIDENCE",
+      "severity": "error",
+      "status": "pass",
+      "checked": 23,
+      "failures": [],
+      "note": ""
+    },
+    {
+      "id": "QUALIFIER_IN_EVIDENCE",
+      "severity": "error",
+      "status": "pass",
+      "checked": 23,
+      "failures": [],
+      "note": ""
+    },
+    {
+      "id": "DIRECTION_MATCH",
+      "severity": "error",
+      "status": "pass",
+      "checked": 23,
+      "failures": [],
+      "note": "relation direction agrees with the quote"
+    },
+    {
+      "id": "DIRECTION_CUE",
+      "severity": "warning",
+      "status": "pass",
+      "checked": 23,
+      "failures": [],
+      "note": "no explicit directional cue in the quote"
+    },
+    {
+      "id": "CAUSAL_OVERREACH",
+      "severity": "error",
+      "status": "pass",
+      "checked": 23,
+      "failures": [],
+      "note": ""
+    },
+    {
+      "id": "HEDGE_DROPPED",
+      "severity": "error",
+      "status": "pass",
+      "checked": 23,
+      "failures": [],
+      "note": ""
+    },
+    {
+      "id": "HEDGE_UNSUPPORTED",
+      "severity": "warning",
+      "status": "pass",
+      "checked": 23,
+      "failures": [],
+      "note": ""
+    },
+    {
+      "id": "EVIDENCE_MINIMAL",
+      "severity": "warning",
+      "status": "pass",
+      "checked": 23,
+      "failures": [],
+      "note": ""
+    },
+    {
+      "id": "EVIDENCE_DIRECT",
+      "severity": "warning",
+      "status": "pass",
+      "checked": 23,
+      "failures": [],
+      "note": "expanded support is labelled, not hidden"
+    },
+    {
+      "id": "TABLE_EVIDENCE",
+      "severity": "warning",
+      "status": "pass",
+      "checked": 23,
+      "failures": [],
+      "note": ""
+    },
+    {
+      "id": "NO_EFFECT_SUPPORTED",
+      "severity": "error",
+      "status": "pass",
+      "checked": 23,
+      "failures": [],
+      "note": ""
+    },
+    {
+      "id": "CONDITION_RECORDED",
+      "severity": "warning",
+      "status": "pass",
+      "checked": 23,
+      "failures": [],
+      "note": ""
+    },
+    {
+      "id": "ATOMICITY",
+      "severity": "error",
+      "status": "pass",
+      "checked": 23,
+      "failures": [],
+      "note": "one predicate per assertion"
+    },
+    {
+      "id": "RELATION_VOCAB",
+      "severity": "error",
+      "status": "pass",
+      "checked": 23,
+      "failures": [],
+      "note": ""
+    },
+    {
+      "id": "DUPLICATE_ASSERTION",
+      "severity": "error",
+      "status": "pass",
+      "checked": 23,
+      "failures": [],
+      "note": ""
+    },
+    {
+      "id": "SOURCE_IDENTITY",
+      "severity": "error",
+      "status": "pass",
+      "checked": 1,
+      "failures": [],
+      "note": ""
+    },
+    {
+      "id": "IDENTIFIER_STABLE",
+      "severity": "error",
+      "status": "pass",
+      "checked": 23,
+      "failures": [],
+      "note": ""
+    },
+    {
+      "id": "TRIG_ROUNDTRIP",
+      "severity": "error",
+      "status": "pass",
+      "checked": 23,
+      "failures": [],
+      "note": ""
+    },
+    {
+      "id": "SOURCE_METADATA",
+      "severity": "warning",
+      "status": "pass",
+      "checked": 4,
+      "failures": [],
+      "note": ""
+    }
+  ],
+  "uncertainty": [
+    {
+      "claim": "A013",
+      "reasons": [
+        "text hedges (may)",
+        "basis: inference"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+# paper-nanopubs runs on the Python standard library only.
+#
+# Segmentation, sentence splitting, minimal-span search, relation mapping, TriG
+# serialisation, content identifiers and the 23 audits are all implemented in
+# scripts/npx.py plus the seven step scripts. `pip install -r requirements.txt`
+# therefore installs nothing, and that is intentional: a reviewer can run
+# `python3 src/reproduce.py` in a bare python:3.11-slim image with no network.
+#
+# Optional, and only when the *case material* arrives as a PDF that has a real
+# text layer (never needed for this bundle's own checks):
+#   poppler-utils   provides pdftotext, preferred when present
+#   pypdf>=3.9      pure-python fallback
+#
+# Neither is a hard dependency on purpose. If both are missing, intake.py exits 3
+# with an explicit message instead of writing empty assertions, so a missing
+# extractor looks like a failure rather than a thin result.

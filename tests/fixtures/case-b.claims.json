@@ -1,0 +1,90 @@
+[
+  {
+    "paragraph": "P004",
+    "subject": "IL-33",
+    "relation": "expressed_in",
+    "object": "airway epithelium",
+    "statement": "IL-33 is released by airway epithelium after allergen challenge.",
+    "qualifiers": [{"type": "condition", "text": "after allergen challenge"}],
+    "polarity": "positive",
+    "hedge": "none",
+    "confidence_basis": "reported_statistic"
+  },
+  {
+    "paragraph": "P004",
+    "subject": "IL-33 blockade",
+    "relation": "decreases",
+    "object": "eosinophil recruitment",
+    "statement": "IL-33 blockade is sufficient to reduce eosinophil recruitment but not mucus metaplasia.",
+    "qualifiers": [{"type": "condition", "text": "sufficient to reduce eosinophil recruitment"}],
+    "polarity": "positive",
+    "hedge": "suggests",
+    "confidence_basis": "inference"
+  },
+  {
+    "paragraph": "P008",
+    "subject": "lavage eosinophils",
+    "relation": "decreases",
+    "object": "67%",
+    "statement": "Lavage eosinophils fell by 67% in treated animals relative to controls.",
+    "qualifiers": [{"type": "comparator", "text": "in treated animals"}],
+    "polarity": "positive",
+    "hedge": "none",
+    "confidence_basis": "reported_statistic"
+  },
+  {
+    "paragraph": "P008",
+    "subject": "IL-5 concentration",
+    "relation": "decreases",
+    "object": "31 pg mL-1",
+    "statement": "IL-5 concentration in lavage decreased from 84 to 31 pg mL-1 in the treated group.",
+    "qualifiers": [{"type": "condition", "text": "in the treated group"}],
+    "polarity": "positive",
+    "hedge": "none",
+    "confidence_basis": "direct_measurement"
+  },
+  {
+    "paragraph": "P009",
+    "subject": "mucus score",
+    "relation": "no_effect_on",
+    "object": "between groups",
+    "statement": "Mucus score did not change between groups (2.1 versus 2.0, p = 0.71).",
+    "qualifiers": [{"type": "statistic", "text": "p = 0.71"}],
+    "polarity": "negative",
+    "hedge": "none",
+    "confidence_basis": "reported_statistic"
+  },
+  {
+    "paragraph": "P010",
+    "subject": "IL-33",
+    "relation": "causes",
+    "object": "IL-5",
+    "statement": "IL-33 acts upstream of IL-5 in this model.",
+    "qualifiers": [{"type": "condition", "text": "in this model"}],
+    "polarity": "positive",
+    "hedge": "suggests",
+    "confidence_basis": "inference"
+  },
+  {
+    "paragraph": "P010",
+    "subject": "IL-13",
+    "relation": "causes",
+    "object": "mucus metaplasia",
+    "statement": "Mucus metaplasia may depend on IL-13 rather than IL-33.",
+    "qualifiers": [{"type": "comparator", "text": "rather than IL-33"}],
+    "polarity": "positive",
+    "hedge": "may",
+    "confidence_basis": "inference"
+  },
+  {
+    "paragraph": "P012",
+    "subject": "anti-ST2 treatment",
+    "relation": "decreases",
+    "object": "lavage eosinophils",
+    "statement": "Anti-ST2 treatment reduced lavage eosinophils in a house-dust-mite model.",
+    "qualifiers": [{"type": "condition", "text": "in a house-dust-mite model"}],
+    "polarity": "positive",
+    "hedge": "none",
+    "confidence_basis": "direct_measurement"
+  }
+]

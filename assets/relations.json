@@ -1,0 +1,620 @@
+{
+  "version": "1.0.0",
+  "namespace": "https://w3id.org/paper-nanopubs/relation/",
+  "note": "Managed vocabulary. Each relation carries a definition, the direction it asserts, the cues that support or contradict it in a quote, and whether it is causal. Unmapped relations are reported, never guessed into a slot. Cue lists carry English and Chinese surface forms so direction checks work on both languages.",
+  "relations": [
+    {
+      "id": "increases",
+      "label": "increases",
+      "definition": "The object's quantity, rate or level is higher when the subject is present or larger.",
+      "category": "quantitative",
+      "direction": "increase",
+      "causal": false,
+      "inverse": "decreases",
+      "aliases": [
+        "increase",
+        "raise",
+        "raises",
+        "elevate",
+        "elevates",
+        "higher",
+        "rise",
+        "rises",
+        "grow",
+        "grows",
+        "enhance",
+        "enhances"
+      ],
+      "cues": {
+        "support": [
+          "elevat",
+          "enhanc",
+          "greater",
+          "grew",
+          "grow",
+          "higher",
+          "increas",
+          "promot",
+          "rais",
+          "rise",
+          "risen",
+          "rose",
+          "上升",
+          "促进",
+          "升高",
+          "增加",
+          "增强",
+          "提高",
+          "更高"
+        ],
+        "contradict": [
+          "declin",
+          "decreas",
+          "diminish",
+          "drop",
+          "fell",
+          "lower",
+          "reduc",
+          "下降",
+          "减少",
+          "减弱",
+          "降低"
+        ]
+      }
+    },
+    {
+      "id": "decreases",
+      "label": "decreases",
+      "definition": "The object's quantity, rate or level is lower when the subject is present or larger.",
+      "category": "quantitative",
+      "direction": "decrease",
+      "causal": false,
+      "inverse": "increases",
+      "aliases": [
+        "decrease",
+        "reduce",
+        "reduces",
+        "lower",
+        "lowers",
+        "decline",
+        "declines",
+        "diminish",
+        "diminishes",
+        "drop",
+        "drops",
+        "suppress",
+        "suppresses"
+      ],
+      "cues": {
+        "support": [
+          "declin",
+          "decreas",
+          "diminish",
+          "drop",
+          "fallen",
+          "fell",
+          "inhibit",
+          "lower",
+          "reduc",
+          "suppress",
+          "下降",
+          "减少",
+          "减弱",
+          "回落",
+          "抑制",
+          "降低",
+          "降幅"
+        ],
+        "contradict": [
+          "elevat",
+          "greater",
+          "higher",
+          "increas",
+          "rais",
+          "rise",
+          "rose",
+          "上升",
+          "升高",
+          "增加",
+          "提高"
+        ]
+      }
+    },
+    {
+      "id": "causes",
+      "label": "causes",
+      "definition": "The subject brings about the object as an effect; the quote must carry an explicit causal connective.",
+      "category": "causal",
+      "direction": "neutral",
+      "causal": true,
+      "inverse": null,
+      "aliases": [
+        "cause",
+        "causes",
+        "lead_to",
+        "leads_to",
+        "result_in",
+        "results_in",
+        "induce",
+        "induces",
+        "trigger",
+        "triggers",
+        "drive",
+        "drives"
+      ],
+      "cues": {
+        "support": [
+          "attribut",
+          "because",
+          "cause",
+          "driven by",
+          "due to",
+          "induce",
+          "leads to",
+          "led to",
+          "result",
+          "therefore",
+          "trigger",
+          "使得",
+          "因此",
+          "因而",
+          "导致",
+          "引起",
+          "归因",
+          "由于",
+          "说明"
+        ],
+        "contradict": []
+      }
+    },
+    {
+      "id": "inhibits",
+      "label": "inhibits",
+      "definition": "The subject blocks or suppresses a process or activity of the object.",
+      "category": "effect",
+      "direction": "decrease",
+      "causal": true,
+      "inverse": "activates",
+      "aliases": [
+        "inhibit",
+        "inhibits",
+        "block",
+        "blocks",
+        "impair",
+        "impairs",
+        "prevent",
+        "prevents",
+        "antagonize"
+      ],
+      "cues": {
+        "support": [
+          "block",
+          "impair",
+          "inhibit",
+          "prevent",
+          "reduc",
+          "suppress",
+          "抑制",
+          "阻断",
+          "阻碍"
+        ],
+        "contradict": [
+          "activat",
+          "enhanc",
+          "promot",
+          "stimulat",
+          "促进",
+          "激活"
+        ]
+      }
+    },
+    {
+      "id": "activates",
+      "label": "activates",
+      "definition": "The subject starts or increases the activity of the object.",
+      "category": "effect",
+      "direction": "increase",
+      "causal": true,
+      "inverse": "inhibits",
+      "aliases": [
+        "activate",
+        "activates",
+        "stimulate",
+        "stimulates",
+        "promote",
+        "promotes",
+        "induce_activity"
+      ],
+      "cues": {
+        "support": [
+          "activat",
+          "enhanc",
+          "induc",
+          "promot",
+          "stimulat",
+          "促进",
+          "激活",
+          "诱导"
+        ],
+        "contradict": [
+          "block",
+          "impair",
+          "inhibit",
+          "suppress",
+          "抑制",
+          "阻断"
+        ]
+      }
+    },
+    {
+      "id": "improves",
+      "label": "improves",
+      "definition": "The subject makes a measured quality or performance of the object better.",
+      "category": "effect",
+      "direction": "increase",
+      "causal": true,
+      "inverse": "worsens",
+      "aliases": [
+        "improve",
+        "improves",
+        "ameliorate",
+        "benefit",
+        "benefits",
+        "boost",
+        "boosts"
+      ],
+      "cues": {
+        "support": [
+          "benefit",
+          "better",
+          "boost",
+          "enhanc",
+          "greater",
+          "higher",
+          "improv",
+          "优化",
+          "提高",
+          "改善"
+        ],
+        "contradict": [
+          "deteriorat",
+          "impair",
+          "reduc",
+          "worsen",
+          "加剧",
+          "恶化"
+        ]
+      }
+    },
+    {
+      "id": "worsens",
+      "label": "worsens",
+      "definition": "The subject makes a measured quality or performance of the object worse.",
+      "category": "effect",
+      "direction": "decrease",
+      "causal": true,
+      "inverse": "improves",
+      "aliases": [
+        "worsen",
+        "worsens",
+        "aggravate",
+        "aggravates",
+        "deteriorate",
+        "impair_quality"
+      ],
+      "cues": {
+        "support": [
+          "aggravat",
+          "declin",
+          "deteriorat",
+          "impair",
+          "worsen",
+          "加剧",
+          "加重",
+          "恶化"
+        ],
+        "contradict": [
+          "benefit",
+          "better",
+          "improv",
+          "改善"
+        ]
+      }
+    },
+    {
+      "id": "no_effect_on",
+      "label": "has no effect on",
+      "definition": "A comparison that found no change in the object attributable to the subject.",
+      "category": "effect",
+      "direction": "neutral",
+      "causal": false,
+      "inverse": null,
+      "aliases": [
+        "no_effect",
+        "no_effect_on",
+        "did_not_affect",
+        "unchanged",
+        "no_difference",
+        "not_significant"
+      ],
+      "cues": {
+        "support": [
+          "did not",
+          "neither",
+          "no difference",
+          "no effect",
+          "no significant",
+          "not significant",
+          "unchanged",
+          "保持不变",
+          "差异不显著",
+          "无影响",
+          "无显著差异",
+          "未变化",
+          "没有变化"
+        ],
+        "contradict": [
+          "decreas",
+          "higher",
+          "increas",
+          "lower",
+          "提高",
+          "降低"
+        ]
+      }
+    },
+    {
+      "id": "associates_with",
+      "label": "is associated with",
+      "definition": "A statistical or observational association with no claim about mechanism or direction of causation.",
+      "category": "associative",
+      "direction": "neutral",
+      "causal": false,
+      "inverse": null,
+      "aliases": [
+        "associates_with",
+        "associated_with",
+        "correlates_with",
+        "correlated_with",
+        "related_to",
+        "linked_to",
+        "relationship_with"
+      ],
+      "cues": {
+        "support": [
+          "associat",
+          "correlat",
+          "linked to",
+          "predict",
+          "related to",
+          "relationship",
+          "伴随",
+          "关联",
+          "相关"
+        ],
+        "contradict": [
+          "because",
+          "cause",
+          "due to",
+          "led to"
+        ]
+      }
+    },
+    {
+      "id": "predicts",
+      "label": "predicts",
+      "definition": "The subject carries predictive information about the object, typically from a model or regression.",
+      "category": "associative",
+      "direction": "neutral",
+      "causal": false,
+      "inverse": null,
+      "aliases": [
+        "predict",
+        "predicts",
+        "is_predictive_of",
+        "forecasts"
+      ],
+      "cues": {
+        "support": [
+          "coefficient",
+          "explained",
+          "forecast",
+          "predict",
+          "r2",
+          "r²",
+          "回归",
+          "解释",
+          "预测"
+        ],
+        "contradict": []
+      }
+    },
+    {
+      "id": "part_of",
+      "label": "is part of",
+      "definition": "A compositional or membership relation between the subject and the object.",
+      "category": "structural",
+      "direction": "neutral",
+      "causal": false,
+      "inverse": null,
+      "aliases": [
+        "part_of",
+        "component_of",
+        "belongs_to",
+        "member_of",
+        "contained_in"
+      ],
+      "cues": {
+        "support": [
+          "belong",
+          "component",
+          "composed",
+          "consist",
+          "part of",
+          "within",
+          "包含",
+          "属于",
+          "组成"
+        ],
+        "contradict": []
+      }
+    },
+    {
+      "id": "measured_by",
+      "label": "is measured by",
+      "definition": "The subject quantity is operationalised by the named assay, instrument or index.",
+      "category": "structural",
+      "direction": "neutral",
+      "causal": false,
+      "inverse": null,
+      "aliases": [
+        "measured_by",
+        "assayed_by",
+        "quantified_by",
+        "determined_by",
+        "estimated_by"
+      ],
+      "cues": {
+        "support": [
+          "assay",
+          "calculated",
+          "determin",
+          "estimated",
+          "measured",
+          "quantif",
+          "using",
+          "折算",
+          "提取",
+          "测定",
+          "测量",
+          "采用"
+        ],
+        "contradict": []
+      }
+    },
+    {
+      "id": "expressed_in",
+      "label": "is expressed in",
+      "definition": "The subject is detected or expressed in the named tissue, compartment or condition.",
+      "category": "structural",
+      "direction": "neutral",
+      "causal": false,
+      "inverse": null,
+      "aliases": [
+        "expressed_in",
+        "detected_in",
+        "found_in",
+        "observed_in",
+        "present_in"
+      ],
+      "cues": {
+        "support": [
+          "detect",
+          "express",
+          "found in",
+          "observed in",
+          "occur",
+          "present in",
+          "分布于",
+          "存在",
+          "检测到",
+          "表达"
+        ],
+        "contradict": []
+      }
+    },
+    {
+      "id": "binds",
+      "label": "binds",
+      "definition": "A physical or molecular interaction between the subject and the object.",
+      "category": "effect",
+      "direction": "neutral",
+      "causal": false,
+      "inverse": null,
+      "aliases": [
+        "bind",
+        "binds",
+        "interacts_with",
+        "complexes_with",
+        "targets"
+      ],
+      "cues": {
+        "support": [
+          "affinit",
+          "bind",
+          "complex",
+          "interact",
+          "target",
+          "互作",
+          "结合",
+          "靶向"
+        ],
+        "contradict": []
+      }
+    },
+    {
+      "id": "treats",
+      "label": "treats",
+      "definition": "A clinical effect of the subject on the object condition, in the studied population.",
+      "category": "effect",
+      "direction": "increase",
+      "causal": true,
+      "inverse": null,
+      "aliases": [
+        "treat",
+        "treats",
+        "alleviate",
+        "alleviates",
+        "ameliorates_condition",
+        "cures"
+      ],
+      "cues": {
+        "support": [
+          "alleviat",
+          "ameliorat",
+          "effica",
+          "improv",
+          "therap",
+          "treat",
+          "改善症状",
+          "治疗",
+          "缓解"
+        ],
+        "contradict": []
+      }
+    },
+    {
+      "id": "has_value",
+      "label": "has value",
+      "definition": "A reported measurement of the subject, with the value and unit carried in the object or a qualifier.",
+      "category": "quantitative",
+      "direction": "neutral",
+      "causal": false,
+      "inverse": null,
+      "aliases": [
+        "has_value",
+        "equals",
+        "was",
+        "reported_as",
+        "measured_value"
+      ],
+      "cues": {
+        "support": [
+          "=",
+          "average",
+          "mean",
+          "reached",
+          "recorded",
+          "value",
+          "was",
+          "were",
+          "为",
+          "平均",
+          "折算",
+          "达到"
+        ],
+        "contradict": []
+      }
+    }
+  ]
+}

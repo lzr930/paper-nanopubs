@@ -1,0 +1,79 @@
+[
+  {
+    "paragraph": "P003",
+    "subject": "土壤有效镉",
+    "relation": "decreases",
+    "object": "0.031 mg kg-1",
+    "statement": "20 t hm-2 处理使土壤有效镉降至 0.031 mg kg-1。",
+    "qualifiers": [{"type": "dose", "text": "20 t hm-2"}],
+    "polarity": "positive",
+    "hedge": "none",
+    "confidence_basis": "direct_measurement"
+  },
+  {
+    "paragraph": "P003",
+    "subject": "水稻产量",
+    "relation": "increases",
+    "object": "8.6%",
+    "statement": "20 t hm-2 处理使水稻产量较对照提高 8.6%。",
+    "qualifiers": [{"type": "dose", "text": "20 t hm-2"}],
+    "polarity": "positive",
+    "hedge": "none",
+    "confidence_basis": "reported_statistic"
+  },
+  {
+    "paragraph": "P003",
+    "subject": "土壤 pH",
+    "relation": "increases",
+    "object": "6.1",
+    "statement": "土壤 pH 由 5.3 提高到 6.1。",
+    "qualifiers": [{"type": "comparator", "text": "由 5.3"}],
+    "polarity": "positive",
+    "hedge": "none",
+    "confidence_basis": "direct_measurement"
+  },
+  {
+    "paragraph": "P003",
+    "subject": "有效镉",
+    "relation": "associates_with",
+    "object": "pH",
+    "statement": "土壤有效镉与 pH 呈显著负相关（r = -0.78）。",
+    "qualifiers": [{"type": "statistic", "text": "r = -0.78"}],
+    "polarity": "negative",
+    "hedge": "none",
+    "confidence_basis": "reported_statistic"
+  },
+  {
+    "paragraph": "P006",
+    "subject": "土壤有效镉",
+    "relation": "decreases",
+    "object": "40.4%",
+    "statement": "20 t hm-2 处理的土壤有效镉较对照降低 40.4%。",
+    "qualifiers": [{"type": "dose", "text": "20 t hm-2"}],
+    "polarity": "positive",
+    "hedge": "none",
+    "confidence_basis": "reported_statistic"
+  },
+  {
+    "paragraph": "P007",
+    "subject": "pH",
+    "relation": "causes",
+    "object": "有效镉",
+    "statement": "pH 是控制土壤有效镉的主要因子。",
+    "qualifiers": [{"type": "condition", "text": "负相关关系"}],
+    "polarity": "positive",
+    "hedge": "suggests",
+    "confidence_basis": "inference"
+  },
+  {
+    "paragraph": "P008",
+    "subject": "生物炭",
+    "relation": "decreases",
+    "object": "稻田土壤有效镉",
+    "statement": "生物炭 20 t hm-2 可显著降低稻田土壤有效镉。",
+    "qualifiers": [{"type": "dose", "text": "20 t hm-2"}],
+    "polarity": "positive",
+    "hedge": "none",
+    "confidence_basis": "direct_measurement"
+  }
+]

@@ -1,0 +1,310 @@
+{
+  "skill": "paper-nanopubs",
+  "version": "1.0.0",
+  "challenge": "product-arena-09-0e8befd4",
+  "passed": true,
+  "counts": {
+    "files": 74,
+    "bytes": 1124197,
+    "install_files": 36,
+    "install_bytes": 342099
+  },
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 3499
+    },
+    {
+      "path": "Dockerfile",
+      "bytes": 413
+    },
+    {
+      "path": "GITHUB_URL.txt",
+      "bytes": 41
+    },
+    {
+      "path": "README.md",
+      "bytes": 7483
+    },
+    {
+      "path": "SKILL.md",
+      "bytes": 9507
+    },
+    {
+      "path": "TRACE.md",
+      "bytes": 7576
+    },
+    {
+      "path": "arm_manifest.json",
+      "bytes": 6158
+    },
+    {
+      "path": "characterization.json",
+      "bytes": 7343
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 916
+    },
+    {
+      "path": ".scratch/demo/claims-answer.json",
+      "bytes": 9703
+    },
+    {
+      "path": ".scratch/demo/claims.json",
+      "bytes": 27663
+    },
+    {
+      "path": ".scratch/demo/intake-report.json",
+      "bytes": 175
+    },
+    {
+      "path": ".scratch/demo/linked.json",
+      "bytes": 44109
+    },
+    {
+      "path": ".scratch/demo/qa.json",
+      "bytes": 4148
+    },
+    {
+      "path": ".scratch/demo/source.json",
+      "bytes": 11009
+    },
+    {
+      "path": ".scratch/demo/np/ids.txt",
+      "bytes": 2530
+    },
+    {
+      "path": ".scratch/demo/np/nanopubs.json",
+      "bytes": 63950
+    },
+    {
+      "path": ".scratch/demo/np/nanopubs.trig",
+      "bytes": 114755
+    },
+    {
+      "path": ".scratch/demo/out/SHA256SUMS",
+      "bytes": 474
+    },
+    {
+      "path": ".scratch/demo/out/claims.csv",
+      "bytes": 5178
+    },
+    {
+      "path": ".scratch/demo/out/evidence.md",
+      "bytes": 10930
+    },
+    {
+      "path": ".scratch/demo/out/nanopubs.json",
+      "bytes": 63950
+    },
+    {
+      "path": ".scratch/demo/out/nanopubs.trig",
+      "bytes": 114755
+    },
+    {
+      "path": ".scratch/demo/out/qa-report.json",
+      "bytes": 4148
+    },
+    {
+      "path": ".scratch/demo/out/result.json",
+      "bytes": 34923
+    },
+    {
+      "path": ".scratch/sweep/claims.json",
+      "bytes": 18408
+    },
+    {
+      "path": ".scratch/sweep/intake-report.json",
+      "bytes": 174
+    },
+    {
+      "path": ".scratch/sweep/linked.json",
+      "bytes": 29310
+    },
+    {
+      "path": ".scratch/sweep/rules.json",
+      "bytes": 956
+    },
+    {
+      "path": ".scratch/sweep/source.json",
+      "bytes": 11000
+    },
+    {
+      "path": "assets/relations.json",
+      "bytes": 13916
+    },
+    {
+      "path": "assets/rules.json",
+      "bytes": 1081
+    },
+    {
+      "path": "environment/resources.yaml",
+      "bytes": 7432
+    },
+    {
+      "path": "examples/demo-case/input/case.md",
+      "bytes": 4969
+    },
+    {
+      "path": "examples/demo-case/input/claims-answer.json",
+      "bytes": 9312
+    },
+    {
+      "path": "examples/demo-case/output/SHA256SUMS",
+      "bytes": 474
+    },
+    {
+      "path": "examples/demo-case/output/claims.csv",
+      "bytes": 5154
+    },
+    {
+      "path": "examples/demo-case/output/evidence.md",
+      "bytes": 10930
+    },
+    {
+      "path": "examples/demo-case/output/nanopubs.json",
+      "bytes": 63950
+    },
+    {
+      "path": "examples/demo-case/output/nanopubs.trig",
+      "bytes": 114755
+    },
+    {
+      "path": "examples/demo-case/output/qa-report.json",
+      "bytes": 4148
+    },
+    {
+      "path": "examples/demo-case/output/result.json",
+      "bytes": 34923
+    },
+    {
+      "path": "references/assertion-model.md",
+      "bytes": 3398
+    },
+    {
+      "path": "references/evidence-binding.md",
+      "bytes": 3967
+    },
+    {
+      "path": "references/failure-handling.md",
+      "bytes": 8988
+    },
+    {
+      "path": "references/output-contract.md",
+      "bytes": 9793
+    },
+    {
+      "path": "references/qa-checks.md",
+      "bytes": 4209
+    },
+    {
+      "path": "references/relation-vocabulary.md",
+      "bytes": 3877
+    },
+    {
+      "path": "references/serialisation.md",
+      "bytes": 5339
+    },
+    {
+      "path": "references/workflow.md",
+      "bytes": 3051
+    },
+    {
+      "path": "schemas/arm-manifest-v1.json",
+      "bytes": 10567
+    },
+    {
+      "path": "schemas/characterization-v1.json",
+      "bytes": 4328
+    },
+    {
+      "path": "schemas/trace-step-v1.json",
+      "bytes": 1654
+    },
+    {
+      "path": "scripts/apply_claims.py",
+      "bytes": 9531
+    },
+    {
+      "path": "scripts/assemble.py",
+      "bytes": 10349
+    },
+    {
+      "path": "scripts/audit.py",
+      "bytes": 14096
+    },
+    {
+      "path": "scripts/build_nanopub.py",
+      "bytes": 5648
+    },
+    {
+      "path": "scripts/intake.py",
+      "bytes": 9050
+    },
+    {
+      "path": "scripts/link_evidence.py",
+      "bytes": 5210
+    },
+    {
+      "path": "scripts/npx.py",
+      "bytes": 30141
+    },
+    {
+      "path": "scripts/render_prompt.py",
+      "bytes": 5388
+    },
+    {
+      "path": "scripts/selfcheck.py",
+      "bytes": 19047
+    },
+    {
+      "path": "src/arm_validate.py",
+      "bytes": 6233
+    },
+    {
+      "path": "src/build_install.py",
+      "bytes": 3876
+    },
+    {
+      "path": "src/format_check.py",
+      "bytes": 15799
+    },
+    {
+      "path": "src/package_bundle.py",
+      "bytes": 4790
+    },
+    {
+      "path": "src/reproduce.py",
+      "bytes": 6542
+    },
+    {
+      "path": "src/write_trace.py",
+      "bytes": 10994
+    },
+    {
+      "path": "tests/fixtures/case-a.claims.json",
+      "bytes": 6543
+    },
+    {
+      "path": "tests/fixtures/case-a.md",
+      "bytes": 4969
+    },
+    {
+      "path": "tests/fixtures/case-b.claims.json",
+      "bytes": 3055
+    },
+    {
+      "path": "tests/fixtures/case-b.md",
+      "bytes": 3313
+    },
+    {
+      "path": "tests/fixtures/case-c.claims.json",
+      "bytes": 2432
+    },
+    {
+      "path": "tests/fixtures/case-c.md",
+      "bytes": 1792
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+# Resource manifest — what this bundle ships and what it needs to run.
+# Paths are relative to this file (environment/). No entry here is optional:
+# every path listed exists in the package, and `src/reproduce.py` fails if one
+# stops existing.
+
+schema: arm.resources/1
+
+skill:
+  name: paper-nanopubs
+  version: "1.0.0"
+  entrypoint: ../SKILL.md
+  challenge: product-arena-09-0e8befd4
+  language: [en, zh]
+
+runtime:
+  python: ">=3.8"
+  # Standard library only. Parsing, slicing, relation mapping, TriG serialisation
+  # and the audits all live in scripts/npx.py and the seven step scripts; a bare
+  # python:3.11-slim container is enough. Declaring zero hard dependencies is a
+  # decision, not an omission: a missing PDF extractor must fail intake loudly
+  # instead of silently producing an empty result.
+  required: []
+  optional:
+    - name: pdftotext
+      package: poppler-utils
+      why: only when the case material arrives as a PDF with a real text layer
+      fallback: pypdf -> ask the user for the text
+    - name: pypdf
+      package: pypdf>=3.9
+      why: pure-python fallback for PDF text extraction
+      fallback: pdftotext
+  system: []
+  network: false
+  gpu: false
+
+budget:
+  model_requests: 64
+  wall_seconds: 900
+  tokens: 16384
+
+resources:
+  - name: skill-entry
+    kind: document
+    path: ../SKILL.md
+    role: trigger rules, seven-step workflow, quality gates, failure table
+  - name: readme
+    kind: document
+    path: ../README.md
+    role: rationale, quick start, output contract, packaging limits
+  - name: changelog
+    kind: document
+    path: ../CHANGELOG.md
+    role: version history
+  - name: trace-narrative
+    kind: document
+    path: ../TRACE.md
+    role: how the pipeline was built, what broke, what was measured
+  - name: repo-url
+    kind: document
+    path: ../GITHUB_URL.txt
+    role: public repository of this submission
+  - name: arm-manifest
+    kind: data
+    path: ../arm_manifest.json
+    role: machine contract for the bundle (modalities, artifacts, execution)
+  - name: characterization
+    kind: data
+    path: ../characterization.json
+    role: extraction fidelity against the paper, envelope, failure modes
+  - name: ref-workflow
+    kind: document
+    path: ../references/workflow.md
+    role: the seven steps, request budgets, determinism
+  - name: ref-assertion-model
+    kind: document
+    path: ../references/assertion-model.md
+    role: one subject + one relation + one object, qualifiers, hedge, basis
+  - name: ref-relation-vocabulary
+    kind: document
+    path: ../references/relation-vocabulary.md
+    role: the 16 controlled relations, direction, causality, inverse, cues
+  - name: ref-evidence-binding
+    kind: document
+    path: ../references/evidence-binding.md
+    role: minimal sentence span, locator grammar, direct vs expanded
+  - name: ref-serialisation
+    kind: document
+    path: ../references/serialisation.md
+    role: four graphs, IRIs, content identifier, TriG shape
+  - name: ref-qa-checks
+    kind: document
+    path: ../references/qa-checks.md
+    role: 23 checks, warning meanings, shipped negative cases
+  - name: ref-output-contract
+    kind: document
+    path: ../references/output-contract.md
+    role: the seven output files, status tiers, checksums
+  - name: ref-failure-handling
+    kind: document
+    path: ../references/failure-handling.md
+    role: exit codes, rejection codes, budget degradation
+  - name: relation-vocabulary
+    kind: data
+    path: ../assets/relations.json
+    role: 16 relations with direction, causal flag, inverse, en/zh cues
+  - name: thresholds
+    kind: data
+    path: ../assets/rules.json
+    role: statement length, quote span, confidence mapping, atomicity
+  - name: core-library
+    kind: code
+    path: ../scripts/npx.py
+    role: intake primitives, segmentation, sentence splitting, TriG, identifiers
+  - name: step-intake
+    kind: code
+    path: ../scripts/intake.py
+    role: material -> source.json (paragraphs, offsets, sections, metadata)
+  - name: step-prompt
+    kind: code
+    path: ../scripts/render_prompt.py
+    role: one prompt per paragraph, carrying the controlled vocabulary
+  - name: step-apply
+    kind: code
+    path: ../scripts/apply_claims.py
+    role: validate model rows against source and vocabulary, keep rejections
+  - name: step-link
+    kind: code
+    path: ../scripts/link_evidence.py
+    role: minimal contiguous quote per assertion, locator, direct/expanded
+  - name: step-build
+    kind: code
+    path: ../scripts/build_nanopub.py
+    role: four graphs per assertion, content-addressed identifiers
+  - name: step-audit
+    kind: code
+    path: ../scripts/audit.py
+    role: 23 checks; errors block delivery
+  - name: step-assemble
+    kind: code
+    path: ../scripts/assemble.py
+    role: result.json, five exports, SHA256SUMS, status tier
+  - name: selfcheck
+    kind: code
+    path: ../scripts/selfcheck.py
+    role: 63-check regression suite including nine tampered-assertion cases
+  - name: reproduce
+    kind: code
+    path: ../src/reproduce.py
+    role: entrypoint; selfcheck -> install copy -> format gate -> ARM schemas
+  - name: format-gate
+    kind: code
+    path: ../src/format_check.py
+    role: 13 packaging checks over the install copy
+  - name: install-build
+    kind: code
+    path: ../src/build_install.py
+    role: regenerate skills/ from the root bundle, reject unsupported types
+  - name: arm-schema-validate
+    kind: code
+    path: ../src/arm_validate.py
+    role: minimal JSON-Schema validator for the three vendored schemas
+  - name: schemas
+    kind: data
+    path: ../schemas/
+    role: arm-manifest-v1, characterization-v1, trace-step-v1 (vendored)
+  - name: demo-input
+    kind: data
+    path: ../examples/demo-case/input/case.md
+    role: 4968-character paper, one table, 14 paragraphs
+  - name: demo-answer
+    kind: data
+    path: ../examples/demo-case/input/claims-answer.json
+    role: the 23 rows fed to apply_claims.py, so the example is reproducible
+  - name: demo-output
+    kind: data
+    path: ../examples/demo-case/output/
+    role: result.json, nanopubs, trig, claims.csv, evidence.md, qa-report, SHA256SUMS
+  - name: fixtures
+    kind: data
+    path: ../tests/fixtures/
+    role: three papers (en, en, zh) with their model answers
+  - name: container
+    kind: code
+    path: ../Dockerfile
+    role: python:3.11-slim, runs src/reproduce.py, exit code is the verdict
+
+outputs:
+  - path: /app/work/source.json
+    role: paragraphs with stable ids and character offsets
+  - path: /app/work/prompts/
+    role: one prompt per paragraph
+  - path: /app/work/claims.json
+    role: accepted claims plus rejected rows with reasons
+  - path: /app/work/linked.json
+    role: claims with bound evidence and locators
+  - path: /app/work/nanopubs.json
+    role: four graphs per assertion
+  - path: /app/work/nanopubs.trig
+    role: the same batch as TriG
+  - path: /app/work/qa-report.json
+    role: per-check results and failures
+  - path: /app/output/result.json
+    role: delivered machine contract
+  - path: /app/output/nanopubs.json
+    role: delivered nanopublications
+  - path: /app/output/nanopubs.trig
+    role: delivered TriG
+  - path: /app/output/claims.csv
+    role: delivered table, 13 columns
+  - path: /app/output/evidence.md
+    role: delivered human-readable evidence sheet
+  - path: /app/output/qa-report.json
+    role: delivered audit report
+  - path: /app/output/SHA256SUMS
+    role: checksums for the six delivered files

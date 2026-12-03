@@ -1,0 +1,33 @@
+{
+  "version": "1.0.0",
+  "note": "Thresholds the audit applies. Changing a value changes what the Skill accepts, so version this file with the Skill.",
+  "claims": {
+    "min_paragraph_chars": 80,
+    "max_claims_per_paragraph": 6,
+    "min_statement_chars": 30,
+    "max_statement_chars": 320,
+    "min_statement_chars_zh": 12,
+    "note": "min_statement_chars_zh applies when the material is Chinese: a 12-character Chinese sentence carries as much as a 30-character English one."
+  },
+  "evidence": {
+    "min_quote_chars": 40,
+    "max_quote_chars": 420,
+    "note": "max_sentences is how many whole sentences a quote may span before it is reported as slack; max_quote_chars caps the quote length outright.",
+    "max_sentences": 2
+  },
+  "confidence": {
+    "direct_measurement": 0.9,
+    "reported_statistic": 0.8,
+    "inference": 0.5,
+    "not_reported": 0.3
+  },
+  "atomicity": {
+    "coordinators": [
+      " and ",
+      ";",
+      " whereas ",
+      " while "
+    ],
+    "note": "A statement with a coordinator and two predicate cues is reported as not atomic."
+  }
+}

@@ -1,0 +1,225 @@
+{
+  "deviations_from_paper": [
+    {
+      "target": "CEC at 40 t ha-1, season 1 (cmol kg-1)",
+      "metric": "exact_match",
+      "actual_value": "16.8",
+      "reference_value": "16.8",
+      "score": 1.0,
+      "tolerance": 0,
+      "evidence_artifact": "claims-csv",
+      "explanation": "The pipeline copies the value as a character slice of the paragraph and the audit re-slices the same span, so a numeric mismatch here would mean the object was attached to the wrong claim."
+    },
+    {
+      "target": "available Cd reduction at 40 t ha-1, season 1 (%)",
+      "metric": "exact_match",
+      "actual_value": "42.6%",
+      "reference_value": "42.6%",
+      "score": 1.0,
+      "tolerance": 0,
+      "evidence_artifact": "claims-csv"
+    },
+    {
+      "target": "available Cd reduction at 20 t ha-1, season 1 (%)",
+      "metric": "exact_match",
+      "actual_value": "29.8%",
+      "reference_value": "29.8%",
+      "score": 1.0,
+      "tolerance": 0,
+      "evidence_artifact": "claims-csv"
+    },
+    {
+      "target": "available Cd reduction in season 3 (%)",
+      "metric": "exact_match",
+      "actual_value": null,
+      "reference_value": "18.3%",
+      "score": 0.0,
+      "tolerance": 0,
+      "evidence_artifact": "claims-csv",
+      "explanation": "Not delivered. The sentence bundles two results ('the CEC gain was only 2.1 ... and available Cd reduction fell to 18.3%'); the atomicity rule kept the CEC half and the Cd half was not re-entered as its own row. This is the measured cost of the rule, not an extraction error."
+    },
+    {
+      "target": "grain Cd at 40 t ha-1 (mg kg-1)",
+      "metric": "exact_match",
+      "actual_value": "0.09 mg kg-1",
+      "reference_value": "0.09 mg kg-1",
+      "score": 1.0,
+      "tolerance": 0,
+      "evidence_artifact": "claims-csv"
+    },
+    {
+      "target": "grain Cd in the control (mg kg-1)",
+      "metric": "exact_match",
+      "actual_value": "0.21 mg kg-1",
+      "reference_value": "0.21 mg kg-1",
+      "score": 1.0,
+      "tolerance": 0,
+      "evidence_artifact": "claims-csv"
+    },
+    {
+      "target": "CEC gain in season 3 (cmol kg-1)",
+      "metric": "exact_match",
+      "actual_value": "2.1 cmol kg-1",
+      "reference_value": "2.1 cmol kg-1",
+      "score": 1.0,
+      "tolerance": 0,
+      "evidence_artifact": "claims-csv"
+    },
+    {
+      "target": "largest CEC gain (cmol kg-1)",
+      "metric": "exact_match",
+      "actual_value": "5.4 cmol kg-1",
+      "reference_value": "5.4 cmol kg-1",
+      "score": 1.0,
+      "tolerance": 0,
+      "evidence_artifact": "claims-csv"
+    },
+    {
+      "target": "R2 of available Cd against grain Cd",
+      "metric": "exact_match",
+      "actual_value": "0.87",
+      "reference_value": "0.87",
+      "score": 1.0,
+      "tolerance": 0,
+      "evidence_artifact": "claims-csv"
+    },
+    {
+      "target": "biochar BET surface area (m2 g-1)",
+      "metric": "exact_match",
+      "actual_value": "42.6 m2 g-1",
+      "reference_value": "42.6 m2 g-1",
+      "score": 1.0,
+      "tolerance": 0,
+      "evidence_artifact": "claims-csv"
+    },
+    {
+      "target": "biochar ash content (%)",
+      "metric": "exact_match",
+      "actual_value": "31.4%",
+      "reference_value": "31.4%",
+      "score": 1.0,
+      "tolerance": 0,
+      "evidence_artifact": "claims-csv"
+    },
+    {
+      "target": "initial soil pH",
+      "metric": "exact_match",
+      "actual_value": "5.4",
+      "reference_value": "5.4",
+      "score": 1.0,
+      "tolerance": 0,
+      "evidence_artifact": "claims-csv"
+    },
+    {
+      "target": "total soil Cd at establishment (mg kg-1)",
+      "metric": "exact_match",
+      "actual_value": "0.86 mg kg-1",
+      "reference_value": "0.86 mg kg-1",
+      "score": 1.0,
+      "tolerance": 0,
+      "evidence_artifact": "claims-csv"
+    }
+  ],
+  "envelope": [
+    {
+      "param": "material_chars",
+      "min": 790,
+      "max": 4968,
+      "unit": "characters",
+      "tested": true
+    },
+    {
+      "param": "paragraphs",
+      "min": 8,
+      "max": 14,
+      "unit": "count",
+      "tested": true
+    },
+    {
+      "param": "sections",
+      "min": 8,
+      "max": 13,
+      "unit": "count",
+      "tested": true
+    },
+    {
+      "param": "assertions_per_paper",
+      "min": 7,
+      "max": 23,
+      "unit": "count",
+      "tested": true
+    },
+    {
+      "param": "languages",
+      "min": 2,
+      "max": 2,
+      "unit": "en, zh",
+      "tested": true
+    }
+  ],
+  "failure_modes": [
+    {
+      "condition": "material shorter than 200 characters",
+      "symptom": "intake exits 3 and writes intake-report.json with 'text too short'; no assertions are produced",
+      "evidence_trace": "trace/trace.jsonl"
+    },
+    {
+      "condition": "PDF without a text layer (scanned pages)",
+      "symptom": "intake exits 3 after both extractors fail; it does not emit an empty result",
+      "evidence_trace": "trace/trace.jsonl"
+    },
+    {
+      "condition": "one sentence carries two predicates joined by 'and' or a semicolon",
+      "symptom": "the row is rejected as NOT_ATOMIC and the second half never becomes an assertion (measured: the season-3 Cd reduction of 18.3% is lost this way)",
+      "evidence_artifact": "claims-csv"
+    },
+    {
+      "condition": "the smallest supporting span needs three or more sentences",
+      "symptom": "the assertion is still delivered but flagged minimality=fail; with max_sentences=1 one of 15 case-a assertions is already flagged",
+      "evidence_artifact": "qa-report"
+    },
+    {
+      "condition": "the model proposes a relation outside the 16 controlled ids (e.g. 'boosts')",
+      "symptom": "row rejected with RELATION_UNMAPPED; no substring fallback, so the row does not silently become 'improves'",
+      "evidence_trace": "trace/trace.jsonl"
+    },
+    {
+      "condition": "subject written as a paraphrase that does not occur in the cited paragraph",
+      "symptom": "row rejected with SUBJECT_NOT_IN_PARAGRAPH; the assertion count drops instead of the evidence being loosened",
+      "evidence_trace": "trace/trace.jsonl"
+    },
+    {
+      "condition": "Chinese material with the English thresholds still in force",
+      "symptom": "every row rejected as STATEMENT_TOO_SHORT until min_statement_chars_zh=12 is applied; this was a real failure during development, caught by the third fixture",
+      "evidence_trace": "trace/trace.jsonl"
+    },
+    {
+      "condition": "a numeric object such as 16.8 (decimal point)",
+      "symptom": "before _term_variants kept the raw lowercase form, the normaliser folded 16.8 to '16 8' and 8 of 15 assertions lost their evidence window (OBJECT_IN_EVIDENCE)",
+      "evidence_trace": "trace/trace.jsonl"
+    }
+  ],
+  "sensitivity": [
+    {
+      "param": "evidence.max_sentences",
+      "range": "1..4",
+      "outcome_metric": "minimality_pass_rate",
+      "outcome_range": "0.933..1.0",
+      "evidence_trace": "trace/trace.jsonl"
+    },
+    {
+      "param": "evidence.max_quote_chars",
+      "range": "200..800",
+      "outcome_metric": "minimality_pass_rate",
+      "outcome_range": "0.933..1.0",
+      "evidence_trace": "trace/trace.jsonl"
+    },
+    {
+      "param": "evidence.max_sentences",
+      "range": "1..4",
+      "outcome_metric": "unbound_or_expanded_rate",
+      "outcome_range": "0.0..0.0",
+      "evidence_trace": "trace/trace.jsonl"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+paper-nanopubs bundle validation
+root=C:\Users\lizongrui\Documents\deepseek-harness\default-workspace\deliverable\arm-nanopub
+version=1.0.0
+SKILL.md                                         ok
+README.md                                        ok
+CHANGELOG.md                                     ok
+TRACE.md                                         ok
+Dockerfile                                       ok
+GITHUB_URL.txt                                   ok
+requirements.txt                                 ok
+arm_manifest.json                                ok
+characterization.json                            ok
+environment/resources.yaml                       ok
+references/workflow.md                           ok
+references/assertion-model.md                    ok
+references/relation-vocabulary.md                ok
+references/evidence-binding.md                   ok
+references/serialisation.md                      ok
+references/qa-checks.md                          ok
+references/output-contract.md                    ok
+references/failure-handling.md                   ok
+scripts/npx.py                                   ok
+scripts/intake.py                                ok
+scripts/render_prompt.py                         ok
+scripts/apply_claims.py                          ok
+scripts/link_evidence.py                         ok
+scripts/build_nanopub.py                         ok
+scripts/audit.py                                 ok
+scripts/assemble.py                              ok
+scripts/selfcheck.py                             ok
+assets/relations.json                            ok
+assets/rules.json                                ok
+examples/demo-case/input/case.md                 ok
+examples/demo-case/output/result.json            ok
+examples/demo-case/output/nanopubs.trig          ok
+tests/fixtures/case-a.md                         ok
+tests/fixtures/case-b.md                         ok
+tests/fixtures/case-c.md                         ok
+tests/fixtures/case-a.claims.json                ok
+tests/fixtures/case-b.claims.json                ok
+tests/fixtures/case-c.claims.json                ok
+src/build_install.py                             ok
+src/format_check.py                              ok
+src/arm_validate.py                              ok
+schemas/arm-manifest-v1.json                     ok
+schemas/characterization-v1.json                 ok
+schemas/trace-step-v1.json                       ok
+SKILL.md frontmatter: checked
+running regression suite ...
+  trig is byte-identical on a rerun                    ok
+  assembled files are listed with digests              ok
+  SHA256SUMS covers every output and recomputes        ok
+  SELFCHECK: 63 checks, 0 failed
+regression suite exit code: 0
+running install build ...
+  BUILD: skills/ <- 36 files
+install build exit code: 0
+running format gate ...
+  text-hygiene             ok
+  demo-case                ok
+  trig-shape               ok
+  FORMAT RESULT: PASS
+format gate exit code: 0
+running arm schema ...
+  arm_manifest.json            ok
+  characterization.json        ok
+  trace/trace.jsonl            ok
+  ARM SCHEMA RESULT: PASS
+arm schema exit code: 0
+RESULT: PASS
+manifest: results/skill_manifest.json (74 files, 1124197 bytes; install 36 files, 342099 bytes)

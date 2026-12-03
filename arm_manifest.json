@@ -1,0 +1,199 @@
+{
+  "arm_version": "1.1",
+  "paper": {
+    "title": "Rice-straw biochar raises cation exchange capacity while lowering available cadmium in a three-season paddy trial",
+    "authors": "Li Wen, Zhao Ming, R. K. Prasad, Chen Hui",
+    "year": 2021,
+    "doi": "10.1016/j.geoderma.2021.114982",
+    "journal": "Geoderma",
+    "challenge_id": "product-arena-09-0e8befd4",
+    "target_claims": [
+      "CEC rises from 11.4 to 16.8 cmol kg-1 at 40 t ha-1 in season 1",
+      "available Cd falls by 42.6% at 40 t ha-1 in season 1",
+      "available Cd falls by 29.8% at 20 t ha-1 in season 1",
+      "grain Cd is 0.09 mg kg-1 at 40 t ha-1 against 0.21 mg kg-1 in the control",
+      "the CEC gain falls to 2.1 cmol kg-1 by season 3",
+      "available Cd predicts grain Cd with R2 = 0.87",
+      "cation exchange, not pH, is the dominant mechanism (pH R2 = 0.21, CEC R2 = 0.79)"
+    ],
+    "target_tables": [
+      "Table 1 (season x rate: CEC, available Cd, grain Cd)"
+    ]
+  },
+  "entrypoint": "src/reproduce.py",
+  "entrypoint_args": [],
+  "environment": {
+    "python_version": ">=3.8",
+    "dependencies": "none - standard library only (optional pdftotext/pypdf only when the case material is a PDF)",
+    "docker_image": "python:3.11-slim",
+    "estimated_runtime_minutes": 0.5,
+    "gpu_required": false,
+    "extra_packages": []
+  },
+  "execution": {
+    "ran_at": "2026-12-03T17:58:22Z",
+    "wall_time_s": 855,
+    "exit_code": 0,
+    "log_path": "results/run.log",
+    "ran_by": "agent:workbuddy/deepseek-v4.1-flash",
+    "artifacts": [
+      {
+        "id": "result-json",
+        "path": "examples/demo-case/output/result.json",
+        "type": "data",
+        "format": "json",
+        "checksum_sha256": "6a5d1ff7cbbe15ab0dc6db2894973eec41a7b96ae452bc3dfdca63a1f114a983"
+      },
+      {
+        "id": "nanopubs-json",
+        "path": "examples/demo-case/output/nanopubs.json",
+        "type": "data",
+        "format": "json",
+        "checksum_sha256": "d0e8b7d102e7dc609cbb4e9235c2b7a2e779a3072e6b25d6df25f59ad5f464bf"
+      },
+      {
+        "id": "trig-demo",
+        "path": "examples/demo-case/output/nanopubs.trig",
+        "type": "data",
+        "format": "other",
+        "checksum_sha256": "a807b736ef2ceae4b7dd525ddc8c91948004e033f222d4fef948a938d2c7dec8"
+      },
+      {
+        "id": "claims-csv",
+        "path": "examples/demo-case/output/claims.csv",
+        "type": "table",
+        "format": "csv",
+        "checksum_sha256": "a9eb758e1c0ffcfdbd399132d88fb622bf76189f4063647c56c8e14152acaada"
+      },
+      {
+        "id": "evidence-md",
+        "path": "examples/demo-case/output/evidence.md",
+        "type": "data",
+        "format": "other",
+        "checksum_sha256": "2e4b83e6154ff31e26373f6e63cbeafc6ff34cc9e8385075b0f7437d9d8a43dd"
+      },
+      {
+        "id": "qa-report",
+        "path": "examples/demo-case/output/qa-report.json",
+        "type": "log",
+        "format": "json",
+        "checksum_sha256": "4fdce5ffc567f37452e4ed582263bd6ef98ca5e1a3850e44c19f4d64729ca097"
+      },
+      {
+        "id": "checksums",
+        "path": "examples/demo-case/output/SHA256SUMS",
+        "type": "log",
+        "format": "txt",
+        "checksum_sha256": "7b40d5376ba903a38be39301635c25cadf0bfbf81e5bc3f51ee5b175a2cc3243"
+      },
+      {
+        "id": "trace",
+        "path": "trace/trace.jsonl",
+        "type": "log",
+        "format": "other",
+        "checksum_sha256": "08b32d20892653b9494d340db3e243a1ed127ff8b6a96764a6e3ad49c94e8be3"
+      },
+      {
+        "id": "run-log",
+        "path": "results/run.log",
+        "type": "log",
+        "format": "txt"
+      }
+    ]
+  },
+  "characterization": {
+    "path": "characterization.json"
+  },
+  "trace": {
+    "files": [
+      "trace/trace.jsonl"
+    ],
+    "step_count": 32
+  },
+  "knowledge": {
+    "claims_path": "examples/demo-case/output/claims.csv",
+    "claim_count": 23,
+    "format": "flat-v1"
+  },
+  "skills_used": [
+    {
+      "skill_id": "paper-nanopubs",
+      "version": "1.0.0",
+      "parameters": {
+        "relations": "assets/relations.json (16 controlled ids)",
+        "rules": "assets/rules.json",
+        "max_sentences": 2,
+        "max_quote_chars": 420
+      }
+    }
+  ],
+  "agents_used": [
+    {
+      "agent_id": "workbuddy/deepseek-v4.1-flash",
+      "role": "authoring and audit"
+    }
+  ],
+  "expected_outputs": [
+    {
+      "name": "demo assertions",
+      "type": "table",
+      "produced_by": [
+        "claims-csv"
+      ],
+      "comparison_method": "json_diff",
+      "reference": "examples/demo-case/input/claims-answer.json"
+    },
+    {
+      "name": "demo nanopublications",
+      "type": "data",
+      "produced_by": [
+        "nanopubs-json",
+        "trig-demo"
+      ],
+      "comparison_method": "exact_match"
+    },
+    {
+      "name": "audit verdict",
+      "type": "metric",
+      "produced_by": [
+        "qa-report"
+      ],
+      "expected_value": {
+        "errors": 0,
+        "warnings": 0
+      },
+      "comparison_method": "exact_match"
+    },
+    {
+      "name": "delivered status",
+      "type": "metric",
+      "produced_by": [
+        "result-json"
+      ],
+      "expected_value": "success",
+      "comparison_method": "exact_match"
+    },
+    {
+      "name": "output checksums",
+      "type": "log",
+      "produced_by": [
+        "checksums"
+      ],
+      "comparison_method": "exact_match"
+    }
+  ],
+  "handoff": {
+    "status": "partial",
+    "hypothesis": "Assertion-level extraction is the useful unit for this paper: the quantitative claims survive as content-addressed nanopublications with verbatim evidence, and the atomicity rule is what costs recall.",
+    "next_owner_hint": {
+      "modality": "rag",
+      "rationale": "No retrieval index is shipped: source.json is rebuilt per case at run time, so a pre-chunked index would go stale against the paper version hash. If a persistent index is wanted, chunk source.json paragraphs in order and keep the P-ids.",
+      "suggested_role": "any-agent"
+    }
+  },
+  "provenance": {
+    "created_by": "agent",
+    "platform": "WorkBuddy",
+    "toolchain": "python 3.11 standard library; DeepSeek-V4.1-Flash for authoring and review"
+  }
+}
