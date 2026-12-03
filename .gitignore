@@ -1,0 +1,10 @@
+# Generated install copy (python src/build_install.py)
+skills/
+
+# Local scratch runs and caches
+.scratch/
+__pycache__/
+*.pyc
+*.pyo
+dist/
+*.zip
