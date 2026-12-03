@@ -4,12 +4,20 @@
   "challenge": "product-arena-09-0e8befd4",
   "passed": true,
   "counts": {
-    "files": 74,
-    "bytes": 1124197,
-    "install_files": 36,
-    "install_bytes": 342099
+    "files": 56,
+    "bytes": 555221,
+    "install_files": 37,
+    "install_bytes": 345080
   },
   "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 19
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 143
+    },
     {
       "path": "CHANGELOG.md",
       "bytes": 3499
@@ -24,7 +32,7 @@
     },
     {
       "path": "README.md",
-      "bytes": 7483
+      "bytes": 7847
     },
     {
       "path": "SKILL.md",
@@ -47,90 +55,6 @@
       "bytes": 916
     },
     {
-      "path": ".scratch/demo/claims-answer.json",
-      "bytes": 9703
-    },
-    {
-      "path": ".scratch/demo/claims.json",
-      "bytes": 27663
-    },
-    {
-      "path": ".scratch/demo/intake-report.json",
-      "bytes": 175
-    },
-    {
-      "path": ".scratch/demo/linked.json",
-      "bytes": 44109
-    },
-    {
-      "path": ".scratch/demo/qa.json",
-      "bytes": 4148
-    },
-    {
-      "path": ".scratch/demo/source.json",
-      "bytes": 11009
-    },
-    {
-      "path": ".scratch/demo/np/ids.txt",
-      "bytes": 2530
-    },
-    {
-      "path": ".scratch/demo/np/nanopubs.json",
-      "bytes": 63950
-    },
-    {
-      "path": ".scratch/demo/np/nanopubs.trig",
-      "bytes": 114755
-    },
-    {
-      "path": ".scratch/demo/out/SHA256SUMS",
-      "bytes": 474
-    },
-    {
-      "path": ".scratch/demo/out/claims.csv",
-      "bytes": 5178
-    },
-    {
-      "path": ".scratch/demo/out/evidence.md",
-      "bytes": 10930
-    },
-    {
-      "path": ".scratch/demo/out/nanopubs.json",
-      "bytes": 63950
-    },
-    {
-      "path": ".scratch/demo/out/nanopubs.trig",
-      "bytes": 114755
-    },
-    {
-      "path": ".scratch/demo/out/qa-report.json",
-      "bytes": 4148
-    },
-    {
-      "path": ".scratch/demo/out/result.json",
-      "bytes": 34923
-    },
-    {
-      "path": ".scratch/sweep/claims.json",
-      "bytes": 18408
-    },
-    {
-      "path": ".scratch/sweep/intake-report.json",
-      "bytes": 174
-    },
-    {
-      "path": ".scratch/sweep/linked.json",
-      "bytes": 29310
-    },
-    {
-      "path": ".scratch/sweep/rules.json",
-      "bytes": 956
-    },
-    {
-      "path": ".scratch/sweep/source.json",
-      "bytes": 11000
-    },
-    {
       "path": "assets/relations.json",
       "bytes": 13916
     },
@@ -141,6 +65,10 @@
     {
       "path": "environment/resources.yaml",
       "bytes": 7432
+    },
+    {
+      "path": "examples/demo-case/REPRODUCE.md",
+      "bytes": 2580
     },
     {
       "path": "examples/demo-case/input/case.md",
@@ -208,7 +136,7 @@
     },
     {
       "path": "references/workflow.md",
-      "bytes": 3051
+      "bytes": 3088
     },
     {
       "path": "schemas/arm-manifest-v1.json",
@@ -264,7 +192,7 @@
     },
     {
       "path": "src/build_install.py",
-      "bytes": 3876
+      "bytes": 3993
     },
     {
       "path": "src/format_check.py",
@@ -276,7 +204,7 @@
     },
     {
       "path": "src/reproduce.py",
-      "bytes": 6542
+      "bytes": 6554
     },
     {
       "path": "src/write_trace.py",

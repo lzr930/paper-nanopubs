@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Rebuild skills/ — the installable copy the platform mounts at /skills/weekly-skill.
+"""Rebuild skills/paper-nanopubs/ — the copy the platform mounts at /skills/paper-nanopubs.
 
 The copy is generated, never hand-edited: whatever lands in skills/ is exactly what
 the root bundle ships. src/format_check.py then measures this directory against the
@@ -15,7 +15,9 @@ import shutil
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-INSTALL = os.path.join(ROOT, "skills")
+SKILL_NAME = "paper-nanopubs"
+# skills/<name>/ is the layout the platform mounts at /skills/<name>.
+INSTALL = os.path.join(ROOT, "skills", SKILL_NAME)
 
 # Everything the Skill needs at run time, and nothing else: no dist/, no schemas/,
 # no trace/, no build scripts. Keeping this list explicit is the point — a reviewer

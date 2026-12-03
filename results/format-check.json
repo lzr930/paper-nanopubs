@@ -25,14 +25,14 @@
     },
     {
       "check": "markdown-links",
-      "files": 33,
+      "files": 35,
       "ok": true,
       "problems": []
     },
     {
       "check": "install-package-size",
-      "files": 36,
-      "bytes": 342099,
+      "files": 37,
+      "bytes": 345080,
       "ok": true,
       "problems": []
     },

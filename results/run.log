@@ -53,7 +53,7 @@ running regression suite ...
   SELFCHECK: 63 checks, 0 failed
 regression suite exit code: 0
 running install build ...
-  BUILD: skills/ <- 36 files
+  BUILD: skills/ <- 37 files
 install build exit code: 0
 running format gate ...
   text-hygiene             ok
@@ -68,4 +68,4 @@ running arm schema ...
   ARM SCHEMA RESULT: PASS
 arm schema exit code: 0
 RESULT: PASS
-manifest: results/skill_manifest.json (74 files, 1124197 bytes; install 36 files, 342099 bytes)
+manifest: results/skill_manifest.json (56 files, 555221 bytes; install 37 files, 345080 bytes)

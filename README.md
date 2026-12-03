@@ -40,7 +40,7 @@ python scripts/audit.py    --source work/source.json --linked work/linked.json -
 python scripts/assemble.py --source work/source.json --linked work/linked.json --nanopubs work/nanopubs.json --qa work/qa-report.json --out output
 ```
 
-最小可运行示例见 `examples/demo-case/`：一篇 4968 字符的论文，产出 23 条断言、23 个纳米出版物、审计 0 错 0 警；输入答案 `input/claims-answer.json` 一并落盘，可以端到端重跑。**那是示例，不是正式案例结果。**
+最小可运行示例见 `examples/demo-case/`：一篇 4968 字符的论文，产出 23 条断言、23 个纳米出版物、审计 0 错 0 警；输入答案 `input/claims-answer.json` 一并落盘，可以端到端重跑；固定 `--created-at` 后与 `output/` 逐字节一致，命令与摘要见 [`examples/demo-case/REPRODUCE.md`](examples/demo-case/REPRODUCE.md)。**那是示例，不是正式案例结果。**
 
 ## 3. 输出契约
 
@@ -91,7 +91,7 @@ schemas/                  平台提供的三份 ARM schema（自写最小校验�
 
 平台预检的实测结论（来自平台返回的 `execLog`）：`.jsonl` 与 `.tsv` 会被判为 `unsupported Skill resource` 并退回整次提交；且 `--outputs` 目录会被整体拷成包内 `outputs/` 与 `results/` 两份，一个违规文件报两条。因此本包**不产出行式 JSON**，表格用 CSV。
 
-限制：≤50 个文本文件、单文件 ≤500KB、合计 ≤2MB、无符号链接。当前安装副本 36 文件 / 约 334KB。
+限制：≤50 个文本文件、单文件 ≤500KB、合计 ≤2MB、无符号链接。当前安装副本 37 文件 / 约 337KB。
 
 示例里的 `nanopubs.trig`（`.trig` 不在白名单）与 `SHA256SUMS`（无后缀，类型不可判定）不进安装副本，只留在仓库里。它们由管线在运行期生成，不需要随 Skill 分发。
 

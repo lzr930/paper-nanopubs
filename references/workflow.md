@@ -10,11 +10,11 @@
         │      （模型作答）
         ├─ apply_claims.py ───► work/claims.json        校验后的断言 + 拒收理由
         ├─ link_evidence.py ──► work/linked.json        引文 + 定位 + 直接/扩展
-        ├─ build_nanopub.py ──► work/nanopubs.json      三个图 + 标识符
+        ├─ build_nanopub.py ──► work/nanopubs.json      四个图 + 标识符
         │                       work/nanopubs.trig
         │                       work/ids.txt
-        ├─ audit.py ──────────► work/qa-report.json     16 项检查
-        └─ assemble.py ───────► output/{result.json,nanopubs.json,nanopubs.trig,claims.csv,evidence.md,qa-report.json}
+        ├─ audit.py ──────────► work/qa-report.json     23 项检查（16 error / 7 warning）
+        └─ assemble.py ───────► output/{result.json,nanopubs.json,nanopubs.trig,claims.csv,evidence.md,qa-report.json,SHA256SUMS}
 ```
 
 ## 每一步的退出码

@@ -19,7 +19,7 @@ MANIFEST = os.path.join(ROOT, "results", "skill_manifest.json")
 VERSION = "1.0.0"
 CHALLENGE = "product-arena-09-0e8befd4"
 SKILL_NAME = "paper-nanopubs"
-SKIP_DIRS = {"results", "trace", "dist", ".git", "__pycache__", "skills"}
+SKIP_DIRS = {"results", "trace", "dist", ".git", ".scratch", "__pycache__", "skills"}
 
 REQUIRED = [
     "SKILL.md",
